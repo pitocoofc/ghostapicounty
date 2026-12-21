@@ -149,5 +149,5 @@ Em seguida, completa área, população (com ano), capital e descrição com dad
 - Projeto original: [pitocoofc/ghostapicounty](https://github.com/pitocoofc/ghostapicounty)
 
 ## Licença
-
-GNU General Public License v3.0. Veja o arquivo [LICENSE](LICENSE).
+ GNU AFFERO GENERAL PUBLIC LICENSE
+                       Version 3, 19 November 2007
