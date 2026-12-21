@@ -171,13 +171,8 @@ async function main() {
     throw new Error('Faltam descrições para: ' + faltamDescricoes.join(', '));
   }
 
-  // Ordena por continente e depois por nome.
-  registros.sort((a, b) => {
-    const ca = ORDEM_CONTINENTES.indexOf(a.registro.continente);
-    const cb = ORDEM_CONTINENTES.indexOf(b.registro.continente);
-    if (ca !== cb) return (ca === -1 ? 99 : ca) - (cb === -1 ? 99 : cb);
-    return a.registro.nome.localeCompare(b.registro.nome, 'pt-BR');
-  });
+  // Ordena todos os países em ordem alfabética (pt-BR).
+  registros.sort((a, b) => a.registro.nome.localeCompare(b.registro.nome, 'pt-BR'));
 
   fs.mkdirSync(PAISES_DIR, { recursive: true });
 
@@ -197,6 +192,7 @@ async function main() {
   const mapa = registros.map(({ registro, arquivo, tags }) => ({
     nome: registro.nome,
     arquivo,
+    iso: registro.iso,
     bandeira: registro.bandeira,
     continente: registro.continente,
     capital: registro.capital,

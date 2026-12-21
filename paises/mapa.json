@@ -1,970 +1,8 @@
 [
   {
-    "nome": "África do Sul",
-    "arquivo": "africa_do_sul.json",
-    "bandeira": "https://flagcdn.com/w640/za.png",
-    "continente": "África",
-    "capital": "Pretória (executiva), Cidade do Cabo (legislativa), Bloemfontein (judiciária)",
-    "tags": [
-      "africa do sul",
-      "south africa",
-      "za",
-      "zaf"
-    ]
-  },
-  {
-    "nome": "Angola",
-    "arquivo": "angola.json",
-    "bandeira": "https://flagcdn.com/w640/ao.png",
-    "continente": "África",
-    "capital": "Luanda",
-    "tags": [
-      "angola",
-      "ao",
-      "ago"
-    ]
-  },
-  {
-    "nome": "Argélia",
-    "arquivo": "argelia.json",
-    "bandeira": "https://flagcdn.com/w640/dz.png",
-    "continente": "África",
-    "capital": "Argel",
-    "tags": [
-      "argelia",
-      "algeria",
-      "dz",
-      "dza"
-    ]
-  },
-  {
-    "nome": "Benim",
-    "arquivo": "benim.json",
-    "bandeira": "https://flagcdn.com/w640/bj.png",
-    "continente": "África",
-    "capital": "Porto Novo",
-    "tags": [
-      "benim",
-      "benin",
-      "bj",
-      "ben"
-    ]
-  },
-  {
-    "nome": "Botsuana",
-    "arquivo": "botsuana.json",
-    "bandeira": "https://flagcdn.com/w640/bw.png",
-    "continente": "África",
-    "capital": "Gaborone",
-    "tags": [
-      "botsuana",
-      "botswana",
-      "bw",
-      "bwa"
-    ]
-  },
-  {
-    "nome": "Burkina Faso",
-    "arquivo": "burkina_faso.json",
-    "bandeira": "https://flagcdn.com/w640/bf.png",
-    "continente": "África",
-    "capital": "Ouagadougou",
-    "tags": [
-      "burkina faso",
-      "bf",
-      "bfa"
-    ]
-  },
-  {
-    "nome": "Burundi",
-    "arquivo": "burundi.json",
-    "bandeira": "https://flagcdn.com/w640/bi.png",
-    "continente": "África",
-    "capital": "Gitega",
-    "tags": [
-      "burundi",
-      "bi",
-      "bdi"
-    ]
-  },
-  {
-    "nome": "Cabo Verde",
-    "arquivo": "cabo_verde.json",
-    "bandeira": "https://flagcdn.com/w640/cv.png",
-    "continente": "África",
-    "capital": "Praia",
-    "tags": [
-      "cabo verde",
-      "cape verde",
-      "cv",
-      "cpv"
-    ]
-  },
-  {
-    "nome": "Camarões",
-    "arquivo": "camaroes.json",
-    "bandeira": "https://flagcdn.com/w640/cm.png",
-    "continente": "África",
-    "capital": "Iauandé",
-    "tags": [
-      "camaroes",
-      "cameroon",
-      "cm",
-      "cmr"
-    ]
-  },
-  {
-    "nome": "Chade",
-    "arquivo": "chade.json",
-    "bandeira": "https://flagcdn.com/w640/td.png",
-    "continente": "África",
-    "capital": "N'Djamena",
-    "tags": [
-      "chade",
-      "chad",
-      "td",
-      "tcd"
-    ]
-  },
-  {
-    "nome": "Comores",
-    "arquivo": "comores.json",
-    "bandeira": "https://flagcdn.com/w640/km.png",
-    "continente": "África",
-    "capital": "Moroni",
-    "tags": [
-      "comores",
-      "comoros",
-      "km",
-      "com"
-    ]
-  },
-  {
-    "nome": "Congo",
-    "arquivo": "congo.json",
-    "bandeira": "https://flagcdn.com/w640/cg.png",
-    "continente": "África",
-    "capital": "Brazzaville",
-    "tags": [
-      "congo",
-      "republic of the congo",
-      "cg",
-      "cog",
-      "republica do congo",
-      "congo brazzaville"
-    ]
-  },
-  {
-    "nome": "Costa do Marfim",
-    "arquivo": "costa_do_marfim.json",
-    "bandeira": "https://flagcdn.com/w640/ci.png",
-    "continente": "África",
-    "capital": "Iamoussoukro",
-    "tags": [
-      "costa do marfim",
-      "ivory coast",
-      "ci",
-      "civ",
-      "cote d ivoire"
-    ]
-  },
-  {
-    "nome": "Djibuti",
-    "arquivo": "djibuti.json",
-    "bandeira": "https://flagcdn.com/w640/dj.png",
-    "continente": "África",
-    "capital": "Djibuti",
-    "tags": [
-      "djibuti",
-      "djibouti",
-      "dj",
-      "dji"
-    ]
-  },
-  {
-    "nome": "Egito",
-    "arquivo": "egito.json",
-    "bandeira": "https://flagcdn.com/w640/eg.png",
-    "continente": "África",
-    "capital": "Cairo",
-    "tags": [
-      "egito",
-      "egypt",
-      "eg",
-      "egy"
-    ]
-  },
-  {
-    "nome": "Eritreia",
-    "arquivo": "eritreia.json",
-    "bandeira": "https://flagcdn.com/w640/er.png",
-    "continente": "África",
-    "capital": "Asmara",
-    "tags": [
-      "eritreia",
-      "eritrea",
-      "er",
-      "eri"
-    ]
-  },
-  {
-    "nome": "Essuatíni",
-    "arquivo": "essuatini.json",
-    "bandeira": "https://flagcdn.com/w640/sz.png",
-    "continente": "África",
-    "capital": "Mbabane (Administrativa) / Lobamba (Real)",
-    "tags": [
-      "essuatini",
-      "eswatini",
-      "sz",
-      "swz",
-      "suazilandia",
-      "swaziland"
-    ]
-  },
-  {
-    "nome": "Etiópia",
-    "arquivo": "etiopia.json",
-    "bandeira": "https://flagcdn.com/w640/et.png",
-    "continente": "África",
-    "capital": "Adis Abeba",
-    "tags": [
-      "etiopia",
-      "ethiopia",
-      "et",
-      "eth"
-    ]
-  },
-  {
-    "nome": "Gabão",
-    "arquivo": "gabao.json",
-    "bandeira": "https://flagcdn.com/w640/ga.png",
-    "continente": "África",
-    "capital": "Libreville",
-    "tags": [
-      "gabao",
-      "gabon",
-      "ga",
-      "gab"
-    ]
-  },
-  {
-    "nome": "Gâmbia",
-    "arquivo": "gambia.json",
-    "bandeira": "https://flagcdn.com/w640/gm.png",
-    "continente": "África",
-    "capital": "Banjul",
-    "tags": [
-      "gambia",
-      "gm",
-      "gmb"
-    ]
-  },
-  {
-    "nome": "Gana",
-    "arquivo": "gana.json",
-    "bandeira": "https://flagcdn.com/w640/gh.png",
-    "continente": "África",
-    "capital": "Acra",
-    "tags": [
-      "gana",
-      "ghana",
-      "gh",
-      "gha"
-    ]
-  },
-  {
-    "nome": "Guiné",
-    "arquivo": "guine.json",
-    "bandeira": "https://flagcdn.com/w640/gn.png",
-    "continente": "África",
-    "capital": "Conacri",
-    "tags": [
-      "guine",
-      "guinea",
-      "gn",
-      "gin"
-    ]
-  },
-  {
-    "nome": "Guiné Equatorial",
-    "arquivo": "guine_equatorial.json",
-    "bandeira": "https://flagcdn.com/w640/gq.png",
-    "continente": "África",
-    "capital": "Cidade da Paz",
-    "tags": [
-      "guine equatorial",
-      "equatorial guinea",
-      "gq",
-      "gnq"
-    ]
-  },
-  {
-    "nome": "Guiné-Bissau",
-    "arquivo": "guine_bissau.json",
-    "bandeira": "https://flagcdn.com/w640/gw.png",
-    "continente": "África",
-    "capital": "Bissau",
-    "tags": [
-      "guine bissau",
-      "guinea bissau",
-      "gw",
-      "gnb"
-    ]
-  },
-  {
-    "nome": "Lesoto",
-    "arquivo": "lesoto.json",
-    "bandeira": "https://flagcdn.com/w640/ls.png",
-    "continente": "África",
-    "capital": "Maseru",
-    "tags": [
-      "lesoto",
-      "lesotho",
-      "ls",
-      "lso"
-    ]
-  },
-  {
-    "nome": "Libéria",
-    "arquivo": "liberia.json",
-    "bandeira": "https://flagcdn.com/w640/lr.png",
-    "continente": "África",
-    "capital": "Monróvia",
-    "tags": [
-      "liberia",
-      "lr",
-      "lbr"
-    ]
-  },
-  {
-    "nome": "Líbia",
-    "arquivo": "libia.json",
-    "bandeira": "https://flagcdn.com/w640/ly.png",
-    "continente": "África",
-    "capital": "Trípoli",
-    "tags": [
-      "libia",
-      "libya",
-      "ly",
-      "lby"
-    ]
-  },
-  {
-    "nome": "Madagascar",
-    "arquivo": "madagascar.json",
-    "bandeira": "https://flagcdn.com/w640/mg.png",
-    "continente": "África",
-    "capital": "Antananarivo",
-    "tags": [
-      "madagascar",
-      "mg",
-      "mdg"
-    ]
-  },
-  {
-    "nome": "Malawi",
-    "arquivo": "malawi.json",
-    "bandeira": "https://flagcdn.com/w640/mw.png",
-    "continente": "África",
-    "capital": "Lilongwe",
-    "tags": [
-      "malawi",
-      "mw",
-      "mwi"
-    ]
-  },
-  {
-    "nome": "Mali",
-    "arquivo": "mali.json",
-    "bandeira": "https://flagcdn.com/w640/ml.png",
-    "continente": "África",
-    "capital": "Bamako",
-    "tags": [
-      "mali",
-      "ml",
-      "mli"
-    ]
-  },
-  {
-    "nome": "Marrocos",
-    "arquivo": "marrocos.json",
-    "bandeira": "https://flagcdn.com/w640/ma.png",
-    "continente": "África",
-    "capital": "Rabat",
-    "tags": [
-      "marrocos",
-      "morocco",
-      "ma",
-      "mar"
-    ]
-  },
-  {
-    "nome": "Maurício",
-    "arquivo": "mauricio.json",
-    "bandeira": "https://flagcdn.com/w640/mu.png",
-    "continente": "África",
-    "capital": "Porto Luís",
-    "tags": [
-      "mauricio",
-      "mauritius",
-      "mu",
-      "mus"
-    ]
-  },
-  {
-    "nome": "Mauritânia",
-    "arquivo": "mauritania.json",
-    "bandeira": "https://flagcdn.com/w640/mr.png",
-    "continente": "África",
-    "capital": "Nuaquexote",
-    "tags": [
-      "mauritania",
-      "mr",
-      "mrt"
-    ]
-  },
-  {
-    "nome": "Moçambique",
-    "arquivo": "mocambique.json",
-    "bandeira": "https://flagcdn.com/w640/mz.png",
-    "continente": "África",
-    "capital": "Maputo",
-    "tags": [
-      "mocambique",
-      "mozambique",
-      "mz",
-      "moz"
-    ]
-  },
-  {
-    "nome": "Namíbia",
-    "arquivo": "namibia.json",
-    "bandeira": "https://flagcdn.com/w640/na.png",
-    "continente": "África",
-    "capital": "Windhoek",
-    "tags": [
-      "namibia",
-      "na",
-      "nam"
-    ]
-  },
-  {
-    "nome": "Níger",
-    "arquivo": "niger.json",
-    "bandeira": "https://flagcdn.com/w640/ne.png",
-    "continente": "África",
-    "capital": "Niamei",
-    "tags": [
-      "niger",
-      "ne",
-      "ner"
-    ]
-  },
-  {
-    "nome": "Nigéria",
-    "arquivo": "nigeria.json",
-    "bandeira": "https://flagcdn.com/w640/ng.png",
-    "continente": "África",
-    "capital": "Abuja",
-    "tags": [
-      "nigeria",
-      "ng",
-      "nga"
-    ]
-  },
-  {
-    "nome": "Quênia",
-    "arquivo": "quenia.json",
-    "bandeira": "https://flagcdn.com/w640/ke.png",
-    "continente": "África",
-    "capital": "Nairóbi",
-    "tags": [
-      "quenia",
-      "kenya",
-      "ke",
-      "ken"
-    ]
-  },
-  {
-    "nome": "República Centro-Africana",
-    "arquivo": "republica_centro_africana.json",
-    "bandeira": "https://flagcdn.com/w640/cf.png",
-    "continente": "África",
-    "capital": "Bangui",
-    "tags": [
-      "republica centro africana",
-      "central african republic",
-      "cf",
-      "caf"
-    ]
-  },
-  {
-    "nome": "República Democrática do Congo",
-    "arquivo": "republica_democratica_do_congo.json",
-    "bandeira": "https://flagcdn.com/w640/cd.png",
-    "continente": "África",
-    "capital": "Kinshasa",
-    "tags": [
-      "republica democratica do congo",
-      "dr congo",
-      "cd",
-      "cod",
-      "rdc",
-      "rd congo",
-      "congo democrata",
-      "drc"
-    ]
-  },
-  {
-    "nome": "Ruanda",
-    "arquivo": "ruanda.json",
-    "bandeira": "https://flagcdn.com/w640/rw.png",
-    "continente": "África",
-    "capital": "Kigali",
-    "tags": [
-      "ruanda",
-      "rwanda",
-      "rw",
-      "rwa"
-    ]
-  },
-  {
-    "nome": "São Tomé e Príncipe",
-    "arquivo": "sao_tome_e_principe.json",
-    "bandeira": "https://flagcdn.com/w640/st.png",
-    "continente": "África",
-    "capital": "São Tomé",
-    "tags": [
-      "sao tome e principe",
-      "sao tome and principe",
-      "st",
-      "stp"
-    ]
-  },
-  {
-    "nome": "Seicheles",
-    "arquivo": "seicheles.json",
-    "bandeira": "https://flagcdn.com/w640/sc.png",
-    "continente": "África",
-    "capital": "Vitória",
-    "tags": [
-      "seicheles",
-      "seychelles",
-      "sc",
-      "syc"
-    ]
-  },
-  {
-    "nome": "Senegal",
-    "arquivo": "senegal.json",
-    "bandeira": "https://flagcdn.com/w640/sn.png",
-    "continente": "África",
-    "capital": "Dacar",
-    "tags": [
-      "senegal",
-      "sn",
-      "sen"
-    ]
-  },
-  {
-    "nome": "Serra Leoa",
-    "arquivo": "serra_leoa.json",
-    "bandeira": "https://flagcdn.com/w640/sl.png",
-    "continente": "África",
-    "capital": "Freetown",
-    "tags": [
-      "serra leoa",
-      "sierra leone",
-      "sl",
-      "sle"
-    ]
-  },
-  {
-    "nome": "Somália",
-    "arquivo": "somalia.json",
-    "bandeira": "https://flagcdn.com/w640/so.png",
-    "continente": "África",
-    "capital": "Mogadíscio",
-    "tags": [
-      "somalia",
-      "so",
-      "som"
-    ]
-  },
-  {
-    "nome": "Sudão",
-    "arquivo": "sudao.json",
-    "bandeira": "https://flagcdn.com/w640/sd.png",
-    "continente": "África",
-    "capital": "Cartum",
-    "tags": [
-      "sudao",
-      "sudan",
-      "sd",
-      "sdn"
-    ]
-  },
-  {
-    "nome": "Sudão do Sul",
-    "arquivo": "sudao_do_sul.json",
-    "bandeira": "https://flagcdn.com/w640/ss.png",
-    "continente": "África",
-    "capital": "Juba",
-    "tags": [
-      "sudao do sul",
-      "south sudan",
-      "ss",
-      "ssd"
-    ]
-  },
-  {
-    "nome": "Tanzânia",
-    "arquivo": "tanzania.json",
-    "bandeira": "https://flagcdn.com/w640/tz.png",
-    "continente": "África",
-    "capital": "Dodoma",
-    "tags": [
-      "tanzania",
-      "tz",
-      "tza"
-    ]
-  },
-  {
-    "nome": "Togo",
-    "arquivo": "togo.json",
-    "bandeira": "https://flagcdn.com/w640/tg.png",
-    "continente": "África",
-    "capital": "Lomé",
-    "tags": [
-      "togo",
-      "tg",
-      "tgo"
-    ]
-  },
-  {
-    "nome": "Tunísia",
-    "arquivo": "tunisia.json",
-    "bandeira": "https://flagcdn.com/w640/tn.png",
-    "continente": "África",
-    "capital": "Túnis",
-    "tags": [
-      "tunisia",
-      "tn",
-      "tun"
-    ]
-  },
-  {
-    "nome": "Uganda",
-    "arquivo": "uganda.json",
-    "bandeira": "https://flagcdn.com/w640/ug.png",
-    "continente": "África",
-    "capital": "Kampala",
-    "tags": [
-      "uganda",
-      "ug",
-      "uga"
-    ]
-  },
-  {
-    "nome": "Zâmbia",
-    "arquivo": "zambia.json",
-    "bandeira": "https://flagcdn.com/w640/zm.png",
-    "continente": "África",
-    "capital": "Lusaca",
-    "tags": [
-      "zambia",
-      "zm",
-      "zmb"
-    ]
-  },
-  {
-    "nome": "Zimbabwe",
-    "arquivo": "zimbabwe.json",
-    "bandeira": "https://flagcdn.com/w640/zw.png",
-    "continente": "África",
-    "capital": "Harare",
-    "tags": [
-      "zimbabwe",
-      "zw",
-      "zwe"
-    ]
-  },
-  {
-    "nome": "Belize",
-    "arquivo": "belize.json",
-    "bandeira": "https://flagcdn.com/w640/bz.png",
-    "continente": "América Central",
-    "capital": "Belmopan",
-    "tags": [
-      "belize",
-      "bz",
-      "blz"
-    ]
-  },
-  {
-    "nome": "Costa Rica",
-    "arquivo": "costa_rica.json",
-    "bandeira": "https://flagcdn.com/w640/cr.png",
-    "continente": "América Central",
-    "capital": "San José",
-    "tags": [
-      "costa rica",
-      "cr",
-      "cri"
-    ]
-  },
-  {
-    "nome": "El Salvador",
-    "arquivo": "el_salvador.json",
-    "bandeira": "https://flagcdn.com/w640/sv.png",
-    "continente": "América Central",
-    "capital": "San Salvador",
-    "tags": [
-      "el salvador",
-      "sv",
-      "slv"
-    ]
-  },
-  {
-    "nome": "Guatemala",
-    "arquivo": "guatemala.json",
-    "bandeira": "https://flagcdn.com/w640/gt.png",
-    "continente": "América Central",
-    "capital": "Cidade da Guatemala",
-    "tags": [
-      "guatemala",
-      "gt",
-      "gtm"
-    ]
-  },
-  {
-    "nome": "Honduras",
-    "arquivo": "honduras.json",
-    "bandeira": "https://flagcdn.com/w640/hn.png",
-    "continente": "América Central",
-    "capital": "Tegucigalpa",
-    "tags": [
-      "honduras",
-      "hn",
-      "hnd"
-    ]
-  },
-  {
-    "nome": "Nicarágua",
-    "arquivo": "nicaragua.json",
-    "bandeira": "https://flagcdn.com/w640/ni.png",
-    "continente": "América Central",
-    "capital": "Manágua",
-    "tags": [
-      "nicaragua",
-      "ni",
-      "nic"
-    ]
-  },
-  {
-    "nome": "Panamá",
-    "arquivo": "panama.json",
-    "bandeira": "https://flagcdn.com/w640/pa.png",
-    "continente": "América Central",
-    "capital": "Cidade do Panamá",
-    "tags": [
-      "panama",
-      "pa",
-      "pan"
-    ]
-  },
-  {
-    "nome": "Canadá",
-    "arquivo": "canada.json",
-    "bandeira": "https://flagcdn.com/w640/ca.png",
-    "continente": "América do Norte",
-    "capital": "Ottawa",
-    "tags": [
-      "canada",
-      "ca",
-      "can"
-    ]
-  },
-  {
-    "nome": "Estados Unidos",
-    "arquivo": "estados_unidos.json",
-    "bandeira": "https://flagcdn.com/w640/us.png",
-    "continente": "América do Norte",
-    "capital": "Washington, D.C.",
-    "tags": [
-      "estados unidos",
-      "united states",
-      "us",
-      "usa",
-      "eua",
-      "america"
-    ]
-  },
-  {
-    "nome": "México",
-    "arquivo": "mexico.json",
-    "bandeira": "https://flagcdn.com/w640/mx.png",
-    "continente": "América do Norte",
-    "capital": "Cidade do México",
-    "tags": [
-      "mexico",
-      "mx",
-      "mex"
-    ]
-  },
-  {
-    "nome": "Argentina",
-    "arquivo": "argentina.json",
-    "bandeira": "https://flagcdn.com/w640/ar.png",
-    "continente": "América do Sul",
-    "capital": "Buenos Aires",
-    "tags": [
-      "argentina",
-      "ar",
-      "arg"
-    ]
-  },
-  {
-    "nome": "Bolívia",
-    "arquivo": "bolivia.json",
-    "bandeira": "https://flagcdn.com/w640/bo.png",
-    "continente": "América do Sul",
-    "capital": "Sucre (Constitucional) / La Paz (Sede de Governo)",
-    "tags": [
-      "bolivia",
-      "bo",
-      "bol"
-    ]
-  },
-  {
-    "nome": "Brasil",
-    "arquivo": "brasil.json",
-    "bandeira": "https://flagcdn.com/w640/br.png",
-    "continente": "América do Sul",
-    "capital": "Brasília",
-    "tags": [
-      "brasil",
-      "brazil",
-      "br",
-      "bra"
-    ]
-  },
-  {
-    "nome": "Chile",
-    "arquivo": "chile.json",
-    "bandeira": "https://flagcdn.com/w640/cl.png",
-    "continente": "América do Sul",
-    "capital": "Santiago",
-    "tags": [
-      "chile",
-      "cl",
-      "chl"
-    ]
-  },
-  {
-    "nome": "Colômbia",
-    "arquivo": "colombia.json",
-    "bandeira": "https://flagcdn.com/w640/co.png",
-    "continente": "América do Sul",
-    "capital": "Bogotá",
-    "tags": [
-      "colombia",
-      "co",
-      "col"
-    ]
-  },
-  {
-    "nome": "Equador",
-    "arquivo": "equador.json",
-    "bandeira": "https://flagcdn.com/w640/ec.png",
-    "continente": "América do Sul",
-    "capital": "Quito",
-    "tags": [
-      "equador",
-      "ecuador",
-      "ec",
-      "ecu"
-    ]
-  },
-  {
-    "nome": "Guiana",
-    "arquivo": "guiana.json",
-    "bandeira": "https://flagcdn.com/w640/gy.png",
-    "continente": "América do Sul",
-    "capital": "Georgetown",
-    "tags": [
-      "guiana",
-      "guyana",
-      "gy",
-      "guy"
-    ]
-  },
-  {
-    "nome": "Paraguai",
-    "arquivo": "paraguai.json",
-    "bandeira": "https://flagcdn.com/w640/py.png",
-    "continente": "América do Sul",
-    "capital": "Assunção",
-    "tags": [
-      "paraguai",
-      "paraguay",
-      "py",
-      "pry"
-    ]
-  },
-  {
-    "nome": "Peru",
-    "arquivo": "peru.json",
-    "bandeira": "https://flagcdn.com/w640/pe.png",
-    "continente": "América do Sul",
-    "capital": "Lima",
-    "tags": [
-      "peru",
-      "pe",
-      "per"
-    ]
-  },
-  {
-    "nome": "Suriname",
-    "arquivo": "suriname.json",
-    "bandeira": "https://flagcdn.com/w640/sr.png",
-    "continente": "América do Sul",
-    "capital": "Paramaribo",
-    "tags": [
-      "suriname",
-      "sr",
-      "sur"
-    ]
-  },
-  {
-    "nome": "Uruguai",
-    "arquivo": "uruguai.json",
-    "bandeira": "https://flagcdn.com/w640/uy.png",
-    "continente": "América do Sul",
-    "capital": "Montevidéu",
-    "tags": [
-      "uruguai",
-      "uruguay",
-      "uy",
-      "ury"
-    ]
-  },
-  {
-    "nome": "Venezuela",
-    "arquivo": "venezuela.json",
-    "bandeira": "https://flagcdn.com/w640/ve.png",
-    "continente": "América do Sul",
-    "capital": "Caracas",
-    "tags": [
-      "venezuela",
-      "ve",
-      "ven"
-    ]
-  },
-  {
     "nome": "Afeganistão",
     "arquivo": "afeganistao.json",
+    "iso": "AF",
     "bandeira": "https://flagcdn.com/w640/af.png",
     "continente": "Ásia",
     "capital": "Cabul",
@@ -976,763 +14,23 @@
     ]
   },
   {
-    "nome": "Arábia Saudita",
-    "arquivo": "arabia_saudita.json",
-    "bandeira": "https://flagcdn.com/w640/sa.png",
-    "continente": "Ásia",
-    "capital": "Riade",
+    "nome": "África do Sul",
+    "arquivo": "africa_do_sul.json",
+    "iso": "ZA",
+    "bandeira": "https://flagcdn.com/w640/za.png",
+    "continente": "África",
+    "capital": "Pretória (executiva), Cidade do Cabo (legislativa), Bloemfontein (judiciária)",
     "tags": [
-      "arabia saudita",
-      "saudi arabia",
-      "sa",
-      "sau"
-    ]
-  },
-  {
-    "nome": "Armênia",
-    "arquivo": "armenia.json",
-    "bandeira": "https://flagcdn.com/w640/am.png",
-    "continente": "Ásia",
-    "capital": "Yerevan",
-    "tags": [
-      "armenia",
-      "am",
-      "arm"
-    ]
-  },
-  {
-    "nome": "Azerbaijão",
-    "arquivo": "azerbaijao.json",
-    "bandeira": "https://flagcdn.com/w640/az.png",
-    "continente": "Ásia",
-    "capital": "Baku",
-    "tags": [
-      "azerbaijao",
-      "azerbaijan",
-      "az",
-      "aze"
-    ]
-  },
-  {
-    "nome": "Bangladesh",
-    "arquivo": "bangladesh.json",
-    "bandeira": "https://flagcdn.com/w640/bd.png",
-    "continente": "Ásia",
-    "capital": "Daca",
-    "tags": [
-      "bangladesh",
-      "bd",
-      "bgd"
-    ]
-  },
-  {
-    "nome": "Barein",
-    "arquivo": "barein.json",
-    "bandeira": "https://flagcdn.com/w640/bh.png",
-    "continente": "Ásia",
-    "capital": "Manama",
-    "tags": [
-      "barein",
-      "bahrain",
-      "bh",
-      "bhr"
-    ]
-  },
-  {
-    "nome": "Brunei",
-    "arquivo": "brunei.json",
-    "bandeira": "https://flagcdn.com/w640/bn.png",
-    "continente": "Ásia",
-    "capital": "Bandar Seri Begawan",
-    "tags": [
-      "brunei",
-      "bn",
-      "brn"
-    ]
-  },
-  {
-    "nome": "Butão",
-    "arquivo": "butao.json",
-    "bandeira": "https://flagcdn.com/w640/bt.png",
-    "continente": "Ásia",
-    "capital": "Thimphu",
-    "tags": [
-      "butao",
-      "bhutan",
-      "bt",
-      "btn"
-    ]
-  },
-  {
-    "nome": "Camboja",
-    "arquivo": "camboja.json",
-    "bandeira": "https://flagcdn.com/w640/kh.png",
-    "continente": "Ásia",
-    "capital": "Phnom Penh",
-    "tags": [
-      "camboja",
-      "cambodia",
-      "kh",
-      "khm"
-    ]
-  },
-  {
-    "nome": "Catar",
-    "arquivo": "catar.json",
-    "bandeira": "https://flagcdn.com/w640/qa.png",
-    "continente": "Ásia",
-    "capital": "Doha",
-    "tags": [
-      "catar",
-      "qatar",
-      "qa",
-      "qat"
-    ]
-  },
-  {
-    "nome": "Cazaquistão",
-    "arquivo": "cazaquistao.json",
-    "bandeira": "https://flagcdn.com/w640/kz.png",
-    "continente": "Ásia",
-    "capital": "Astana",
-    "tags": [
-      "cazaquistao",
-      "kazakhstan",
-      "kz",
-      "kaz"
-    ]
-  },
-  {
-    "nome": "China",
-    "arquivo": "china.json",
-    "bandeira": "https://flagcdn.com/w640/cn.png",
-    "continente": "Ásia",
-    "capital": "Pequim",
-    "tags": [
-      "china",
-      "cn",
-      "chn"
-    ]
-  },
-  {
-    "nome": "Coreia do Norte",
-    "arquivo": "coreia_do_norte.json",
-    "bandeira": "https://flagcdn.com/w640/kp.png",
-    "continente": "Ásia",
-    "capital": "Pyongyang",
-    "tags": [
-      "coreia do norte",
-      "north korea",
-      "kp",
-      "prk"
-    ]
-  },
-  {
-    "nome": "Coreia do Sul",
-    "arquivo": "coreia_do_sul.json",
-    "bandeira": "https://flagcdn.com/w640/kr.png",
-    "continente": "Ásia",
-    "capital": "Seul",
-    "tags": [
-      "coreia do sul",
-      "south korea",
-      "kr",
-      "kor",
-      "coreia"
-    ]
-  },
-  {
-    "nome": "Emirados Árabes Unidos",
-    "arquivo": "emirados_arabes_unidos.json",
-    "bandeira": "https://flagcdn.com/w640/ae.png",
-    "continente": "Ásia",
-    "capital": "Abu Dhabi",
-    "tags": [
-      "emirados arabes unidos",
-      "united arab emirates",
-      "ae",
-      "are",
-      "uae",
-      "eau",
-      "dubai"
-    ]
-  },
-  {
-    "nome": "Filipinas",
-    "arquivo": "filipinas.json",
-    "bandeira": "https://flagcdn.com/w640/ph.png",
-    "continente": "Ásia",
-    "capital": "Manila",
-    "tags": [
-      "filipinas",
-      "philippines",
-      "ph",
-      "phl"
-    ]
-  },
-  {
-    "nome": "Geórgia",
-    "arquivo": "georgia.json",
-    "bandeira": "https://flagcdn.com/w640/ge.png",
-    "continente": "Ásia",
-    "capital": "Tbilisi",
-    "tags": [
-      "georgia",
-      "ge",
-      "geo"
-    ]
-  },
-  {
-    "nome": "Iêmen",
-    "arquivo": "iemen.json",
-    "bandeira": "https://flagcdn.com/w640/ye.png",
-    "continente": "Ásia",
-    "capital": "Sanaã",
-    "tags": [
-      "iemen",
-      "yemen",
-      "ye",
-      "yem"
-    ]
-  },
-  {
-    "nome": "Índia",
-    "arquivo": "india.json",
-    "bandeira": "https://flagcdn.com/w640/in.png",
-    "continente": "Ásia",
-    "capital": "Nova Délhi",
-    "tags": [
-      "india",
-      "in",
-      "ind"
-    ]
-  },
-  {
-    "nome": "Indonésia",
-    "arquivo": "indonesia.json",
-    "bandeira": "https://flagcdn.com/w640/id.png",
-    "continente": "Ásia",
-    "capital": "Jacarta",
-    "tags": [
-      "indonesia",
-      "id",
-      "idn"
-    ]
-  },
-  {
-    "nome": "Irã",
-    "arquivo": "ira.json",
-    "bandeira": "https://flagcdn.com/w640/ir.png",
-    "continente": "Ásia",
-    "capital": "Teerã",
-    "tags": [
-      "ira",
-      "iran",
-      "ir",
-      "irn",
-      "persia"
-    ]
-  },
-  {
-    "nome": "Iraque",
-    "arquivo": "iraque.json",
-    "bandeira": "https://flagcdn.com/w640/iq.png",
-    "continente": "Ásia",
-    "capital": "Bagdá",
-    "tags": [
-      "iraque",
-      "iraq",
-      "iq",
-      "irq"
-    ]
-  },
-  {
-    "nome": "Israel",
-    "arquivo": "israel.json",
-    "bandeira": "https://flagcdn.com/w640/il.png",
-    "continente": "Ásia",
-    "capital": "Jerusalém",
-    "tags": [
-      "israel",
-      "il",
-      "isr"
-    ]
-  },
-  {
-    "nome": "Japão",
-    "arquivo": "japao.json",
-    "bandeira": "https://flagcdn.com/w640/jp.png",
-    "continente": "Ásia",
-    "capital": "Tokyo",
-    "tags": [
-      "japao",
-      "japan",
-      "jp",
-      "jpn"
-    ]
-  },
-  {
-    "nome": "Jordânia",
-    "arquivo": "jordania.json",
-    "bandeira": "https://flagcdn.com/w640/jo.png",
-    "continente": "Ásia",
-    "capital": "Amã",
-    "tags": [
-      "jordania",
-      "jordan",
-      "jo",
-      "jor"
-    ]
-  },
-  {
-    "nome": "Kuwait",
-    "arquivo": "kuwait.json",
-    "bandeira": "https://flagcdn.com/w640/kw.png",
-    "continente": "Ásia",
-    "capital": "Cidade do Kuwait",
-    "tags": [
-      "kuwait",
-      "kw",
-      "kwt"
-    ]
-  },
-  {
-    "nome": "Laos",
-    "arquivo": "laos.json",
-    "bandeira": "https://flagcdn.com/w640/la.png",
-    "continente": "Ásia",
-    "capital": "Vientiane",
-    "tags": [
-      "laos",
-      "la",
-      "lao"
-    ]
-  },
-  {
-    "nome": "Líbano",
-    "arquivo": "libano.json",
-    "bandeira": "https://flagcdn.com/w640/lb.png",
-    "continente": "Ásia",
-    "capital": "Beirute",
-    "tags": [
-      "libano",
-      "lebanon",
-      "lb",
-      "lbn"
-    ]
-  },
-  {
-    "nome": "Malásia",
-    "arquivo": "malasia.json",
-    "bandeira": "https://flagcdn.com/w640/my.png",
-    "continente": "Ásia",
-    "capital": "Kuala Lumpur",
-    "tags": [
-      "malasia",
-      "malaysia",
-      "my",
-      "mys"
-    ]
-  },
-  {
-    "nome": "Maldivas",
-    "arquivo": "maldivas.json",
-    "bandeira": "https://flagcdn.com/w640/mv.png",
-    "continente": "Ásia",
-    "capital": "Malé",
-    "tags": [
-      "maldivas",
-      "maldives",
-      "mv",
-      "mdv"
-    ]
-  },
-  {
-    "nome": "Mongólia",
-    "arquivo": "mongolia.json",
-    "bandeira": "https://flagcdn.com/w640/mn.png",
-    "continente": "Ásia",
-    "capital": "Ulan Bator",
-    "tags": [
-      "mongolia",
-      "mn",
-      "mng"
-    ]
-  },
-  {
-    "nome": "Myanmar",
-    "arquivo": "myanmar.json",
-    "bandeira": "https://flagcdn.com/w640/mm.png",
-    "continente": "Ásia",
-    "capital": "Naypyidaw",
-    "tags": [
-      "myanmar",
-      "mm",
-      "mmr",
-      "mianmar",
-      "burma"
-    ]
-  },
-  {
-    "nome": "Nepal",
-    "arquivo": "nepal.json",
-    "bandeira": "https://flagcdn.com/w640/np.png",
-    "continente": "Ásia",
-    "capital": "Catmandu",
-    "tags": [
-      "nepal",
-      "np",
-      "npl"
-    ]
-  },
-  {
-    "nome": "Omã",
-    "arquivo": "oma.json",
-    "bandeira": "https://flagcdn.com/w640/om.png",
-    "continente": "Ásia",
-    "capital": "Mascate",
-    "tags": [
-      "oma",
-      "oman",
-      "om",
-      "omn"
-    ]
-  },
-  {
-    "nome": "Palestina",
-    "arquivo": "palestina.json",
-    "bandeira": "https://flagcdn.com/w640/ps.png",
-    "continente": "Ásia",
-    "capital": "Ramalá",
-    "tags": [
-      "palestina",
-      "palestine",
-      "ps",
-      "pse"
-    ]
-  },
-  {
-    "nome": "Paquistão",
-    "arquivo": "paquistao.json",
-    "bandeira": "https://flagcdn.com/w640/pk.png",
-    "continente": "Ásia",
-    "capital": "Islamabad",
-    "tags": [
-      "paquistao",
-      "pakistan",
-      "pk",
-      "pak"
-    ]
-  },
-  {
-    "nome": "Quirguistão",
-    "arquivo": "quirguistao.json",
-    "bandeira": "https://flagcdn.com/w640/kg.png",
-    "continente": "Ásia",
-    "capital": "Bishkek",
-    "tags": [
-      "quirguistao",
-      "kyrgyzstan",
-      "kg",
-      "kgz"
-    ]
-  },
-  {
-    "nome": "Singapura",
-    "arquivo": "singapura.json",
-    "bandeira": "https://flagcdn.com/w640/sg.png",
-    "continente": "Ásia",
-    "capital": "Singapura",
-    "tags": [
-      "singapura",
-      "singapore",
-      "sg",
-      "sgp"
-    ]
-  },
-  {
-    "nome": "Síria",
-    "arquivo": "siria.json",
-    "bandeira": "https://flagcdn.com/w640/sy.png",
-    "continente": "Ásia",
-    "capital": "Damasco",
-    "tags": [
-      "siria",
-      "syria",
-      "sy",
-      "syr"
-    ]
-  },
-  {
-    "nome": "Sri Lanka",
-    "arquivo": "sri_lanka.json",
-    "bandeira": "https://flagcdn.com/w640/lk.png",
-    "continente": "Ásia",
-    "capital": "Sri Jayawardenepura Kotte (oficial) / Colombo (comercial)",
-    "tags": [
-      "sri lanka",
-      "lk",
-      "lka"
-    ]
-  },
-  {
-    "nome": "Tailândia",
-    "arquivo": "tailandia.json",
-    "bandeira": "https://flagcdn.com/w640/th.png",
-    "continente": "Ásia",
-    "capital": "Bancoque",
-    "tags": [
-      "tailandia",
-      "thailand",
-      "th",
-      "tha"
-    ]
-  },
-  {
-    "nome": "Tajiquistão",
-    "arquivo": "tajiquistao.json",
-    "bandeira": "https://flagcdn.com/w640/tj.png",
-    "continente": "Ásia",
-    "capital": "Duxambé",
-    "tags": [
-      "tajiquistao",
-      "tajikistan",
-      "tj",
-      "tjk"
-    ]
-  },
-  {
-    "nome": "Timor-Leste",
-    "arquivo": "timor_leste.json",
-    "bandeira": "https://flagcdn.com/w640/tl.png",
-    "continente": "Ásia",
-    "capital": "Díli",
-    "tags": [
-      "timor leste",
-      "tl",
-      "tls",
-      "east timor"
-    ]
-  },
-  {
-    "nome": "Turcomenistão",
-    "arquivo": "turcomenistao.json",
-    "bandeira": "https://flagcdn.com/w640/tm.png",
-    "continente": "Ásia",
-    "capital": "Ashgabat",
-    "tags": [
-      "turcomenistao",
-      "turkmenistan",
-      "tm",
-      "tkm"
-    ]
-  },
-  {
-    "nome": "Turquia",
-    "arquivo": "turquia.json",
-    "bandeira": "https://flagcdn.com/w640/tr.png",
-    "continente": "Ásia",
-    "capital": "Ancara",
-    "tags": [
-      "turquia",
-      "turkey",
-      "tr",
-      "tur",
-      "turkiye"
-    ]
-  },
-  {
-    "nome": "Uzbequistão",
-    "arquivo": "uzbequistao.json",
-    "bandeira": "https://flagcdn.com/w640/uz.png",
-    "continente": "Ásia",
-    "capital": "Tashkent",
-    "tags": [
-      "uzbequistao",
-      "uzbekistan",
-      "uz",
-      "uzb"
-    ]
-  },
-  {
-    "nome": "Vietnã",
-    "arquivo": "vietna.json",
-    "bandeira": "https://flagcdn.com/w640/vn.png",
-    "continente": "Ásia",
-    "capital": "Hanói",
-    "tags": [
-      "vietna",
-      "vietnam",
-      "vn",
-      "vnm"
-    ]
-  },
-  {
-    "nome": "Antígua e Barbuda",
-    "arquivo": "antigua_e_barbuda.json",
-    "bandeira": "https://flagcdn.com/w640/ag.png",
-    "continente": "Caribe",
-    "capital": "Saint John's",
-    "tags": [
-      "antigua e barbuda",
-      "antigua and barbuda",
-      "ag",
-      "atg"
-    ]
-  },
-  {
-    "nome": "Bahamas",
-    "arquivo": "bahamas.json",
-    "bandeira": "https://flagcdn.com/w640/bs.png",
-    "continente": "Caribe",
-    "capital": "Nassau",
-    "tags": [
-      "bahamas",
-      "bs",
-      "bhs"
-    ]
-  },
-  {
-    "nome": "Barbados",
-    "arquivo": "barbados.json",
-    "bandeira": "https://flagcdn.com/w640/bb.png",
-    "continente": "Caribe",
-    "capital": "Bridgetown",
-    "tags": [
-      "barbados",
-      "bb",
-      "brb"
-    ]
-  },
-  {
-    "nome": "Cuba",
-    "arquivo": "cuba.json",
-    "bandeira": "https://flagcdn.com/w640/cu.png",
-    "continente": "Caribe",
-    "capital": "Havana",
-    "tags": [
-      "cuba",
-      "cu",
-      "cub"
-    ]
-  },
-  {
-    "nome": "Dominica",
-    "arquivo": "dominica.json",
-    "bandeira": "https://flagcdn.com/w640/dm.png",
-    "continente": "Caribe",
-    "capital": "Roseau",
-    "tags": [
-      "dominica",
-      "dm",
-      "dma"
-    ]
-  },
-  {
-    "nome": "Granada",
-    "arquivo": "granada.json",
-    "bandeira": "https://flagcdn.com/w640/gd.png",
-    "continente": "Caribe",
-    "capital": "Saint George's",
-    "tags": [
-      "granada",
-      "grenada",
-      "gd",
-      "grd"
-    ]
-  },
-  {
-    "nome": "Haiti",
-    "arquivo": "haiti.json",
-    "bandeira": "https://flagcdn.com/w640/ht.png",
-    "continente": "Caribe",
-    "capital": "Porto Príncipe",
-    "tags": [
-      "haiti",
-      "ht",
-      "hti"
-    ]
-  },
-  {
-    "nome": "Jamaica",
-    "arquivo": "jamaica.json",
-    "bandeira": "https://flagcdn.com/w640/jm.png",
-    "continente": "Caribe",
-    "capital": "Kingston",
-    "tags": [
-      "jamaica",
-      "jm",
-      "jam"
-    ]
-  },
-  {
-    "nome": "República Dominicana",
-    "arquivo": "republica_dominicana.json",
-    "bandeira": "https://flagcdn.com/w640/do.png",
-    "continente": "Caribe",
-    "capital": "Santo Domingo",
-    "tags": [
-      "republica dominicana",
-      "dominican republic",
-      "do",
-      "dom"
-    ]
-  },
-  {
-    "nome": "Santa Lúcia",
-    "arquivo": "santa_lucia.json",
-    "bandeira": "https://flagcdn.com/w640/lc.png",
-    "continente": "Caribe",
-    "capital": "Castries",
-    "tags": [
-      "santa lucia",
-      "saint lucia",
-      "lc",
-      "lca"
-    ]
-  },
-  {
-    "nome": "São Cristóvão e Nevis",
-    "arquivo": "sao_cristovao_e_nevis.json",
-    "bandeira": "https://flagcdn.com/w640/kn.png",
-    "continente": "Caribe",
-    "capital": "Basseterre",
-    "tags": [
-      "sao cristovao e nevis",
-      "saint kitts and nevis",
-      "kn",
-      "kna"
-    ]
-  },
-  {
-    "nome": "São Vicente e Granadinas",
-    "arquivo": "sao_vicente_e_granadinas.json",
-    "bandeira": "https://flagcdn.com/w640/vc.png",
-    "continente": "Caribe",
-    "capital": "Kingstown",
-    "tags": [
-      "sao vicente e granadinas",
-      "saint vincent and the grenadines",
-      "vc",
-      "vct"
-    ]
-  },
-  {
-    "nome": "Trinidad e Tobago",
-    "arquivo": "trinidad_e_tobago.json",
-    "bandeira": "https://flagcdn.com/w640/tt.png",
-    "continente": "Caribe",
-    "capital": "Porto de Espanha",
-    "tags": [
-      "trinidad e tobago",
-      "trinidad and tobago",
-      "tt",
-      "tto"
+      "africa do sul",
+      "south africa",
+      "za",
+      "zaf"
     ]
   },
   {
     "nome": "Albânia",
     "arquivo": "albania.json",
+    "iso": "AL",
     "bandeira": "https://flagcdn.com/w640/al.png",
     "continente": "Europa",
     "capital": "Tirana",
@@ -1745,6 +43,7 @@
   {
     "nome": "Alemanha",
     "arquivo": "alemanha.json",
+    "iso": "DE",
     "bandeira": "https://flagcdn.com/w640/de.png",
     "continente": "Europa",
     "capital": "Berlim",
@@ -1759,6 +58,7 @@
   {
     "nome": "Andorra",
     "arquivo": "andorra.json",
+    "iso": "AD",
     "bandeira": "https://flagcdn.com/w640/ad.png",
     "continente": "Europa",
     "capital": "Andorra-a-Velha",
@@ -1769,8 +69,103 @@
     ]
   },
   {
+    "nome": "Angola",
+    "arquivo": "angola.json",
+    "iso": "AO",
+    "bandeira": "https://flagcdn.com/w640/ao.png",
+    "continente": "África",
+    "capital": "Luanda",
+    "tags": [
+      "angola",
+      "ao",
+      "ago"
+    ]
+  },
+  {
+    "nome": "Antígua e Barbuda",
+    "arquivo": "antigua_e_barbuda.json",
+    "iso": "AG",
+    "bandeira": "https://flagcdn.com/w640/ag.png",
+    "continente": "Caribe",
+    "capital": "Saint John's",
+    "tags": [
+      "antigua e barbuda",
+      "antigua and barbuda",
+      "ag",
+      "atg"
+    ]
+  },
+  {
+    "nome": "Arábia Saudita",
+    "arquivo": "arabia_saudita.json",
+    "iso": "SA",
+    "bandeira": "https://flagcdn.com/w640/sa.png",
+    "continente": "Ásia",
+    "capital": "Riade",
+    "tags": [
+      "arabia saudita",
+      "saudi arabia",
+      "sa",
+      "sau"
+    ]
+  },
+  {
+    "nome": "Argélia",
+    "arquivo": "argelia.json",
+    "iso": "DZ",
+    "bandeira": "https://flagcdn.com/w640/dz.png",
+    "continente": "África",
+    "capital": "Argel",
+    "tags": [
+      "argelia",
+      "algeria",
+      "dz",
+      "dza"
+    ]
+  },
+  {
+    "nome": "Argentina",
+    "arquivo": "argentina.json",
+    "iso": "AR",
+    "bandeira": "https://flagcdn.com/w640/ar.png",
+    "continente": "América do Sul",
+    "capital": "Buenos Aires",
+    "tags": [
+      "argentina",
+      "ar",
+      "arg"
+    ]
+  },
+  {
+    "nome": "Armênia",
+    "arquivo": "armenia.json",
+    "iso": "AM",
+    "bandeira": "https://flagcdn.com/w640/am.png",
+    "continente": "Ásia",
+    "capital": "Yerevan",
+    "tags": [
+      "armenia",
+      "am",
+      "arm"
+    ]
+  },
+  {
+    "nome": "Austrália",
+    "arquivo": "australia.json",
+    "iso": "AU",
+    "bandeira": "https://flagcdn.com/w640/au.png",
+    "continente": "Oceania",
+    "capital": "Camberra",
+    "tags": [
+      "australia",
+      "au",
+      "aus"
+    ]
+  },
+  {
     "nome": "Áustria",
     "arquivo": "austria.json",
+    "iso": "AT",
     "bandeira": "https://flagcdn.com/w640/at.png",
     "continente": "Europa",
     "capital": "Viena",
@@ -1781,8 +176,76 @@
     ]
   },
   {
+    "nome": "Azerbaijão",
+    "arquivo": "azerbaijao.json",
+    "iso": "AZ",
+    "bandeira": "https://flagcdn.com/w640/az.png",
+    "continente": "Ásia",
+    "capital": "Baku",
+    "tags": [
+      "azerbaijao",
+      "azerbaijan",
+      "az",
+      "aze"
+    ]
+  },
+  {
+    "nome": "Bahamas",
+    "arquivo": "bahamas.json",
+    "iso": "BS",
+    "bandeira": "https://flagcdn.com/w640/bs.png",
+    "continente": "Caribe",
+    "capital": "Nassau",
+    "tags": [
+      "bahamas",
+      "bs",
+      "bhs"
+    ]
+  },
+  {
+    "nome": "Bangladesh",
+    "arquivo": "bangladesh.json",
+    "iso": "BD",
+    "bandeira": "https://flagcdn.com/w640/bd.png",
+    "continente": "Ásia",
+    "capital": "Daca",
+    "tags": [
+      "bangladesh",
+      "bd",
+      "bgd"
+    ]
+  },
+  {
+    "nome": "Barbados",
+    "arquivo": "barbados.json",
+    "iso": "BB",
+    "bandeira": "https://flagcdn.com/w640/bb.png",
+    "continente": "Caribe",
+    "capital": "Bridgetown",
+    "tags": [
+      "barbados",
+      "bb",
+      "brb"
+    ]
+  },
+  {
+    "nome": "Barein",
+    "arquivo": "barein.json",
+    "iso": "BH",
+    "bandeira": "https://flagcdn.com/w640/bh.png",
+    "continente": "Ásia",
+    "capital": "Manama",
+    "tags": [
+      "barein",
+      "bahrain",
+      "bh",
+      "bhr"
+    ]
+  },
+  {
     "nome": "Bélgica",
     "arquivo": "belgica.json",
+    "iso": "BE",
     "bandeira": "https://flagcdn.com/w640/be.png",
     "continente": "Europa",
     "capital": "Bruxelas",
@@ -1794,8 +257,36 @@
     ]
   },
   {
+    "nome": "Belize",
+    "arquivo": "belize.json",
+    "iso": "BZ",
+    "bandeira": "https://flagcdn.com/w640/bz.png",
+    "continente": "América Central",
+    "capital": "Belmopan",
+    "tags": [
+      "belize",
+      "bz",
+      "blz"
+    ]
+  },
+  {
+    "nome": "Benim",
+    "arquivo": "benim.json",
+    "iso": "BJ",
+    "bandeira": "https://flagcdn.com/w640/bj.png",
+    "continente": "África",
+    "capital": "Porto Novo",
+    "tags": [
+      "benim",
+      "benin",
+      "bj",
+      "ben"
+    ]
+  },
+  {
     "nome": "Bielorrússia",
     "arquivo": "bielorrussia.json",
+    "iso": "BY",
     "bandeira": "https://flagcdn.com/w640/by.png",
     "continente": "Europa",
     "capital": "Minsk",
@@ -1807,8 +298,22 @@
     ]
   },
   {
+    "nome": "Bolívia",
+    "arquivo": "bolivia.json",
+    "iso": "BO",
+    "bandeira": "https://flagcdn.com/w640/bo.png",
+    "continente": "América do Sul",
+    "capital": "Sucre (Constitucional) / La Paz (Sede de Governo)",
+    "tags": [
+      "bolivia",
+      "bo",
+      "bol"
+    ]
+  },
+  {
     "nome": "Bósnia e Herzegovina",
     "arquivo": "bosnia_e_herzegovina.json",
+    "iso": "BA",
     "bandeira": "https://flagcdn.com/w640/ba.png",
     "continente": "Europa",
     "capital": "Sarajevo",
@@ -1820,8 +325,50 @@
     ]
   },
   {
+    "nome": "Botsuana",
+    "arquivo": "botsuana.json",
+    "iso": "BW",
+    "bandeira": "https://flagcdn.com/w640/bw.png",
+    "continente": "África",
+    "capital": "Gaborone",
+    "tags": [
+      "botsuana",
+      "botswana",
+      "bw",
+      "bwa"
+    ]
+  },
+  {
+    "nome": "Brasil",
+    "arquivo": "brasil.json",
+    "iso": "BR",
+    "bandeira": "https://flagcdn.com/w640/br.png",
+    "continente": "América do Sul",
+    "capital": "Brasília",
+    "tags": [
+      "brasil",
+      "brazil",
+      "br",
+      "bra"
+    ]
+  },
+  {
+    "nome": "Brunei",
+    "arquivo": "brunei.json",
+    "iso": "BN",
+    "bandeira": "https://flagcdn.com/w640/bn.png",
+    "continente": "Ásia",
+    "capital": "Bandar Seri Begawan",
+    "tags": [
+      "brunei",
+      "bn",
+      "brn"
+    ]
+  },
+  {
     "nome": "Bulgária",
     "arquivo": "bulgaria.json",
+    "iso": "BG",
     "bandeira": "https://flagcdn.com/w640/bg.png",
     "continente": "Europa",
     "capital": "Sófia",
@@ -1832,8 +379,172 @@
     ]
   },
   {
+    "nome": "Burkina Faso",
+    "arquivo": "burkina_faso.json",
+    "iso": "BF",
+    "bandeira": "https://flagcdn.com/w640/bf.png",
+    "continente": "África",
+    "capital": "Ouagadougou",
+    "tags": [
+      "burkina faso",
+      "bf",
+      "bfa"
+    ]
+  },
+  {
+    "nome": "Burundi",
+    "arquivo": "burundi.json",
+    "iso": "BI",
+    "bandeira": "https://flagcdn.com/w640/bi.png",
+    "continente": "África",
+    "capital": "Gitega",
+    "tags": [
+      "burundi",
+      "bi",
+      "bdi"
+    ]
+  },
+  {
+    "nome": "Butão",
+    "arquivo": "butao.json",
+    "iso": "BT",
+    "bandeira": "https://flagcdn.com/w640/bt.png",
+    "continente": "Ásia",
+    "capital": "Thimphu",
+    "tags": [
+      "butao",
+      "bhutan",
+      "bt",
+      "btn"
+    ]
+  },
+  {
+    "nome": "Cabo Verde",
+    "arquivo": "cabo_verde.json",
+    "iso": "CV",
+    "bandeira": "https://flagcdn.com/w640/cv.png",
+    "continente": "África",
+    "capital": "Praia",
+    "tags": [
+      "cabo verde",
+      "cape verde",
+      "cv",
+      "cpv"
+    ]
+  },
+  {
+    "nome": "Camarões",
+    "arquivo": "camaroes.json",
+    "iso": "CM",
+    "bandeira": "https://flagcdn.com/w640/cm.png",
+    "continente": "África",
+    "capital": "Iauandé",
+    "tags": [
+      "camaroes",
+      "cameroon",
+      "cm",
+      "cmr"
+    ]
+  },
+  {
+    "nome": "Camboja",
+    "arquivo": "camboja.json",
+    "iso": "KH",
+    "bandeira": "https://flagcdn.com/w640/kh.png",
+    "continente": "Ásia",
+    "capital": "Phnom Penh",
+    "tags": [
+      "camboja",
+      "cambodia",
+      "kh",
+      "khm"
+    ]
+  },
+  {
+    "nome": "Canadá",
+    "arquivo": "canada.json",
+    "iso": "CA",
+    "bandeira": "https://flagcdn.com/w640/ca.png",
+    "continente": "América do Norte",
+    "capital": "Ottawa",
+    "tags": [
+      "canada",
+      "ca",
+      "can"
+    ]
+  },
+  {
+    "nome": "Catar",
+    "arquivo": "catar.json",
+    "iso": "QA",
+    "bandeira": "https://flagcdn.com/w640/qa.png",
+    "continente": "Ásia",
+    "capital": "Doha",
+    "tags": [
+      "catar",
+      "qatar",
+      "qa",
+      "qat"
+    ]
+  },
+  {
+    "nome": "Cazaquistão",
+    "arquivo": "cazaquistao.json",
+    "iso": "KZ",
+    "bandeira": "https://flagcdn.com/w640/kz.png",
+    "continente": "Ásia",
+    "capital": "Astana",
+    "tags": [
+      "cazaquistao",
+      "kazakhstan",
+      "kz",
+      "kaz"
+    ]
+  },
+  {
+    "nome": "Chade",
+    "arquivo": "chade.json",
+    "iso": "TD",
+    "bandeira": "https://flagcdn.com/w640/td.png",
+    "continente": "África",
+    "capital": "N'Djamena",
+    "tags": [
+      "chade",
+      "chad",
+      "td",
+      "tcd"
+    ]
+  },
+  {
+    "nome": "Chile",
+    "arquivo": "chile.json",
+    "iso": "CL",
+    "bandeira": "https://flagcdn.com/w640/cl.png",
+    "continente": "América do Sul",
+    "capital": "Santiago",
+    "tags": [
+      "chile",
+      "cl",
+      "chl"
+    ]
+  },
+  {
+    "nome": "China",
+    "arquivo": "china.json",
+    "iso": "CN",
+    "bandeira": "https://flagcdn.com/w640/cn.png",
+    "continente": "Ásia",
+    "capital": "Pequim",
+    "tags": [
+      "china",
+      "cn",
+      "chn"
+    ]
+  },
+  {
     "nome": "Chipre",
     "arquivo": "chipre.json",
+    "iso": "CY",
     "bandeira": "https://flagcdn.com/w640/cy.png",
     "continente": "Europa",
     "capital": "Nicósia",
@@ -1845,8 +556,109 @@
     ]
   },
   {
+    "nome": "Colômbia",
+    "arquivo": "colombia.json",
+    "iso": "CO",
+    "bandeira": "https://flagcdn.com/w640/co.png",
+    "continente": "América do Sul",
+    "capital": "Bogotá",
+    "tags": [
+      "colombia",
+      "co",
+      "col"
+    ]
+  },
+  {
+    "nome": "Comores",
+    "arquivo": "comores.json",
+    "iso": "KM",
+    "bandeira": "https://flagcdn.com/w640/km.png",
+    "continente": "África",
+    "capital": "Moroni",
+    "tags": [
+      "comores",
+      "comoros",
+      "km",
+      "com"
+    ]
+  },
+  {
+    "nome": "Congo",
+    "arquivo": "congo.json",
+    "iso": "CG",
+    "bandeira": "https://flagcdn.com/w640/cg.png",
+    "continente": "África",
+    "capital": "Brazzaville",
+    "tags": [
+      "congo",
+      "republic of the congo",
+      "cg",
+      "cog",
+      "republica do congo",
+      "congo brazzaville"
+    ]
+  },
+  {
+    "nome": "Coreia do Norte",
+    "arquivo": "coreia_do_norte.json",
+    "iso": "KP",
+    "bandeira": "https://flagcdn.com/w640/kp.png",
+    "continente": "Ásia",
+    "capital": "Pyongyang",
+    "tags": [
+      "coreia do norte",
+      "north korea",
+      "kp",
+      "prk"
+    ]
+  },
+  {
+    "nome": "Coreia do Sul",
+    "arquivo": "coreia_do_sul.json",
+    "iso": "KR",
+    "bandeira": "https://flagcdn.com/w640/kr.png",
+    "continente": "Ásia",
+    "capital": "Seul",
+    "tags": [
+      "coreia do sul",
+      "south korea",
+      "kr",
+      "kor",
+      "coreia"
+    ]
+  },
+  {
+    "nome": "Costa do Marfim",
+    "arquivo": "costa_do_marfim.json",
+    "iso": "CI",
+    "bandeira": "https://flagcdn.com/w640/ci.png",
+    "continente": "África",
+    "capital": "Iamoussoukro",
+    "tags": [
+      "costa do marfim",
+      "ivory coast",
+      "ci",
+      "civ",
+      "cote d ivoire"
+    ]
+  },
+  {
+    "nome": "Costa Rica",
+    "arquivo": "costa_rica.json",
+    "iso": "CR",
+    "bandeira": "https://flagcdn.com/w640/cr.png",
+    "continente": "América Central",
+    "capital": "San José",
+    "tags": [
+      "costa rica",
+      "cr",
+      "cri"
+    ]
+  },
+  {
     "nome": "Croácia",
     "arquivo": "croacia.json",
+    "iso": "HR",
     "bandeira": "https://flagcdn.com/w640/hr.png",
     "continente": "Europa",
     "capital": "Zagreb",
@@ -1858,8 +670,22 @@
     ]
   },
   {
+    "nome": "Cuba",
+    "arquivo": "cuba.json",
+    "iso": "CU",
+    "bandeira": "https://flagcdn.com/w640/cu.png",
+    "continente": "Caribe",
+    "capital": "Havana",
+    "tags": [
+      "cuba",
+      "cu",
+      "cub"
+    ]
+  },
+  {
     "nome": "Dinamarca",
     "arquivo": "dinamarca.json",
+    "iso": "DK",
     "bandeira": "https://flagcdn.com/w640/dk.png",
     "continente": "Europa",
     "capital": "Copenhague",
@@ -1871,8 +697,108 @@
     ]
   },
   {
+    "nome": "Djibuti",
+    "arquivo": "djibuti.json",
+    "iso": "DJ",
+    "bandeira": "https://flagcdn.com/w640/dj.png",
+    "continente": "África",
+    "capital": "Djibuti",
+    "tags": [
+      "djibuti",
+      "djibouti",
+      "dj",
+      "dji"
+    ]
+  },
+  {
+    "nome": "Dominica",
+    "arquivo": "dominica.json",
+    "iso": "DM",
+    "bandeira": "https://flagcdn.com/w640/dm.png",
+    "continente": "Caribe",
+    "capital": "Roseau",
+    "tags": [
+      "dominica",
+      "dm",
+      "dma"
+    ]
+  },
+  {
+    "nome": "Egito",
+    "arquivo": "egito.json",
+    "iso": "EG",
+    "bandeira": "https://flagcdn.com/w640/eg.png",
+    "continente": "África",
+    "capital": "Cairo",
+    "tags": [
+      "egito",
+      "egypt",
+      "eg",
+      "egy"
+    ]
+  },
+  {
+    "nome": "El Salvador",
+    "arquivo": "el_salvador.json",
+    "iso": "SV",
+    "bandeira": "https://flagcdn.com/w640/sv.png",
+    "continente": "América Central",
+    "capital": "San Salvador",
+    "tags": [
+      "el salvador",
+      "sv",
+      "slv"
+    ]
+  },
+  {
+    "nome": "Emirados Árabes Unidos",
+    "arquivo": "emirados_arabes_unidos.json",
+    "iso": "AE",
+    "bandeira": "https://flagcdn.com/w640/ae.png",
+    "continente": "Ásia",
+    "capital": "Abu Dhabi",
+    "tags": [
+      "emirados arabes unidos",
+      "united arab emirates",
+      "ae",
+      "are",
+      "uae",
+      "eau",
+      "dubai"
+    ]
+  },
+  {
+    "nome": "Equador",
+    "arquivo": "equador.json",
+    "iso": "EC",
+    "bandeira": "https://flagcdn.com/w640/ec.png",
+    "continente": "América do Sul",
+    "capital": "Quito",
+    "tags": [
+      "equador",
+      "ecuador",
+      "ec",
+      "ecu"
+    ]
+  },
+  {
+    "nome": "Eritreia",
+    "arquivo": "eritreia.json",
+    "iso": "ER",
+    "bandeira": "https://flagcdn.com/w640/er.png",
+    "continente": "África",
+    "capital": "Asmara",
+    "tags": [
+      "eritreia",
+      "eritrea",
+      "er",
+      "eri"
+    ]
+  },
+  {
     "nome": "Eslováquia",
     "arquivo": "eslovaquia.json",
+    "iso": "SK",
     "bandeira": "https://flagcdn.com/w640/sk.png",
     "continente": "Europa",
     "capital": "Bratislava",
@@ -1886,6 +812,7 @@
   {
     "nome": "Eslovênia",
     "arquivo": "eslovenia.json",
+    "iso": "SI",
     "bandeira": "https://flagcdn.com/w640/si.png",
     "continente": "Europa",
     "capital": "Liubliana",
@@ -1899,6 +826,7 @@
   {
     "nome": "Espanha",
     "arquivo": "espanha.json",
+    "iso": "ES",
     "bandeira": "https://flagcdn.com/w640/es.png",
     "continente": "Europa",
     "capital": "Madri",
@@ -1910,8 +838,41 @@
     ]
   },
   {
+    "nome": "Essuatíni",
+    "arquivo": "essuatini.json",
+    "iso": "SZ",
+    "bandeira": "https://flagcdn.com/w640/sz.png",
+    "continente": "África",
+    "capital": "Mbabane (Administrativa) / Lobamba (Real)",
+    "tags": [
+      "essuatini",
+      "eswatini",
+      "sz",
+      "swz",
+      "suazilandia",
+      "swaziland"
+    ]
+  },
+  {
+    "nome": "Estados Unidos",
+    "arquivo": "estados_unidos.json",
+    "iso": "US",
+    "bandeira": "https://flagcdn.com/w640/us.png",
+    "continente": "América do Norte",
+    "capital": "Washington, D.C.",
+    "tags": [
+      "estados unidos",
+      "united states",
+      "us",
+      "usa",
+      "eua",
+      "america"
+    ]
+  },
+  {
     "nome": "Estônia",
     "arquivo": "estonia.json",
+    "iso": "EE",
     "bandeira": "https://flagcdn.com/w640/ee.png",
     "continente": "Europa",
     "capital": "Tallinn",
@@ -1922,8 +883,50 @@
     ]
   },
   {
+    "nome": "Etiópia",
+    "arquivo": "etiopia.json",
+    "iso": "ET",
+    "bandeira": "https://flagcdn.com/w640/et.png",
+    "continente": "África",
+    "capital": "Adis Abeba",
+    "tags": [
+      "etiopia",
+      "ethiopia",
+      "et",
+      "eth"
+    ]
+  },
+  {
+    "nome": "Fiji",
+    "arquivo": "fiji.json",
+    "iso": "FJ",
+    "bandeira": "https://flagcdn.com/w640/fj.png",
+    "continente": "Oceania",
+    "capital": "Suva",
+    "tags": [
+      "fiji",
+      "fj",
+      "fji"
+    ]
+  },
+  {
+    "nome": "Filipinas",
+    "arquivo": "filipinas.json",
+    "iso": "PH",
+    "bandeira": "https://flagcdn.com/w640/ph.png",
+    "continente": "Ásia",
+    "capital": "Manila",
+    "tags": [
+      "filipinas",
+      "philippines",
+      "ph",
+      "phl"
+    ]
+  },
+  {
     "nome": "Finlândia",
     "arquivo": "finlandia.json",
+    "iso": "FI",
     "bandeira": "https://flagcdn.com/w640/fi.png",
     "continente": "Europa",
     "capital": "Helsinque",
@@ -1937,6 +940,7 @@
   {
     "nome": "França",
     "arquivo": "franca.json",
+    "iso": "FR",
     "bandeira": "https://flagcdn.com/w640/fr.png",
     "continente": "Europa",
     "capital": "Paris",
@@ -1948,8 +952,77 @@
     ]
   },
   {
+    "nome": "Gabão",
+    "arquivo": "gabao.json",
+    "iso": "GA",
+    "bandeira": "https://flagcdn.com/w640/ga.png",
+    "continente": "África",
+    "capital": "Libreville",
+    "tags": [
+      "gabao",
+      "gabon",
+      "ga",
+      "gab"
+    ]
+  },
+  {
+    "nome": "Gâmbia",
+    "arquivo": "gambia.json",
+    "iso": "GM",
+    "bandeira": "https://flagcdn.com/w640/gm.png",
+    "continente": "África",
+    "capital": "Banjul",
+    "tags": [
+      "gambia",
+      "gm",
+      "gmb"
+    ]
+  },
+  {
+    "nome": "Gana",
+    "arquivo": "gana.json",
+    "iso": "GH",
+    "bandeira": "https://flagcdn.com/w640/gh.png",
+    "continente": "África",
+    "capital": "Acra",
+    "tags": [
+      "gana",
+      "ghana",
+      "gh",
+      "gha"
+    ]
+  },
+  {
+    "nome": "Geórgia",
+    "arquivo": "georgia.json",
+    "iso": "GE",
+    "bandeira": "https://flagcdn.com/w640/ge.png",
+    "continente": "Ásia",
+    "capital": "Tbilisi",
+    "tags": [
+      "georgia",
+      "ge",
+      "geo"
+    ]
+  },
+  {
+    "nome": "Granada",
+    "arquivo": "granada.json",
+    "iso": "GD",
+    "bandeira": "https://flagcdn.com/w640/gd.png",
+    "continente": "Caribe",
+    "capital": "Saint George's",
+    "tags": [
+      "granada",
+      "grenada",
+      "gd",
+      "grd"
+    ]
+  },
+  {
     "nome": "Grécia",
     "arquivo": "grecia.json",
+    "iso": "GR",
     "bandeira": "https://flagcdn.com/w640/gr.png",
     "continente": "Europa",
     "capital": "Atenas",
@@ -1961,8 +1034,104 @@
     ]
   },
   {
+    "nome": "Guatemala",
+    "arquivo": "guatemala.json",
+    "iso": "GT",
+    "bandeira": "https://flagcdn.com/w640/gt.png",
+    "continente": "América Central",
+    "capital": "Cidade da Guatemala",
+    "tags": [
+      "guatemala",
+      "gt",
+      "gtm"
+    ]
+  },
+  {
+    "nome": "Guiana",
+    "arquivo": "guiana.json",
+    "iso": "GY",
+    "bandeira": "https://flagcdn.com/w640/gy.png",
+    "continente": "América do Sul",
+    "capital": "Georgetown",
+    "tags": [
+      "guiana",
+      "guyana",
+      "gy",
+      "guy"
+    ]
+  },
+  {
+    "nome": "Guiné",
+    "arquivo": "guine.json",
+    "iso": "GN",
+    "bandeira": "https://flagcdn.com/w640/gn.png",
+    "continente": "África",
+    "capital": "Conacri",
+    "tags": [
+      "guine",
+      "guinea",
+      "gn",
+      "gin"
+    ]
+  },
+  {
+    "nome": "Guiné Equatorial",
+    "arquivo": "guine_equatorial.json",
+    "iso": "GQ",
+    "bandeira": "https://flagcdn.com/w640/gq.png",
+    "continente": "África",
+    "capital": "Cidade da Paz",
+    "tags": [
+      "guine equatorial",
+      "equatorial guinea",
+      "gq",
+      "gnq"
+    ]
+  },
+  {
+    "nome": "Guiné-Bissau",
+    "arquivo": "guine_bissau.json",
+    "iso": "GW",
+    "bandeira": "https://flagcdn.com/w640/gw.png",
+    "continente": "África",
+    "capital": "Bissau",
+    "tags": [
+      "guine bissau",
+      "guinea bissau",
+      "gw",
+      "gnb"
+    ]
+  },
+  {
+    "nome": "Haiti",
+    "arquivo": "haiti.json",
+    "iso": "HT",
+    "bandeira": "https://flagcdn.com/w640/ht.png",
+    "continente": "Caribe",
+    "capital": "Porto Príncipe",
+    "tags": [
+      "haiti",
+      "ht",
+      "hti"
+    ]
+  },
+  {
+    "nome": "Honduras",
+    "arquivo": "honduras.json",
+    "iso": "HN",
+    "bandeira": "https://flagcdn.com/w640/hn.png",
+    "continente": "América Central",
+    "capital": "Tegucigalpa",
+    "tags": [
+      "honduras",
+      "hn",
+      "hnd"
+    ]
+  },
+  {
     "nome": "Hungria",
     "arquivo": "hungria.json",
+    "iso": "HU",
     "bandeira": "https://flagcdn.com/w640/hu.png",
     "continente": "Europa",
     "capital": "Budapeste",
@@ -1974,8 +1143,106 @@
     ]
   },
   {
+    "nome": "Iêmen",
+    "arquivo": "iemen.json",
+    "iso": "YE",
+    "bandeira": "https://flagcdn.com/w640/ye.png",
+    "continente": "Ásia",
+    "capital": "Sanaã",
+    "tags": [
+      "iemen",
+      "yemen",
+      "ye",
+      "yem"
+    ]
+  },
+  {
+    "nome": "Ilhas Marshall",
+    "arquivo": "ilhas_marshall.json",
+    "iso": "MH",
+    "bandeira": "https://flagcdn.com/w640/mh.png",
+    "continente": "Oceania",
+    "capital": "Majuro",
+    "tags": [
+      "ilhas marshall",
+      "marshall islands",
+      "mh",
+      "mhl"
+    ]
+  },
+  {
+    "nome": "Ilhas Salomão",
+    "arquivo": "ilhas_salomao.json",
+    "iso": "SB",
+    "bandeira": "https://flagcdn.com/w640/sb.png",
+    "continente": "Oceania",
+    "capital": "Honiara",
+    "tags": [
+      "ilhas salomao",
+      "solomon islands",
+      "sb",
+      "slb"
+    ]
+  },
+  {
+    "nome": "Índia",
+    "arquivo": "india.json",
+    "iso": "IN",
+    "bandeira": "https://flagcdn.com/w640/in.png",
+    "continente": "Ásia",
+    "capital": "Nova Délhi",
+    "tags": [
+      "india",
+      "in",
+      "ind"
+    ]
+  },
+  {
+    "nome": "Indonésia",
+    "arquivo": "indonesia.json",
+    "iso": "ID",
+    "bandeira": "https://flagcdn.com/w640/id.png",
+    "continente": "Ásia",
+    "capital": "Jacarta",
+    "tags": [
+      "indonesia",
+      "id",
+      "idn"
+    ]
+  },
+  {
+    "nome": "Irã",
+    "arquivo": "ira.json",
+    "iso": "IR",
+    "bandeira": "https://flagcdn.com/w640/ir.png",
+    "continente": "Ásia",
+    "capital": "Teerã",
+    "tags": [
+      "ira",
+      "iran",
+      "ir",
+      "irn",
+      "persia"
+    ]
+  },
+  {
+    "nome": "Iraque",
+    "arquivo": "iraque.json",
+    "iso": "IQ",
+    "bandeira": "https://flagcdn.com/w640/iq.png",
+    "continente": "Ásia",
+    "capital": "Bagdá",
+    "tags": [
+      "iraque",
+      "iraq",
+      "iq",
+      "irq"
+    ]
+  },
+  {
     "nome": "Irlanda",
     "arquivo": "irlanda.json",
+    "iso": "IE",
     "bandeira": "https://flagcdn.com/w640/ie.png",
     "continente": "Europa",
     "capital": "Dublin",
@@ -1989,6 +1256,7 @@
   {
     "nome": "Islândia",
     "arquivo": "islandia.json",
+    "iso": "IS",
     "bandeira": "https://flagcdn.com/w640/is.png",
     "continente": "Europa",
     "capital": "Reykjavik",
@@ -2000,8 +1268,22 @@
     ]
   },
   {
+    "nome": "Israel",
+    "arquivo": "israel.json",
+    "iso": "IL",
+    "bandeira": "https://flagcdn.com/w640/il.png",
+    "continente": "Ásia",
+    "capital": "Jerusalém",
+    "tags": [
+      "israel",
+      "il",
+      "isr"
+    ]
+  },
+  {
     "nome": "Itália",
     "arquivo": "italia.json",
+    "iso": "IT",
     "bandeira": "https://flagcdn.com/w640/it.png",
     "continente": "Europa",
     "capital": "Roma",
@@ -2013,8 +1295,103 @@
     ]
   },
   {
+    "nome": "Jamaica",
+    "arquivo": "jamaica.json",
+    "iso": "JM",
+    "bandeira": "https://flagcdn.com/w640/jm.png",
+    "continente": "Caribe",
+    "capital": "Kingston",
+    "tags": [
+      "jamaica",
+      "jm",
+      "jam"
+    ]
+  },
+  {
+    "nome": "Japão",
+    "arquivo": "japao.json",
+    "iso": "JP",
+    "bandeira": "https://flagcdn.com/w640/jp.png",
+    "continente": "Ásia",
+    "capital": "Tokyo",
+    "tags": [
+      "japao",
+      "japan",
+      "jp",
+      "jpn"
+    ]
+  },
+  {
+    "nome": "Jordânia",
+    "arquivo": "jordania.json",
+    "iso": "JO",
+    "bandeira": "https://flagcdn.com/w640/jo.png",
+    "continente": "Ásia",
+    "capital": "Amã",
+    "tags": [
+      "jordania",
+      "jordan",
+      "jo",
+      "jor"
+    ]
+  },
+  {
+    "nome": "Kiribati",
+    "arquivo": "kiribati.json",
+    "iso": "KI",
+    "bandeira": "https://flagcdn.com/w640/ki.png",
+    "continente": "Oceania",
+    "capital": "Tarawa do Sul",
+    "tags": [
+      "kiribati",
+      "ki",
+      "kir"
+    ]
+  },
+  {
+    "nome": "Kuwait",
+    "arquivo": "kuwait.json",
+    "iso": "KW",
+    "bandeira": "https://flagcdn.com/w640/kw.png",
+    "continente": "Ásia",
+    "capital": "Cidade do Kuwait",
+    "tags": [
+      "kuwait",
+      "kw",
+      "kwt"
+    ]
+  },
+  {
+    "nome": "Laos",
+    "arquivo": "laos.json",
+    "iso": "LA",
+    "bandeira": "https://flagcdn.com/w640/la.png",
+    "continente": "Ásia",
+    "capital": "Vientiane",
+    "tags": [
+      "laos",
+      "la",
+      "lao"
+    ]
+  },
+  {
+    "nome": "Lesoto",
+    "arquivo": "lesoto.json",
+    "iso": "LS",
+    "bandeira": "https://flagcdn.com/w640/ls.png",
+    "continente": "África",
+    "capital": "Maseru",
+    "tags": [
+      "lesoto",
+      "lesotho",
+      "ls",
+      "lso"
+    ]
+  },
+  {
     "nome": "Letônia",
     "arquivo": "letonia.json",
+    "iso": "LV",
     "bandeira": "https://flagcdn.com/w640/lv.png",
     "continente": "Europa",
     "capital": "Riga",
@@ -2026,8 +1403,50 @@
     ]
   },
   {
+    "nome": "Líbano",
+    "arquivo": "libano.json",
+    "iso": "LB",
+    "bandeira": "https://flagcdn.com/w640/lb.png",
+    "continente": "Ásia",
+    "capital": "Beirute",
+    "tags": [
+      "libano",
+      "lebanon",
+      "lb",
+      "lbn"
+    ]
+  },
+  {
+    "nome": "Libéria",
+    "arquivo": "liberia.json",
+    "iso": "LR",
+    "bandeira": "https://flagcdn.com/w640/lr.png",
+    "continente": "África",
+    "capital": "Monróvia",
+    "tags": [
+      "liberia",
+      "lr",
+      "lbr"
+    ]
+  },
+  {
+    "nome": "Líbia",
+    "arquivo": "libia.json",
+    "iso": "LY",
+    "bandeira": "https://flagcdn.com/w640/ly.png",
+    "continente": "África",
+    "capital": "Trípoli",
+    "tags": [
+      "libia",
+      "libya",
+      "ly",
+      "lby"
+    ]
+  },
+  {
     "nome": "Liechtenstein",
     "arquivo": "liechtenstein.json",
+    "iso": "LI",
     "bandeira": "https://flagcdn.com/w640/li.png",
     "continente": "Europa",
     "capital": "Vaduz",
@@ -2040,6 +1459,7 @@
   {
     "nome": "Lituânia",
     "arquivo": "lituania.json",
+    "iso": "LT",
     "bandeira": "https://flagcdn.com/w640/lt.png",
     "continente": "Europa",
     "capital": "Vilnius",
@@ -2053,6 +1473,7 @@
   {
     "nome": "Luxemburgo",
     "arquivo": "luxemburgo.json",
+    "iso": "LU",
     "bandeira": "https://flagcdn.com/w640/lu.png",
     "continente": "Europa",
     "capital": "Luxemburgo",
@@ -2066,6 +1487,7 @@
   {
     "nome": "Macedônia do Norte",
     "arquivo": "macedonia_do_norte.json",
+    "iso": "MK",
     "bandeira": "https://flagcdn.com/w640/mk.png",
     "continente": "Europa",
     "capital": "Escópia",
@@ -2078,8 +1500,76 @@
     ]
   },
   {
+    "nome": "Madagascar",
+    "arquivo": "madagascar.json",
+    "iso": "MG",
+    "bandeira": "https://flagcdn.com/w640/mg.png",
+    "continente": "África",
+    "capital": "Antananarivo",
+    "tags": [
+      "madagascar",
+      "mg",
+      "mdg"
+    ]
+  },
+  {
+    "nome": "Malásia",
+    "arquivo": "malasia.json",
+    "iso": "MY",
+    "bandeira": "https://flagcdn.com/w640/my.png",
+    "continente": "Ásia",
+    "capital": "Kuala Lumpur",
+    "tags": [
+      "malasia",
+      "malaysia",
+      "my",
+      "mys"
+    ]
+  },
+  {
+    "nome": "Malawi",
+    "arquivo": "malawi.json",
+    "iso": "MW",
+    "bandeira": "https://flagcdn.com/w640/mw.png",
+    "continente": "África",
+    "capital": "Lilongwe",
+    "tags": [
+      "malawi",
+      "mw",
+      "mwi"
+    ]
+  },
+  {
+    "nome": "Maldivas",
+    "arquivo": "maldivas.json",
+    "iso": "MV",
+    "bandeira": "https://flagcdn.com/w640/mv.png",
+    "continente": "Ásia",
+    "capital": "Malé",
+    "tags": [
+      "maldivas",
+      "maldives",
+      "mv",
+      "mdv"
+    ]
+  },
+  {
+    "nome": "Mali",
+    "arquivo": "mali.json",
+    "iso": "ML",
+    "bandeira": "https://flagcdn.com/w640/ml.png",
+    "continente": "África",
+    "capital": "Bamako",
+    "tags": [
+      "mali",
+      "ml",
+      "mli"
+    ]
+  },
+  {
     "nome": "Malta",
     "arquivo": "malta.json",
+    "iso": "MT",
     "bandeira": "https://flagcdn.com/w640/mt.png",
     "continente": "Europa",
     "capital": "Valeta",
@@ -2090,8 +1580,90 @@
     ]
   },
   {
+    "nome": "Marrocos",
+    "arquivo": "marrocos.json",
+    "iso": "MA",
+    "bandeira": "https://flagcdn.com/w640/ma.png",
+    "continente": "África",
+    "capital": "Rabat",
+    "tags": [
+      "marrocos",
+      "morocco",
+      "ma",
+      "mar"
+    ]
+  },
+  {
+    "nome": "Maurício",
+    "arquivo": "mauricio.json",
+    "iso": "MU",
+    "bandeira": "https://flagcdn.com/w640/mu.png",
+    "continente": "África",
+    "capital": "Porto Luís",
+    "tags": [
+      "mauricio",
+      "mauritius",
+      "mu",
+      "mus"
+    ]
+  },
+  {
+    "nome": "Mauritânia",
+    "arquivo": "mauritania.json",
+    "iso": "MR",
+    "bandeira": "https://flagcdn.com/w640/mr.png",
+    "continente": "África",
+    "capital": "Nuaquexote",
+    "tags": [
+      "mauritania",
+      "mr",
+      "mrt"
+    ]
+  },
+  {
+    "nome": "México",
+    "arquivo": "mexico.json",
+    "iso": "MX",
+    "bandeira": "https://flagcdn.com/w640/mx.png",
+    "continente": "América do Norte",
+    "capital": "Cidade do México",
+    "tags": [
+      "mexico",
+      "mx",
+      "mex"
+    ]
+  },
+  {
+    "nome": "Micronésia",
+    "arquivo": "micronesia.json",
+    "iso": "FM",
+    "bandeira": "https://flagcdn.com/w640/fm.png",
+    "continente": "Oceania",
+    "capital": "Palikir",
+    "tags": [
+      "micronesia",
+      "fm",
+      "fsm"
+    ]
+  },
+  {
+    "nome": "Moçambique",
+    "arquivo": "mocambique.json",
+    "iso": "MZ",
+    "bandeira": "https://flagcdn.com/w640/mz.png",
+    "continente": "África",
+    "capital": "Maputo",
+    "tags": [
+      "mocambique",
+      "mozambique",
+      "mz",
+      "moz"
+    ]
+  },
+  {
     "nome": "Moldávia",
     "arquivo": "moldavia.json",
+    "iso": "MD",
     "bandeira": "https://flagcdn.com/w640/md.png",
     "continente": "Europa",
     "capital": "Chisinau",
@@ -2105,6 +1677,7 @@
   {
     "nome": "Mônaco",
     "arquivo": "monaco.json",
+    "iso": "MC",
     "bandeira": "https://flagcdn.com/w640/mc.png",
     "continente": "Europa",
     "capital": "Mônaco",
@@ -2115,8 +1688,22 @@
     ]
   },
   {
+    "nome": "Mongólia",
+    "arquivo": "mongolia.json",
+    "iso": "MN",
+    "bandeira": "https://flagcdn.com/w640/mn.png",
+    "continente": "Ásia",
+    "capital": "Ulan Bator",
+    "tags": [
+      "mongolia",
+      "mn",
+      "mng"
+    ]
+  },
+  {
     "nome": "Montenegro",
     "arquivo": "montenegro.json",
+    "iso": "ME",
     "bandeira": "https://flagcdn.com/w640/me.png",
     "continente": "Europa",
     "capital": "Podgorica",
@@ -2127,8 +1714,102 @@
     ]
   },
   {
+    "nome": "Myanmar",
+    "arquivo": "myanmar.json",
+    "iso": "MM",
+    "bandeira": "https://flagcdn.com/w640/mm.png",
+    "continente": "Ásia",
+    "capital": "Naypyidaw",
+    "tags": [
+      "myanmar",
+      "mm",
+      "mmr",
+      "mianmar",
+      "burma"
+    ]
+  },
+  {
+    "nome": "Namíbia",
+    "arquivo": "namibia.json",
+    "iso": "NA",
+    "bandeira": "https://flagcdn.com/w640/na.png",
+    "continente": "África",
+    "capital": "Windhoek",
+    "tags": [
+      "namibia",
+      "na",
+      "nam"
+    ]
+  },
+  {
+    "nome": "Nauru",
+    "arquivo": "nauru.json",
+    "iso": "NR",
+    "bandeira": "https://flagcdn.com/w640/nr.png",
+    "continente": "Oceania",
+    "capital": "Yaren",
+    "tags": [
+      "nauru",
+      "nr",
+      "nru"
+    ]
+  },
+  {
+    "nome": "Nepal",
+    "arquivo": "nepal.json",
+    "iso": "NP",
+    "bandeira": "https://flagcdn.com/w640/np.png",
+    "continente": "Ásia",
+    "capital": "Catmandu",
+    "tags": [
+      "nepal",
+      "np",
+      "npl"
+    ]
+  },
+  {
+    "nome": "Nicarágua",
+    "arquivo": "nicaragua.json",
+    "iso": "NI",
+    "bandeira": "https://flagcdn.com/w640/ni.png",
+    "continente": "América Central",
+    "capital": "Manágua",
+    "tags": [
+      "nicaragua",
+      "ni",
+      "nic"
+    ]
+  },
+  {
+    "nome": "Níger",
+    "arquivo": "niger.json",
+    "iso": "NE",
+    "bandeira": "https://flagcdn.com/w640/ne.png",
+    "continente": "África",
+    "capital": "Niamei",
+    "tags": [
+      "niger",
+      "ne",
+      "ner"
+    ]
+  },
+  {
+    "nome": "Nigéria",
+    "arquivo": "nigeria.json",
+    "iso": "NG",
+    "bandeira": "https://flagcdn.com/w640/ng.png",
+    "continente": "África",
+    "capital": "Abuja",
+    "tags": [
+      "nigeria",
+      "ng",
+      "nga"
+    ]
+  },
+  {
     "nome": "Noruega",
     "arquivo": "noruega.json",
+    "iso": "NO",
     "bandeira": "https://flagcdn.com/w640/no.png",
     "continente": "Europa",
     "capital": "Oslo",
@@ -2140,8 +1821,37 @@
     ]
   },
   {
+    "nome": "Nova Zelândia",
+    "arquivo": "nova_zelandia.json",
+    "iso": "NZ",
+    "bandeira": "https://flagcdn.com/w640/nz.png",
+    "continente": "Oceania",
+    "capital": "Wellington",
+    "tags": [
+      "nova zelandia",
+      "new zealand",
+      "nz",
+      "nzl"
+    ]
+  },
+  {
+    "nome": "Omã",
+    "arquivo": "oma.json",
+    "iso": "OM",
+    "bandeira": "https://flagcdn.com/w640/om.png",
+    "continente": "Ásia",
+    "capital": "Mascate",
+    "tags": [
+      "oma",
+      "oman",
+      "om",
+      "omn"
+    ]
+  },
+  {
     "nome": "Países Baixos",
     "arquivo": "paises_baixos.json",
+    "iso": "NL",
     "bandeira": "https://flagcdn.com/w640/nl.png",
     "continente": "Europa",
     "capital": "Amsterdã (capital), Haia (sede do governo)",
@@ -2155,8 +1865,104 @@
     ]
   },
   {
+    "nome": "Palau",
+    "arquivo": "palau.json",
+    "iso": "PW",
+    "bandeira": "https://flagcdn.com/w640/pw.png",
+    "continente": "Oceania",
+    "capital": "Ngerulmud",
+    "tags": [
+      "palau",
+      "pw",
+      "plw"
+    ]
+  },
+  {
+    "nome": "Palestina",
+    "arquivo": "palestina.json",
+    "iso": "PS",
+    "bandeira": "https://flagcdn.com/w640/ps.png",
+    "continente": "Ásia",
+    "capital": "Ramalá",
+    "tags": [
+      "palestina",
+      "palestine",
+      "ps",
+      "pse"
+    ]
+  },
+  {
+    "nome": "Panamá",
+    "arquivo": "panama.json",
+    "iso": "PA",
+    "bandeira": "https://flagcdn.com/w640/pa.png",
+    "continente": "América Central",
+    "capital": "Cidade do Panamá",
+    "tags": [
+      "panama",
+      "pa",
+      "pan"
+    ]
+  },
+  {
+    "nome": "Papua Nova Guiné",
+    "arquivo": "papua_nova_guine.json",
+    "iso": "PG",
+    "bandeira": "https://flagcdn.com/w640/pg.png",
+    "continente": "Oceania",
+    "capital": "Porto Moresby",
+    "tags": [
+      "papua nova guine",
+      "papua new guinea",
+      "pg",
+      "png"
+    ]
+  },
+  {
+    "nome": "Paquistão",
+    "arquivo": "paquistao.json",
+    "iso": "PK",
+    "bandeira": "https://flagcdn.com/w640/pk.png",
+    "continente": "Ásia",
+    "capital": "Islamabad",
+    "tags": [
+      "paquistao",
+      "pakistan",
+      "pk",
+      "pak"
+    ]
+  },
+  {
+    "nome": "Paraguai",
+    "arquivo": "paraguai.json",
+    "iso": "PY",
+    "bandeira": "https://flagcdn.com/w640/py.png",
+    "continente": "América do Sul",
+    "capital": "Assunção",
+    "tags": [
+      "paraguai",
+      "paraguay",
+      "py",
+      "pry"
+    ]
+  },
+  {
+    "nome": "Peru",
+    "arquivo": "peru.json",
+    "iso": "PE",
+    "bandeira": "https://flagcdn.com/w640/pe.png",
+    "continente": "América do Sul",
+    "capital": "Lima",
+    "tags": [
+      "peru",
+      "pe",
+      "per"
+    ]
+  },
+  {
     "nome": "Polônia",
     "arquivo": "polonia.json",
+    "iso": "PL",
     "bandeira": "https://flagcdn.com/w640/pl.png",
     "continente": "Europa",
     "capital": "Varsóvia",
@@ -2170,6 +1976,7 @@
   {
     "nome": "Portugal",
     "arquivo": "portugal.json",
+    "iso": "PT",
     "bandeira": "https://flagcdn.com/w640/pt.png",
     "continente": "Europa",
     "capital": "Lisboa",
@@ -2180,8 +1987,37 @@
     ]
   },
   {
+    "nome": "Quênia",
+    "arquivo": "quenia.json",
+    "iso": "KE",
+    "bandeira": "https://flagcdn.com/w640/ke.png",
+    "continente": "África",
+    "capital": "Nairóbi",
+    "tags": [
+      "quenia",
+      "kenya",
+      "ke",
+      "ken"
+    ]
+  },
+  {
+    "nome": "Quirguistão",
+    "arquivo": "quirguistao.json",
+    "iso": "KG",
+    "bandeira": "https://flagcdn.com/w640/kg.png",
+    "continente": "Ásia",
+    "capital": "Bishkek",
+    "tags": [
+      "quirguistao",
+      "kyrgyzstan",
+      "kg",
+      "kgz"
+    ]
+  },
+  {
     "nome": "Reino Unido",
     "arquivo": "reino_unido.json",
+    "iso": "GB",
     "bandeira": "https://flagcdn.com/w640/gb.png",
     "continente": "Europa",
     "capital": "Londres",
@@ -2198,8 +2034,55 @@
     ]
   },
   {
+    "nome": "República Centro-Africana",
+    "arquivo": "republica_centro_africana.json",
+    "iso": "CF",
+    "bandeira": "https://flagcdn.com/w640/cf.png",
+    "continente": "África",
+    "capital": "Bangui",
+    "tags": [
+      "republica centro africana",
+      "central african republic",
+      "cf",
+      "caf"
+    ]
+  },
+  {
+    "nome": "República Democrática do Congo",
+    "arquivo": "republica_democratica_do_congo.json",
+    "iso": "CD",
+    "bandeira": "https://flagcdn.com/w640/cd.png",
+    "continente": "África",
+    "capital": "Kinshasa",
+    "tags": [
+      "republica democratica do congo",
+      "dr congo",
+      "cd",
+      "cod",
+      "rdc",
+      "rd congo",
+      "congo democrata",
+      "drc"
+    ]
+  },
+  {
+    "nome": "República Dominicana",
+    "arquivo": "republica_dominicana.json",
+    "iso": "DO",
+    "bandeira": "https://flagcdn.com/w640/do.png",
+    "continente": "Caribe",
+    "capital": "Santo Domingo",
+    "tags": [
+      "republica dominicana",
+      "dominican republic",
+      "do",
+      "dom"
+    ]
+  },
+  {
     "nome": "Romênia",
     "arquivo": "romenia.json",
+    "iso": "RO",
     "bandeira": "https://flagcdn.com/w640/ro.png",
     "continente": "Europa",
     "capital": "Bucareste",
@@ -2211,8 +2094,23 @@
     ]
   },
   {
+    "nome": "Ruanda",
+    "arquivo": "ruanda.json",
+    "iso": "RW",
+    "bandeira": "https://flagcdn.com/w640/rw.png",
+    "continente": "África",
+    "capital": "Kigali",
+    "tags": [
+      "ruanda",
+      "rwanda",
+      "rw",
+      "rwa"
+    ]
+  },
+  {
     "nome": "Rússia",
     "arquivo": "russia.json",
+    "iso": "RU",
     "bandeira": "https://flagcdn.com/w640/ru.png",
     "continente": "Europa",
     "capital": "Moscou",
@@ -2223,8 +2121,22 @@
     ]
   },
   {
+    "nome": "Samoa",
+    "arquivo": "samoa.json",
+    "iso": "WS",
+    "bandeira": "https://flagcdn.com/w640/ws.png",
+    "continente": "Oceania",
+    "capital": "Apia",
+    "tags": [
+      "samoa",
+      "ws",
+      "wsm"
+    ]
+  },
+  {
     "nome": "San Marino",
     "arquivo": "san_marino.json",
+    "iso": "SM",
     "bandeira": "https://flagcdn.com/w640/sm.png",
     "continente": "Europa",
     "capital": "Cidade de San Marino",
@@ -2235,8 +2147,106 @@
     ]
   },
   {
+    "nome": "Santa Lúcia",
+    "arquivo": "santa_lucia.json",
+    "iso": "LC",
+    "bandeira": "https://flagcdn.com/w640/lc.png",
+    "continente": "Caribe",
+    "capital": "Castries",
+    "tags": [
+      "santa lucia",
+      "saint lucia",
+      "lc",
+      "lca"
+    ]
+  },
+  {
+    "nome": "São Cristóvão e Nevis",
+    "arquivo": "sao_cristovao_e_nevis.json",
+    "iso": "KN",
+    "bandeira": "https://flagcdn.com/w640/kn.png",
+    "continente": "Caribe",
+    "capital": "Basseterre",
+    "tags": [
+      "sao cristovao e nevis",
+      "saint kitts and nevis",
+      "kn",
+      "kna"
+    ]
+  },
+  {
+    "nome": "São Tomé e Príncipe",
+    "arquivo": "sao_tome_e_principe.json",
+    "iso": "ST",
+    "bandeira": "https://flagcdn.com/w640/st.png",
+    "continente": "África",
+    "capital": "São Tomé",
+    "tags": [
+      "sao tome e principe",
+      "sao tome and principe",
+      "st",
+      "stp"
+    ]
+  },
+  {
+    "nome": "São Vicente e Granadinas",
+    "arquivo": "sao_vicente_e_granadinas.json",
+    "iso": "VC",
+    "bandeira": "https://flagcdn.com/w640/vc.png",
+    "continente": "Caribe",
+    "capital": "Kingstown",
+    "tags": [
+      "sao vicente e granadinas",
+      "saint vincent and the grenadines",
+      "vc",
+      "vct"
+    ]
+  },
+  {
+    "nome": "Seicheles",
+    "arquivo": "seicheles.json",
+    "iso": "SC",
+    "bandeira": "https://flagcdn.com/w640/sc.png",
+    "continente": "África",
+    "capital": "Vitória",
+    "tags": [
+      "seicheles",
+      "seychelles",
+      "sc",
+      "syc"
+    ]
+  },
+  {
+    "nome": "Senegal",
+    "arquivo": "senegal.json",
+    "iso": "SN",
+    "bandeira": "https://flagcdn.com/w640/sn.png",
+    "continente": "África",
+    "capital": "Dacar",
+    "tags": [
+      "senegal",
+      "sn",
+      "sen"
+    ]
+  },
+  {
+    "nome": "Serra Leoa",
+    "arquivo": "serra_leoa.json",
+    "iso": "SL",
+    "bandeira": "https://flagcdn.com/w640/sl.png",
+    "continente": "África",
+    "capital": "Freetown",
+    "tags": [
+      "serra leoa",
+      "sierra leone",
+      "sl",
+      "sle"
+    ]
+  },
+  {
     "nome": "Sérvia",
     "arquivo": "servia.json",
+    "iso": "RS",
     "bandeira": "https://flagcdn.com/w640/rs.png",
     "continente": "Europa",
     "capital": "Belgrado",
@@ -2248,8 +2258,91 @@
     ]
   },
   {
+    "nome": "Singapura",
+    "arquivo": "singapura.json",
+    "iso": "SG",
+    "bandeira": "https://flagcdn.com/w640/sg.png",
+    "continente": "Ásia",
+    "capital": "Singapura",
+    "tags": [
+      "singapura",
+      "singapore",
+      "sg",
+      "sgp"
+    ]
+  },
+  {
+    "nome": "Síria",
+    "arquivo": "siria.json",
+    "iso": "SY",
+    "bandeira": "https://flagcdn.com/w640/sy.png",
+    "continente": "Ásia",
+    "capital": "Damasco",
+    "tags": [
+      "siria",
+      "syria",
+      "sy",
+      "syr"
+    ]
+  },
+  {
+    "nome": "Somália",
+    "arquivo": "somalia.json",
+    "iso": "SO",
+    "bandeira": "https://flagcdn.com/w640/so.png",
+    "continente": "África",
+    "capital": "Mogadíscio",
+    "tags": [
+      "somalia",
+      "so",
+      "som"
+    ]
+  },
+  {
+    "nome": "Sri Lanka",
+    "arquivo": "sri_lanka.json",
+    "iso": "LK",
+    "bandeira": "https://flagcdn.com/w640/lk.png",
+    "continente": "Ásia",
+    "capital": "Sri Jayawardenepura Kotte (oficial) / Colombo (comercial)",
+    "tags": [
+      "sri lanka",
+      "lk",
+      "lka"
+    ]
+  },
+  {
+    "nome": "Sudão",
+    "arquivo": "sudao.json",
+    "iso": "SD",
+    "bandeira": "https://flagcdn.com/w640/sd.png",
+    "continente": "África",
+    "capital": "Cartum",
+    "tags": [
+      "sudao",
+      "sudan",
+      "sd",
+      "sdn"
+    ]
+  },
+  {
+    "nome": "Sudão do Sul",
+    "arquivo": "sudao_do_sul.json",
+    "iso": "SS",
+    "bandeira": "https://flagcdn.com/w640/ss.png",
+    "continente": "África",
+    "capital": "Juba",
+    "tags": [
+      "sudao do sul",
+      "south sudan",
+      "ss",
+      "ssd"
+    ]
+  },
+  {
     "nome": "Suécia",
     "arquivo": "suecia.json",
+    "iso": "SE",
     "bandeira": "https://flagcdn.com/w640/se.png",
     "continente": "Europa",
     "capital": "Estocolmo",
@@ -2263,6 +2356,7 @@
   {
     "nome": "Suíça",
     "arquivo": "suica.json",
+    "iso": "CH",
     "bandeira": "https://flagcdn.com/w640/ch.png",
     "continente": "Europa",
     "capital": "Berna",
@@ -2274,8 +2368,63 @@
     ]
   },
   {
+    "nome": "Suriname",
+    "arquivo": "suriname.json",
+    "iso": "SR",
+    "bandeira": "https://flagcdn.com/w640/sr.png",
+    "continente": "América do Sul",
+    "capital": "Paramaribo",
+    "tags": [
+      "suriname",
+      "sr",
+      "sur"
+    ]
+  },
+  {
+    "nome": "Tailândia",
+    "arquivo": "tailandia.json",
+    "iso": "TH",
+    "bandeira": "https://flagcdn.com/w640/th.png",
+    "continente": "Ásia",
+    "capital": "Bancoque",
+    "tags": [
+      "tailandia",
+      "thailand",
+      "th",
+      "tha"
+    ]
+  },
+  {
+    "nome": "Tajiquistão",
+    "arquivo": "tajiquistao.json",
+    "iso": "TJ",
+    "bandeira": "https://flagcdn.com/w640/tj.png",
+    "continente": "Ásia",
+    "capital": "Duxambé",
+    "tags": [
+      "tajiquistao",
+      "tajikistan",
+      "tj",
+      "tjk"
+    ]
+  },
+  {
+    "nome": "Tanzânia",
+    "arquivo": "tanzania.json",
+    "iso": "TZ",
+    "bandeira": "https://flagcdn.com/w640/tz.png",
+    "continente": "África",
+    "capital": "Dodoma",
+    "tags": [
+      "tanzania",
+      "tz",
+      "tza"
+    ]
+  },
+  {
     "nome": "Tchéquia",
     "arquivo": "tchequia.json",
+    "iso": "CZ",
     "bandeira": "https://flagcdn.com/w640/cz.png",
     "continente": "Europa",
     "capital": "Praga",
@@ -2290,8 +2439,118 @@
     ]
   },
   {
+    "nome": "Timor-Leste",
+    "arquivo": "timor_leste.json",
+    "iso": "TL",
+    "bandeira": "https://flagcdn.com/w640/tl.png",
+    "continente": "Ásia",
+    "capital": "Díli",
+    "tags": [
+      "timor leste",
+      "tl",
+      "tls",
+      "east timor"
+    ]
+  },
+  {
+    "nome": "Togo",
+    "arquivo": "togo.json",
+    "iso": "TG",
+    "bandeira": "https://flagcdn.com/w640/tg.png",
+    "continente": "África",
+    "capital": "Lomé",
+    "tags": [
+      "togo",
+      "tg",
+      "tgo"
+    ]
+  },
+  {
+    "nome": "Tonga",
+    "arquivo": "tonga.json",
+    "iso": "TO",
+    "bandeira": "https://flagcdn.com/w640/to.png",
+    "continente": "Oceania",
+    "capital": "Nuku'alofa",
+    "tags": [
+      "tonga",
+      "to",
+      "ton"
+    ]
+  },
+  {
+    "nome": "Trinidad e Tobago",
+    "arquivo": "trinidad_e_tobago.json",
+    "iso": "TT",
+    "bandeira": "https://flagcdn.com/w640/tt.png",
+    "continente": "Caribe",
+    "capital": "Porto de Espanha",
+    "tags": [
+      "trinidad e tobago",
+      "trinidad and tobago",
+      "tt",
+      "tto"
+    ]
+  },
+  {
+    "nome": "Tunísia",
+    "arquivo": "tunisia.json",
+    "iso": "TN",
+    "bandeira": "https://flagcdn.com/w640/tn.png",
+    "continente": "África",
+    "capital": "Túnis",
+    "tags": [
+      "tunisia",
+      "tn",
+      "tun"
+    ]
+  },
+  {
+    "nome": "Turcomenistão",
+    "arquivo": "turcomenistao.json",
+    "iso": "TM",
+    "bandeira": "https://flagcdn.com/w640/tm.png",
+    "continente": "Ásia",
+    "capital": "Ashgabat",
+    "tags": [
+      "turcomenistao",
+      "turkmenistan",
+      "tm",
+      "tkm"
+    ]
+  },
+  {
+    "nome": "Turquia",
+    "arquivo": "turquia.json",
+    "iso": "TR",
+    "bandeira": "https://flagcdn.com/w640/tr.png",
+    "continente": "Ásia",
+    "capital": "Ancara",
+    "tags": [
+      "turquia",
+      "turkey",
+      "tr",
+      "tur",
+      "turkiye"
+    ]
+  },
+  {
+    "nome": "Tuvalu",
+    "arquivo": "tuvalu.json",
+    "iso": "TV",
+    "bandeira": "https://flagcdn.com/w640/tv.png",
+    "continente": "Oceania",
+    "capital": "Funafuti",
+    "tags": [
+      "tuvalu",
+      "tv",
+      "tuv"
+    ]
+  },
+  {
     "nome": "Ucrânia",
     "arquivo": "ucrania.json",
+    "iso": "UA",
     "bandeira": "https://flagcdn.com/w640/ua.png",
     "continente": "Europa",
     "capital": "Kiev",
@@ -2303,8 +2562,63 @@
     ]
   },
   {
+    "nome": "Uganda",
+    "arquivo": "uganda.json",
+    "iso": "UG",
+    "bandeira": "https://flagcdn.com/w640/ug.png",
+    "continente": "África",
+    "capital": "Kampala",
+    "tags": [
+      "uganda",
+      "ug",
+      "uga"
+    ]
+  },
+  {
+    "nome": "Uruguai",
+    "arquivo": "uruguai.json",
+    "iso": "UY",
+    "bandeira": "https://flagcdn.com/w640/uy.png",
+    "continente": "América do Sul",
+    "capital": "Montevidéu",
+    "tags": [
+      "uruguai",
+      "uruguay",
+      "uy",
+      "ury"
+    ]
+  },
+  {
+    "nome": "Uzbequistão",
+    "arquivo": "uzbequistao.json",
+    "iso": "UZ",
+    "bandeira": "https://flagcdn.com/w640/uz.png",
+    "continente": "Ásia",
+    "capital": "Tashkent",
+    "tags": [
+      "uzbequistao",
+      "uzbekistan",
+      "uz",
+      "uzb"
+    ]
+  },
+  {
+    "nome": "Vanuatu",
+    "arquivo": "vanuatu.json",
+    "iso": "VU",
+    "bandeira": "https://flagcdn.com/w640/vu.png",
+    "continente": "Oceania",
+    "capital": "Porto Vila",
+    "tags": [
+      "vanuatu",
+      "vu",
+      "vut"
+    ]
+  },
+  {
     "nome": "Vaticano",
     "arquivo": "vaticano.json",
+    "iso": "VA",
     "bandeira": "https://flagcdn.com/w640/va.png",
     "continente": "Europa",
     "capital": "Cidade do Vaticano",
@@ -2319,175 +2633,56 @@
     ]
   },
   {
-    "nome": "Austrália",
-    "arquivo": "australia.json",
-    "bandeira": "https://flagcdn.com/w640/au.png",
-    "continente": "Oceania",
-    "capital": "Camberra",
+    "nome": "Venezuela",
+    "arquivo": "venezuela.json",
+    "iso": "VE",
+    "bandeira": "https://flagcdn.com/w640/ve.png",
+    "continente": "América do Sul",
+    "capital": "Caracas",
     "tags": [
-      "australia",
-      "au",
-      "aus"
+      "venezuela",
+      "ve",
+      "ven"
     ]
   },
   {
-    "nome": "Fiji",
-    "arquivo": "fiji.json",
-    "bandeira": "https://flagcdn.com/w640/fj.png",
-    "continente": "Oceania",
-    "capital": "Suva",
+    "nome": "Vietnã",
+    "arquivo": "vietna.json",
+    "iso": "VN",
+    "bandeira": "https://flagcdn.com/w640/vn.png",
+    "continente": "Ásia",
+    "capital": "Hanói",
     "tags": [
-      "fiji",
-      "fj",
-      "fji"
+      "vietna",
+      "vietnam",
+      "vn",
+      "vnm"
     ]
   },
   {
-    "nome": "Ilhas Marshall",
-    "arquivo": "ilhas_marshall.json",
-    "bandeira": "https://flagcdn.com/w640/mh.png",
-    "continente": "Oceania",
-    "capital": "Majuro",
+    "nome": "Zâmbia",
+    "arquivo": "zambia.json",
+    "iso": "ZM",
+    "bandeira": "https://flagcdn.com/w640/zm.png",
+    "continente": "África",
+    "capital": "Lusaca",
     "tags": [
-      "ilhas marshall",
-      "marshall islands",
-      "mh",
-      "mhl"
+      "zambia",
+      "zm",
+      "zmb"
     ]
   },
   {
-    "nome": "Ilhas Salomão",
-    "arquivo": "ilhas_salomao.json",
-    "bandeira": "https://flagcdn.com/w640/sb.png",
-    "continente": "Oceania",
-    "capital": "Honiara",
+    "nome": "Zimbabwe",
+    "arquivo": "zimbabwe.json",
+    "iso": "ZW",
+    "bandeira": "https://flagcdn.com/w640/zw.png",
+    "continente": "África",
+    "capital": "Harare",
     "tags": [
-      "ilhas salomao",
-      "solomon islands",
-      "sb",
-      "slb"
-    ]
-  },
-  {
-    "nome": "Kiribati",
-    "arquivo": "kiribati.json",
-    "bandeira": "https://flagcdn.com/w640/ki.png",
-    "continente": "Oceania",
-    "capital": "Tarawa do Sul",
-    "tags": [
-      "kiribati",
-      "ki",
-      "kir"
-    ]
-  },
-  {
-    "nome": "Micronésia",
-    "arquivo": "micronesia.json",
-    "bandeira": "https://flagcdn.com/w640/fm.png",
-    "continente": "Oceania",
-    "capital": "Palikir",
-    "tags": [
-      "micronesia",
-      "fm",
-      "fsm"
-    ]
-  },
-  {
-    "nome": "Nauru",
-    "arquivo": "nauru.json",
-    "bandeira": "https://flagcdn.com/w640/nr.png",
-    "continente": "Oceania",
-    "capital": "Yaren",
-    "tags": [
-      "nauru",
-      "nr",
-      "nru"
-    ]
-  },
-  {
-    "nome": "Nova Zelândia",
-    "arquivo": "nova_zelandia.json",
-    "bandeira": "https://flagcdn.com/w640/nz.png",
-    "continente": "Oceania",
-    "capital": "Wellington",
-    "tags": [
-      "nova zelandia",
-      "new zealand",
-      "nz",
-      "nzl"
-    ]
-  },
-  {
-    "nome": "Palau",
-    "arquivo": "palau.json",
-    "bandeira": "https://flagcdn.com/w640/pw.png",
-    "continente": "Oceania",
-    "capital": "Ngerulmud",
-    "tags": [
-      "palau",
-      "pw",
-      "plw"
-    ]
-  },
-  {
-    "nome": "Papua Nova Guiné",
-    "arquivo": "papua_nova_guine.json",
-    "bandeira": "https://flagcdn.com/w640/pg.png",
-    "continente": "Oceania",
-    "capital": "Porto Moresby",
-    "tags": [
-      "papua nova guine",
-      "papua new guinea",
-      "pg",
-      "png"
-    ]
-  },
-  {
-    "nome": "Samoa",
-    "arquivo": "samoa.json",
-    "bandeira": "https://flagcdn.com/w640/ws.png",
-    "continente": "Oceania",
-    "capital": "Apia",
-    "tags": [
-      "samoa",
-      "ws",
-      "wsm"
-    ]
-  },
-  {
-    "nome": "Tonga",
-    "arquivo": "tonga.json",
-    "bandeira": "https://flagcdn.com/w640/to.png",
-    "continente": "Oceania",
-    "capital": "Nuku'alofa",
-    "tags": [
-      "tonga",
-      "to",
-      "ton"
-    ]
-  },
-  {
-    "nome": "Tuvalu",
-    "arquivo": "tuvalu.json",
-    "bandeira": "https://flagcdn.com/w640/tv.png",
-    "continente": "Oceania",
-    "capital": "Funafuti",
-    "tags": [
-      "tuvalu",
-      "tv",
-      "tuv"
-    ]
-  },
-  {
-    "nome": "Vanuatu",
-    "arquivo": "vanuatu.json",
-    "bandeira": "https://flagcdn.com/w640/vu.png",
-    "continente": "Oceania",
-    "capital": "Porto Vila",
-    "tags": [
-      "vanuatu",
-      "vu",
-      "vut"
+      "zimbabwe",
+      "zw",
+      "zwe"
     ]
   }
 ]

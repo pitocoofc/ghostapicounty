@@ -533,6 +533,198 @@
             color: var(--texto-claro);
         }
 
+        /* ---------- Abas ---------- */
+        .abas {
+            display: inline-flex;
+            gap: 6px;
+            padding: 5px;
+            border-radius: 999px;
+            border: 1px solid var(--borda);
+            background: rgba(31, 40, 51, 0.9);
+        }
+
+        .aba {
+            border: none;
+            background: transparent;
+            color: var(--texto-claro);
+            font-size: 0.92rem;
+            font-weight: 600;
+            padding: 9px 20px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .aba:hover { color: var(--texto-branco); }
+
+        .aba.ativa {
+            background: rgba(102, 252, 241, 0.14);
+            color: var(--cyan-neon);
+            box-shadow: 0 0 12px rgba(102, 252, 241, 0.18);
+        }
+
+        .aba:focus-visible { outline: 2px solid var(--cyan-neon); outline-offset: 2px; }
+
+        .painel.oculto { display: none; }
+
+        .painel .stats-row { margin-bottom: 14px; }
+        .painel .search-container { margin-bottom: 14px; }
+
+        /* ---------- Tela de estados ---------- */
+        .estados-controles {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .estados-controles .search-container {
+            flex: 1 1 320px;
+            max-width: 520px;
+            margin: 0;
+        }
+
+        #estadoInput {
+            width: 100%;
+            padding: 14px 20px 14px 48px;
+            border-radius: 12px;
+            border: 2px solid var(--borda);
+            background: var(--bg-card);
+            color: var(--texto-branco);
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        #estadoInput::placeholder { color: var(--texto-suave); }
+
+        #estadoInput:focus {
+            border-color: var(--cyan-neon);
+            box-shadow: 0 0 15px rgba(102, 252, 241, 0.35);
+        }
+
+        #estadoInput:disabled { opacity: 0.6; cursor: wait; }
+
+        #estadoPais {
+            flex: 0 1 250px;
+            min-width: 200px;
+            padding: 14px 16px;
+            border-radius: 12px;
+            border: 2px solid var(--borda);
+            background: var(--bg-card);
+            color: var(--texto-branco);
+            font-size: 0.95rem;
+            outline: none;
+            cursor: pointer;
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        #estadoPais:focus {
+            border-color: var(--cyan-neon);
+            box-shadow: 0 0 15px rgba(102, 252, 241, 0.35);
+        }
+
+        #estadoPais:disabled { opacity: 0.6; cursor: wait; }
+
+        .estados-lista {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 10px;
+        }
+
+        .estado-card {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            text-align: left;
+            padding: 11px 13px;
+            border-radius: 12px;
+            border: 1px solid var(--borda);
+            border-left: 3px solid var(--cor, var(--cyan));
+            background: var(--bg-card);
+            color: inherit;
+            cursor: pointer;
+            transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease,
+                box-shadow 0.18s ease;
+        }
+
+        .estado-card:hover {
+            transform: translateY(-2px);
+            background: var(--bg-card-hover);
+            border-top-color: var(--cyan-neon);
+            border-right-color: var(--cyan-neon);
+            border-bottom-color: var(--cyan-neon);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .estado-card:focus-visible { outline: 2px solid var(--cyan-neon); outline-offset: 2px; }
+
+        .estado-bandeira {
+            width: 34px;
+            height: 23px;
+            object-fit: cover;
+            border-radius: 3px;
+            border: 1px solid var(--borda);
+            background: #11161d;
+            flex-shrink: 0;
+        }
+
+        .estado-texto {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+        }
+
+        .estado-nome {
+            color: var(--texto-branco);
+            font-weight: 600;
+            font-size: 0.9rem;
+            line-height: 1.25;
+            overflow-wrap: anywhere;
+        }
+
+        .estado-meta {
+            color: var(--texto-suave);
+            font-size: 0.76rem;
+            line-height: 1.3;
+            overflow-wrap: anywhere;
+        }
+
+        .estado-pop {
+            color: var(--cyan);
+            font-size: 0.74rem;
+        }
+
+        /* ---------- Divisões no modal ---------- */
+        .divisoes-box {
+            margin-top: 12px;
+            padding: 12px 14px;
+            border-radius: 12px;
+            border: 1px dashed var(--borda);
+            background: rgba(11, 12, 16, 0.3);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .divisoes-box .info-rotulo { margin-bottom: 0; }
+        .divisoes-conteudo { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .divisoes-qtd { color: var(--texto-branco); font-size: 0.9rem; }
+        .divisoes-vazio { color: var(--texto-suave); font-size: 0.88rem; }
+
+        .btn-mini {
+            padding: 7px 12px;
+            font-size: 0.8rem;
+            border-radius: 8px;
+        }
+
         /* ---------- Rodapé ---------- */
         footer {
             margin-top: auto;
@@ -579,31 +771,67 @@
         </div>
         <p class="subtitle">Atlas interativo das nações</p>
 
-        <div class="search-container">
-            <span class="search-icon" aria-hidden="true">🔍</span>
-            <input
-                type="text"
-                id="countryInput"
-                placeholder="Carregando nações..."
-                aria-label="Buscar país por nome, sigla ou apelido"
-                autocomplete="off"
-                spellcheck="false"
-                disabled
-            >
-            <ul id="sugestoes" role="listbox" aria-label="Sugestões de países"></ul>
-        </div>
-
-        <div class="stats-row">
-            <span class="stat-pill" id="statPaises"><strong>—</strong> países</span>
-            <span class="stat-pill" id="statContinentes"><strong>—</strong> regiões</span>
-            <span class="stat-pill">Fontes: REST Countries + FlagCDN</span>
+        <div class="abas" role="tablist" aria-label="Seções do atlas">
+            <button class="aba ativa" id="abaPaises" type="button" role="tab" aria-selected="true" aria-controls="painelPaises">🌍 Países</button>
+            <button class="aba" id="abaEstados" type="button" role="tab" aria-selected="false" aria-controls="painelEstados">🗺️ Estados</button>
         </div>
     </div>
 
     <main class="container">
-        <div class="filtros" id="filtros" aria-label="Filtrar por continente"></div>
-        <p class="grid-info" id="gridInfo"></p>
-        <div class="grid" id="grid"></div>
+        <section class="painel" id="painelPaises" role="tabpanel" aria-labelledby="abaPaises">
+            <div class="search-container">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input
+                    type="text"
+                    id="countryInput"
+                    placeholder="Carregando nações..."
+                    aria-label="Buscar país por nome, sigla ou apelido"
+                    autocomplete="off"
+                    spellcheck="false"
+                    disabled
+                >
+                <ul id="sugestoes" role="listbox" aria-label="Sugestões de países"></ul>
+            </div>
+
+            <div class="stats-row">
+                <span class="stat-pill" id="statPaises"><strong>—</strong> países</span>
+                <span class="stat-pill" id="statContinentes"><strong>—</strong> regiões</span>
+                <span class="stat-pill">Fontes: REST Countries + FlagCDN</span>
+            </div>
+
+            <div class="filtros" id="filtros" aria-label="Filtrar por continente"></div>
+            <p class="grid-info" id="gridInfo"></p>
+            <div class="grid" id="grid"></div>
+        </section>
+
+        <section class="painel oculto" id="painelEstados" role="tabpanel" aria-labelledby="abaEstados">
+            <div class="estados-controles">
+                <div class="search-container">
+                    <span class="search-icon" aria-hidden="true">🔍</span>
+                    <input
+                        type="text"
+                        id="estadoInput"
+                        placeholder="Carregando estados..."
+                        aria-label="Buscar estado, província ou país"
+                        autocomplete="off"
+                        spellcheck="false"
+                        disabled
+                    >
+                </div>
+                <select id="estadoPais" aria-label="Filtrar estados por país" disabled>
+                    <option value="Todos">Todos os países</option>
+                </select>
+            </div>
+
+            <div class="stats-row">
+                <span class="stat-pill" id="statEstados"><strong>—</strong> estados</span>
+                <span class="stat-pill" id="statPaisesComEstados"><strong>—</strong> países com divisões</span>
+            </div>
+
+            <div class="filtros" id="filtrosEstados" aria-label="Filtrar estados por continente"></div>
+            <p class="grid-info" id="estadosInfo"></p>
+            <div class="estados-lista" id="listaEstados"></div>
+        </section>
     </main>
 
     <footer>
@@ -638,6 +866,13 @@
         let sugestoesAtuais = [];
         let indiceAtivo = -1;
         let ultimoFoco = null;
+        let abaAtiva = 'paises';
+        let estadosPorPais = [];
+        let estadosPorIso = new Map();
+        let estadosPromise = null;
+        let estadosProntos = false;
+        let estadoContinenteAtivo = 'Todos';
+        let estadoPaisAtivo = 'Todos';
 
         const input = document.getElementById('countryInput');
         const listaSugestoes = document.getElementById('sugestoes');
@@ -650,6 +885,17 @@
         const btnAleatorio = document.getElementById('btnAleatorio');
         const statPaises = document.getElementById('statPaises');
         const statContinentes = document.getElementById('statContinentes');
+        const abaPaises = document.getElementById('abaPaises');
+        const abaEstados = document.getElementById('abaEstados');
+        const painelPaises = document.getElementById('painelPaises');
+        const painelEstados = document.getElementById('painelEstados');
+        const estadoInput = document.getElementById('estadoInput');
+        const estadoPais = document.getElementById('estadoPais');
+        const filtrosEstados = document.getElementById('filtrosEstados');
+        const estadosInfo = document.getElementById('estadosInfo');
+        const listaEstados = document.getElementById('listaEstados');
+        const statEstados = document.getElementById('statEstados');
+        const statPaisesComEstados = document.getElementById('statPaisesComEstados');
 
         function tratarTexto(str) {
             if (!str) return '';
@@ -905,10 +1151,16 @@
                     ${itemInfo('🏷️', 'Código ISO', iso)}
                     ${itemInfo('🤝', 'Países vizinhos', vizinhos, true)}
                 </div>
+
+                <div class="divisoes-box">
+                    <span class="info-rotulo">🗺️ Divisões administrativas</span>
+                    <span class="divisoes-conteudo" id="modalDivisoes">Carregando...</span>
+                </div>
             `;
 
             const imagem = modalConteudo.querySelector('.detalhe-bandeira');
             if (imagem) imagem.addEventListener('error', () => { imagem.style.visibility = 'hidden'; });
+            carregarDivisoesNoModal(data);
         }
 
         function fecharModal() {
@@ -953,6 +1205,253 @@
             if (e.key === 'Escape' && modal.classList.contains('show')) fecharModal();
         });
 
+        /* ---------- Tela de estados ---------- */
+        function carregarEstados() {
+            if (estadosProntos) return Promise.resolve(estadosPorPais);
+            if (estadosPromise) return estadosPromise;
+            estadosPromise = fetch('estados/estados.json?v=' + Date.now())
+                .then((res) => {
+                    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                    return res.json();
+                })
+                .then((data) => {
+                    if (!Array.isArray(data)) throw new Error('Formato inválido em estados.json');
+                    const infoPorIso = new Map(listaPaises.map((p) => [p.iso, p]));
+                    estadosPorPais = data.map((item) => {
+                        const info = infoPorIso.get(item.iso);
+                        return {
+                            iso: item.iso,
+                            nome: info?.nome || item.nome,
+                            arquivo: info?.arquivo || '',
+                            bandeira: info?.bandeira || `https://flagcdn.com/w640/${String(item.iso).toLowerCase()}.png`,
+                            continente: info?.continente || '',
+                            estados: Array.isArray(item.estados) ? item.estados : [],
+                        };
+                    }).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+                    estadosPorIso = new Map(estadosPorPais.map((p) => [p.iso, p]));
+                    estadosProntos = true;
+                    return estadosPorPais;
+                })
+                .catch((erro) => {
+                    estadosPromise = null;
+                    throw erro;
+                });
+            return estadosPromise;
+        }
+
+        function totalDeEstados() {
+            return estadosPorPais.reduce((soma, p) => soma + p.estados.length, 0);
+        }
+
+        function preencherSelectPaises() {
+            const opcoes = ['<option value="Todos">Todos os países</option>'];
+            for (const pais of estadosPorPais) {
+                opcoes.push(`<option value="${escaparHtml(pais.iso)}">${escaparHtml(pais.nome)} (${pais.estados.length})</option>`);
+            }
+            estadoPais.innerHTML = opcoes.join('');
+            const existe = [...estadoPais.options].some((o) => o.value === estadoPaisAtivo);
+            if (!existe) estadoPaisAtivo = 'Todos';
+            estadoPais.value = estadoPaisAtivo;
+        }
+
+        function estadosFiltrados() {
+            const termo = tratarTexto(estadoInput.value);
+            const resultado = [];
+            for (const pais of estadosPorPais) {
+                if (estadoContinenteAtivo !== 'Todos' && pais.continente !== estadoContinenteAtivo) continue;
+                if (estadoPaisAtivo !== 'Todos' && pais.iso !== estadoPaisAtivo) continue;
+                const paisCombina = !termo || tratarTexto(pais.nome).includes(termo);
+                for (const estado of pais.estados) {
+                    if (!termo || paisCombina ||
+                        tratarTexto(estado.nome).includes(termo) ||
+                        tratarTexto(estado.tipo).includes(termo) ||
+                        tratarTexto(estado.codigo || '').includes(termo)) {
+                        resultado.push({ estado, pais });
+                    }
+                }
+            }
+            return resultado;
+        }
+
+        function renderizarEstados() {
+            const visiveis = estadosFiltrados();
+            const total = totalDeEstados();
+            listaEstados.innerHTML = '';
+
+            if (!visiveis.length) {
+                let mensagem = 'Nenhum estado encontrado. Tente outro nome, país ou continente.';
+                if (estadoPaisAtivo !== 'Todos' && !tratarTexto(estadoInput.value)) {
+                    const pais = estadosPorIso.get(estadoPaisAtivo);
+                    if (pais && !pais.estados.length) {
+                        mensagem = `${escaparHtml(pais.nome)} não tem divisões administrativas cadastradas.`;
+                    }
+                }
+                listaEstados.innerHTML = `<div class="vazio">${mensagem}</div>`;
+            } else {
+                const fragmento = document.createDocumentFragment();
+                for (const { estado, pais } of visiveis) {
+                    const card = document.createElement('button');
+                    card.type = 'button';
+                    card.className = 'estado-card';
+                    card.style.setProperty('--cor', corDoContinente(pais.continente));
+                    card.setAttribute('aria-label', `Ver detalhes de ${pais.nome}`);
+                    const codigo = estado.codigo ? ` · ${escaparHtml(estado.codigo)}` : '';
+                    const pop = typeof estado.populacao === 'number'
+                        ? `<span class="estado-pop">${formatarNumero(estado.populacao)} habitantes</span>`
+                        : '';
+                    card.innerHTML = `
+                        <img class="estado-bandeira" src="${escaparHtml(pais.bandeira)}" alt="" loading="lazy">
+                        <span class="estado-texto">
+                            <span class="estado-nome">${escaparHtml(estado.nome)}</span>
+                            <span class="estado-meta">${escaparHtml(pais.nome)} · ${escaparHtml(estado.tipo)}${codigo}</span>
+                            ${pop}
+                        </span>
+                    `;
+                    card.querySelector('img').addEventListener('error', (e) => { e.target.style.visibility = 'hidden'; });
+                    if (pais.arquivo) card.addEventListener('click', () => abrirPais(pais.arquivo));
+                    fragmento.appendChild(card);
+                }
+                listaEstados.appendChild(fragmento);
+            }
+
+            const comDivisoes = estadosPorPais.filter((p) => p.estados.length).length;
+            if (visiveis.length === total) {
+                estadosInfo.textContent = `Mostrando todos os ${formatarNumero(total)} estados e divisões de ${formatarNumero(comDivisoes)} países, em ordem alfabética`;
+            } else {
+                const paisesVisiveis = new Set(visiveis.map((v) => v.pais.iso)).size;
+                estadosInfo.textContent = `Mostrando ${formatarNumero(visiveis.length)} de ${formatarNumero(total)} estados, em ${formatarNumero(paisesVisiveis)} ${paisesVisiveis === 1 ? 'país' : 'países'}`;
+            }
+        }
+
+        function renderizarFiltrosEstados() {
+            filtrosEstados.innerHTML = '';
+            const contagens = {};
+            for (const pais of estadosPorPais) {
+                if (!pais.continente) continue;
+                contagens[pais.continente] = (contagens[pais.continente] || 0) + pais.estados.length;
+            }
+            const opcoes = ['Todos', ...ORDEM_CONTINENTES.filter((c) => contagens[c])];
+            for (const nome of opcoes) {
+                const botao = document.createElement('button');
+                botao.type = 'button';
+                botao.className = 'chip' + (estadoContinenteAtivo === nome ? ' ativo' : '');
+                const total = nome === 'Todos' ? totalDeEstados() : contagens[nome];
+                const ponto = nome === 'Todos'
+                    ? ''
+                    : `<span class="ponto" style="--cor:${corDoContinente(nome)}"></span>`;
+                botao.innerHTML = `${ponto}${escaparHtml(nome)} <span class="qtd">${formatarNumero(total)}</span>`;
+                botao.addEventListener('click', () => {
+                    estadoContinenteAtivo = nome;
+                    if (estadoPaisAtivo !== 'Todos') {
+                        const pais = estadosPorIso.get(estadoPaisAtivo);
+                        if (nome !== 'Todos' && (!pais || pais.continente !== nome)) {
+                            estadoPaisAtivo = 'Todos';
+                            estadoPais.value = 'Todos';
+                        }
+                    }
+                    renderizarFiltrosEstados();
+                    renderizarEstados();
+                });
+                filtrosEstados.appendChild(botao);
+            }
+        }
+
+        function iniciarEstados() {
+            if (!listaPaises.length) return;
+            estadosInfo.textContent = 'Carregando estados...';
+            listaEstados.innerHTML = '<div class="vazio">Carregando estados e divisões administrativas...</div>';
+            carregarEstados()
+                .then(() => {
+                    estadoInput.disabled = false;
+                    estadoInput.placeholder = 'Busque por estado, província ou país...';
+                    estadoPais.disabled = false;
+                    preencherSelectPaises();
+                    const total = totalDeEstados();
+                    const comDivisoes = estadosPorPais.filter((p) => p.estados.length).length;
+                    statEstados.innerHTML = `<strong>${formatarNumero(total)}</strong> estados`;
+                    statPaisesComEstados.innerHTML = `<strong>${comDivisoes}</strong> países com divisões`;
+                    renderizarFiltrosEstados();
+                    renderizarEstados();
+                })
+                .catch((erro) => {
+                    console.error('Erro ao carregar estados:', erro);
+                    estadosInfo.textContent = '';
+                    listaEstados.innerHTML = '<div class="vazio">Não foi possível carregar os estados. Verifique se o arquivo <strong>estados/estados.json</strong> está disponível.</div>';
+                });
+        }
+
+        function trocarAba(nome) {
+            abaAtiva = nome;
+            const emPaises = nome === 'paises';
+            abaPaises.classList.toggle('ativa', emPaises);
+            abaEstados.classList.toggle('ativa', !emPaises);
+            abaPaises.setAttribute('aria-selected', String(emPaises));
+            abaEstados.setAttribute('aria-selected', String(!emPaises));
+            painelPaises.classList.toggle('oculto', !emPaises);
+            painelEstados.classList.toggle('oculto', emPaises);
+            if (!emPaises) iniciarEstados();
+        }
+
+        function irParaEstadosDoPais(iso) {
+            estadoPaisAtivo = iso;
+            estadoContinenteAtivo = 'Todos';
+            estadoInput.value = '';
+            trocarAba('estados');
+            if (estadosProntos) {
+                estadoPais.value = [...estadoPais.options].some((o) => o.value === iso) ? iso : 'Todos';
+                renderizarFiltrosEstados();
+                renderizarEstados();
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function carregarDivisoesNoModal(data) {
+            if (!listaPaises.length) return;
+            carregarEstados()
+                .then(() => {
+                    const alvo = document.getElementById('modalDivisoes');
+                    const titulo = modalConteudo.querySelector('#modalNome');
+                    if (!alvo || !titulo || titulo.textContent !== data.nome) return;
+                    const info = estadosPorIso.get(data.iso);
+                    const quantidade = info ? info.estados.length : 0;
+                    if (!quantidade) {
+                        alvo.innerHTML = '<span class="divisoes-vazio">Nenhuma divisão administrativa cadastrada.</span>';
+                        return;
+                    }
+                    const rotulo = quantidade === 1 ? 'divisão' : 'divisões';
+                    alvo.innerHTML = `
+                        <span class="divisoes-qtd">${formatarNumero(quantidade)} ${rotulo}</span>
+                        <button class="btn btn-mini" type="button" id="btnVerEstados">Ver na tela de estados</button>
+                    `;
+                    alvo.querySelector('#btnVerEstados').addEventListener('click', () => {
+                        fecharModal();
+                        irParaEstadosDoPais(data.iso);
+                    });
+                })
+                .catch((erro) => {
+                    console.error('Erro ao carregar divisões:', erro);
+                    const alvo = document.getElementById('modalDivisoes');
+                    if (alvo) alvo.innerHTML = '<span class="divisoes-vazio">Não foi possível carregar as divisões.</span>';
+                });
+        }
+
+        abaPaises.addEventListener('click', () => trocarAba('paises'));
+        abaEstados.addEventListener('click', () => trocarAba('estados'));
+        estadoInput.addEventListener('input', () => {
+            if (estadosProntos) renderizarEstados();
+        });
+        estadoPais.addEventListener('change', () => {
+            estadoPaisAtivo = estadoPais.value;
+            if (estadoPaisAtivo !== 'Todos') {
+                const pais = estadosPorIso.get(estadoPaisAtivo);
+                if (pais && estadoContinenteAtivo !== 'Todos' && pais.continente !== estadoContinenteAtivo) {
+                    estadoContinenteAtivo = 'Todos';
+                    renderizarFiltrosEstados();
+                }
+            }
+            if (estadosProntos) renderizarEstados();
+        });
+
         fetch('paises/mapa.json?v=' + Date.now())
             .then((res) => {
                 if (!res.ok) throw new Error('Erro de HTTP');
@@ -960,7 +1459,7 @@
             })
             .then((data) => {
                 if (!Array.isArray(data)) throw new Error('Formato inválido em mapa.json');
-                listaPaises = data;
+                listaPaises = data.slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
                 input.disabled = false;
                 input.placeholder = 'Busque por nome, sigla ou apelido...';
                 statPaises.innerHTML = `<strong>${listaPaises.length}</strong> países`;
@@ -968,6 +1467,7 @@
                 statContinentes.innerHTML = `<strong>${continentes.size}</strong> regiões`;
                 renderizarFiltros();
                 renderizarGrid();
+                if (abaAtiva === 'estados') iniciarEstados();
             })
             .catch((err) => {
                 console.error('Erro crítico ao ler mapa.json:', err);

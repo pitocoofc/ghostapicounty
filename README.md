@@ -7,21 +7,28 @@ O site mostra informações de **195 países**: os 193 membros da ONU, mais o Va
 
 - Busca por nome, sigla (ISO 2 e ISO 3), capital, nome em inglês e apelidos (ex.: "EUA", "UK", "Holanda").
 - Sugestões com navegação pelo teclado (setas, Enter e Esc).
-- Filtro por continente e grade com todos os países.
+- Filtro por continente e grade com todos os países em ordem alfabética.
+- Tela de **Estados**: 3.750 estados, províncias e outras divisões de primeiro nível de 194 países,
+  com busca por estado, tipo, código ou país, filtro por continente, seletor de país e população
+  (quando disponível). O Vaticano não tem divisões cadastradas.
 - Botão "País aleatório".
 - Card de detalhes com: nome oficial, capital, continente, sub-região, população, área,
   moeda, idiomas, fuso horário, código telefônico, domínio de internet, códigos ISO,
-  acesso ao mar, países vizinhos e descrição.
+  acesso ao mar, países vizinhos, descrição e quantidade de divisões administrativas
+  (com atalho para ver os estados do país).
 
 ## Estrutura
 
 ```
 index.html                  Página única do site
 paises/
-  mapa.json                 Índice usado pela busca e pela grade
+  mapa.json                 Índice usado pela busca e pela grade (ordem alfabética)
   <pais>.json               Um arquivo por país (195 arquivos)
+estados/
+  estados.json              Divisões de primeiro nível de cada país
 ferramentas/
   gerar_dados.mjs           Gera todos os arquivos de paises/ a partir da base pública
+  gerar_estados.mjs         Gera estados/estados.json a partir da base pública
   dados_pt.mjs              Nomes, capitais, idiomas, moedas e apelidos em pt-BR
   descricoes.mjs            Descrições em pt-BR dos países adicionados
 LICENSE                     Licença GPL-3.0
@@ -88,10 +95,38 @@ Também é possível usar um arquivo local da base:
 node ferramentas/gerar_dados.mjs caminho/para/countriesV3.1.json
 ```
 
+Para regenerar os estados (rode depois do gerador de países, pois ele usa o `mapa.json`):
+
+```bash
+node ferramentas/gerar_estados.mjs
+# ou com um arquivo local
+node ferramentas/gerar_estados.mjs caminho/para/states.json
+```
+
+O script baixa o arquivo `states.json` do projeto
+[countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database),
+separa as divisões de primeiro nível de cada um dos 195 países, traduz os nomes e tipos
+para pt-BR quando há tradução disponível e grava `estados/estados.json` em ordem alfabética.
+
+## Formato de `estados/estados.json`
+
+```json
+[
+  {
+    "iso": "BR",
+    "nome": "Brasil",
+    "estados": [
+      { "nome": "Acre", "tipo": "estado", "codigo": "AC" },
+      { "nome": "Alagoas", "tipo": "estado", "codigo": "AL", "populacao": 3127683 }
+    ]
+  }
+]
+```
+
 ## Créditos
 
 - Bandeiras: [FlagCDN](https://flagcdn.com)
-- Dados base: [REST Countries](https://github.com/restcountries/restcountries)
+- Dados base: [REST Countries](https://github.com/restcountries/restcountries) e [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database)
 - Projeto original: [pitocoofc/ghostapicounty](https://github.com/pitocoofc/ghostapicounty)
 
 ## Licença
