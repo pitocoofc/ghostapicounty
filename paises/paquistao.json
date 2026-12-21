@@ -1,0 +1,31 @@
+{
+  "nome": "Paquistão",
+  "nome_oficial": "República Islâmica do Paquistão",
+  "bandeira": "https://flagcdn.com/w640/pk.png",
+  "capital": "Islamabad",
+  "continente": "Ásia",
+  "subregiao": "Ásia Meridional",
+  "populacao": 241499431,
+  "area_km2": 796095,
+  "moeda": "Rupia paquistanesa (₨ · PKR)",
+  "idiomas": [
+    "inglês",
+    "urdu"
+  ],
+  "fuso_horario": [
+    "UTC+05:00"
+  ],
+  "codigo_telefonico": "+92",
+  "dominio_internet": ".pk",
+  "iso": "PK",
+  "iso3": "PAK",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Afeganistão",
+    "China",
+    "Índia",
+    "Irã"
+  ],
+  "descricao": "País do sul da Ásia conhecido por suas montanhas no Karakoram, pelas cidades históricas de Lahore e Karachi, por sua diversidade cultural e por sua antiga civilização do vale do Indo."
+}

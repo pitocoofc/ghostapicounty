@@ -1,0 +1,33 @@
+{
+  "nome": "Hungria",
+  "nome_oficial": "Hungria",
+  "bandeira": "https://flagcdn.com/w640/hu.png",
+  "capital": "Budapeste",
+  "continente": "Europa",
+  "subregiao": "Europa Central",
+  "populacao": 9539502,
+  "area_km2": 93028,
+  "moeda": "Florim húngaro (Ft · HUF)",
+  "idiomas": [
+    "húngaro"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+36",
+  "dominio_internet": ".hu",
+  "iso": "HU",
+  "iso3": "HUN",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Áustria",
+    "Croácia",
+    "Eslováquia",
+    "Eslovênia",
+    "Romênia",
+    "Sérvia",
+    "Ucrânia"
+  ],
+  "descricao": "País da Europa Central banhado pelo rio Danúbio, famoso por Budapeste, por suas fontes termais, pela culinária apimentada e por ser terra de compositores como Liszt e Bartók."
+}

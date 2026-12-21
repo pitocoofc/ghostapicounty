@@ -1,10 +1,30 @@
 {
-  
   "nome": "Belize",
   "nome_oficial": "Belize",
+  "bandeira": "https://flagcdn.com/w640/bz.png",
   "capital": "Belmopan",
   "continente": "América Central",
-  "populacao": "405 mil",
-  "descricao": "O único país da América Central cujo idioma oficial é o inglês. É amplamente conhecido por sua densa floresta tropical, ruínas maias antigas e pelo gigantesco 'Grande Buraco Azul' no oceano.",
-  "bandeira": "https://flagcdn.com/w640/bz.png"
+  "subregiao": "América Central",
+  "populacao": 417634,
+  "area_km2": 22966,
+  "moeda": "Dólar belizenho ($ · BZD)",
+  "idiomas": [
+    "crioulo belizenho",
+    "inglês",
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00"
+  ],
+  "codigo_telefonico": "+501",
+  "dominio_internet": ".bz",
+  "iso": "BZ",
+  "iso3": "BLZ",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Guatemala",
+    "México"
+  ],
+  "descricao": "O único país da América Central cujo idioma oficial é o inglês. É amplamente conhecido por sua densa floresta tropical, ruínas maias antigas e pelo gigantesco 'Grande Buraco Azul' no oceano."
 }

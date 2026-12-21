@@ -1,0 +1,25 @@
+{
+  "nome": "Santa Lúcia",
+  "nome_oficial": "Santa Lúcia",
+  "bandeira": "https://flagcdn.com/w640/lc.png",
+  "capital": "Castries",
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 184100,
+  "area_km2": 616,
+  "moeda": "Dólar do Caribe Oriental ($ · XCD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1758",
+  "dominio_internet": ".lc",
+  "iso": "LC",
+  "iso3": "LCA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Ilha vulcânica do Caribe conhecida por suas paisagens tropicais, pelas pitons (montanhas vulcânicas), por suas praias e fontes termais, além da cultura crioula vibrante."
+}

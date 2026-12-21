@@ -1,0 +1,26 @@
+{
+  "nome": "Tuvalu",
+  "nome_oficial": "Tuvalu",
+  "bandeira": "https://flagcdn.com/w640/tv.png",
+  "capital": "Funafuti",
+  "continente": "Oceania",
+  "subregiao": "Polinésia",
+  "populacao": 10643,
+  "area_km2": 26,
+  "moeda": "Dólar australiano ($ · AUD) / Dólar de Tuvalu ($ · TVD)",
+  "idiomas": [
+    "inglês",
+    "tuvaluano"
+  ],
+  "fuso_horario": [
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+688",
+  "dominio_internet": ".tv",
+  "iso": "TV",
+  "iso3": "TUV",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Pequeno país insular da Polinésia formado por nove atóis, conhecido por suas paisagens de lagoas cristalinas e por ser um dos países mais ameaçados pela elevação do nível do mar."
+}

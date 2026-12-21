@@ -1,9 +1,31 @@
 {
   "nome": "Botsuana",
   "nome_oficial": "República de Botsuana",
+  "bandeira": "https://flagcdn.com/w640/bw.png",
   "capital": "Gaborone",
   "continente": "África",
-  "populacao": "2.6 milhões",
-  "descricao": "Uma das democracias mais estáveis da África, Botsuana possui um território dominado pelo deserto do Kalahari e pelo espetacular Delta do Okavango, um dos maiores santuários de vida selvagem do mundo.",
-  "bandeira": "https://flagcdn.com/w640/bw.png"
+  "subregiao": "África Austral",
+  "populacao": 2359609,
+  "area_km2": 582000,
+  "moeda": "Pula botsuanesa (P · BWP)",
+  "idiomas": [
+    "inglês",
+    "tswana"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+267",
+  "dominio_internet": ".bw",
+  "iso": "BW",
+  "iso3": "BWA",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "África do Sul",
+    "Namíbia",
+    "Zâmbia",
+    "Zimbabwe"
+  ],
+  "descricao": "Uma das democracias mais estáveis da África, Botsuana possui um território dominado pelo deserto do Kalahari e pelo espetacular Delta do Okavango, um dos maiores santuários de vida selvagem do mundo."
 }

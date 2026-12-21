@@ -1,9 +1,25 @@
 {
   "nome": "Antígua e Barbuda",
   "nome_oficial": "Antígua e Barbuda",
+  "bandeira": "https://flagcdn.com/w640/ag.png",
   "capital": "Saint John's",
-  "continente": "América Central (Caribe)",
-  "populacao": "94 mil",
-  "descricao": "Um estado insular duplo situado entre o Mar do Caribe e o Oceano Atlântico. É famoso por suas 365 praias de águas cristalinas, recifes de corais e portos históricos de iates.",
-  "bandeira": "https://flagcdn.com/w640/ag.png"
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 103603,
+  "area_km2": 442,
+  "moeda": "Dólar do Caribe Oriental ($ · XCD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1268",
+  "dominio_internet": ".ag",
+  "iso": "AG",
+  "iso3": "ATG",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Um estado insular duplo situado entre o Mar do Caribe e o Oceano Atlântico. É famoso por suas 365 praias de águas cristalinas, recifes de corais e portos históricos de iates."
 }

@@ -1,9 +1,32 @@
 {
   "nome": "Bielorrússia",
   "nome_oficial": "República da Bielorrússia",
+  "bandeira": "https://flagcdn.com/w640/by.png",
   "capital": "Minsk",
   "continente": "Europa",
-  "populacao": "9.2 milhões",
-  "descricao": "Um país sem costa marítima na Europa Oriental, caracterizado por sua arquitetura estalinista imponente, vastas florestas preservadas e fortalezas medievais, como o Castelo de Mir.",
-  "bandeira": "https://flagcdn.com/w640/by.png"
+  "subregiao": "Europa Oriental",
+  "populacao": 9109280,
+  "area_km2": 207600,
+  "moeda": "Rublo bielorrusso (Br · BYN)",
+  "idiomas": [
+    "bielorrusso",
+    "russo"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+375",
+  "dominio_internet": ".by",
+  "iso": "BY",
+  "iso3": "BLR",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Letônia",
+    "Lituânia",
+    "Polônia",
+    "Rússia",
+    "Ucrânia"
+  ],
+  "descricao": "Um país sem costa marítima na Europa Oriental, caracterizado por sua arquitetura estalinista imponente, vastas florestas preservadas e fortalezas medievais, como o Castelo de Mir."
 }

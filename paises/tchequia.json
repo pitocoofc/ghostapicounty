@@ -1,0 +1,31 @@
+{
+  "nome": "Tchéquia",
+  "nome_oficial": "República Tcheca",
+  "bandeira": "https://flagcdn.com/w640/cz.png",
+  "capital": "Praga",
+  "continente": "Europa",
+  "subregiao": "Europa Central",
+  "populacao": 10882341,
+  "area_km2": 78865,
+  "moeda": "Coroa tcheca (Kč · CZK)",
+  "idiomas": [
+    "tcheco",
+    "eslovaco"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+420",
+  "dominio_internet": ".cz",
+  "iso": "CZ",
+  "iso3": "CZE",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Áustria",
+    "Eslováquia",
+    "Polônia"
+  ],
+  "descricao": "País da Europa Central conhecido por suas cidades históricas, castelos medievais, pela cerveja mundialmente famosa e pela Ponte Carlos, em Praga."
+}

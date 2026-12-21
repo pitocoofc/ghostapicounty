@@ -1,9 +1,31 @@
 {
   "nome": "Eslováquia",
   "nome_oficial": "República Eslovaca",
+  "bandeira": "https://flagcdn.com/w640/sk.png",
   "capital": "Bratislava",
   "continente": "Europa",
-  "populacao": "5.4 milhões",
-  "descricao": "Um país montanhoso e sem costa marítima na Europa Central, conhecido por sua impressionante densidade de castelos medievais, fortalezas em ruínas e cavernas naturais, além de ser cercado pelas belíssimas montanhas Tatras.",
-  "bandeira": "https://flagcdn.com/w640/sk.png"
+  "subregiao": "Europa Central",
+  "populacao": 5413813,
+  "area_km2": 49037,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "eslovaco"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+421",
+  "dominio_internet": ".sk",
+  "iso": "SK",
+  "iso3": "SVK",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Áustria",
+    "Hungria",
+    "Polônia",
+    "Tchéquia",
+    "Ucrânia"
+  ],
+  "descricao": "Um país montanhoso e sem costa marítima na Europa Central, conhecido por sua impressionante densidade de castelos medievais, fortalezas em ruínas e cavernas naturais, além de ser cercado pelas belíssimas montanhas Tatras."
 }

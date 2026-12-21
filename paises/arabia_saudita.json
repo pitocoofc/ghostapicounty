@@ -1,9 +1,33 @@
 {
   "nome": "Arábia Saudita",
   "nome_oficial": "Reino da Arábia Saudita",
+  "bandeira": "https://flagcdn.com/w640/sa.png",
   "capital": "Riade",
-  "continente": "Ásia (Oriente Médio)",
-  "populacao": "36.4 milhões",
-  "descricao": "O maior país do Oriente Médio, conhecido por abrigar as cidades sagradas do Islã (Meca e Medina), por suas vastas reservas de petróleo e por seus colossais projetos futuristas no deserto.",
-  "bandeira": "https://flagcdn.com/w640/sa.png"
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 35300280,
+  "area_km2": 2149690,
+  "moeda": "Riyal saudita (ر.س · SAR)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+966",
+  "dominio_internet": ".sa",
+  "iso": "SA",
+  "iso3": "SAU",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Catar",
+    "Emirados Árabes Unidos",
+    "Iêmen",
+    "Iraque",
+    "Jordânia",
+    "Kuwait",
+    "Omã"
+  ],
+  "descricao": "O maior país do Oriente Médio, conhecido por abrigar as cidades sagradas do Islã (Meca e Medina), por suas vastas reservas de petróleo e por seus colossais projetos futuristas no deserto."
 }

@@ -1,0 +1,30 @@
+{
+  "nome": "Mauritânia",
+  "nome_oficial": "República Islâmica da Mauritânia",
+  "bandeira": "https://flagcdn.com/w640/mr.png",
+  "capital": "Nuaquexote",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 4927532,
+  "area_km2": 1030700,
+  "moeda": "Ouguiya mauritana (UM · MRU)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+222",
+  "dominio_internet": ".mr",
+  "iso": "MR",
+  "iso3": "MRT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argélia",
+    "Mali",
+    "Saara Ocidental",
+    "Senegal"
+  ],
+  "descricao": "País do noroeste da África, em grande parte coberto pelo deserto do Saara, com rica história de rotas comerciais transsaarianas, dunas de areia e cidades antigas."
+}

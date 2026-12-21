@@ -1,0 +1,29 @@
+{
+  "nome": "Togo",
+  "nome_oficial": "República do Togo",
+  "bandeira": "https://flagcdn.com/w640/tg.png",
+  "capital": "Lomé",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 8095498,
+  "area_km2": 56785,
+  "moeda": "Franco CFA de BCEAO (Fr · XOF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+228",
+  "dominio_internet": ".tg",
+  "iso": "TG",
+  "iso3": "TGO",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Benim",
+    "Burkina Faso",
+    "Gana"
+  ],
+  "descricao": "País estreito da África Ocidental banhado pelo golfo da Guiné, conhecido por suas praias, mercados vibrantes e por sua diversidade cultural."
+}

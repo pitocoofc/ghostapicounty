@@ -1,9 +1,25 @@
 {
   "nome": "Barbados",
   "nome_oficial": "Barbados",
+  "bandeira": "https://flagcdn.com/w640/bb.png",
   "capital": "Bridgetown",
-  "continente": "América Central (Caribe)",
-  "populacao": "281 mil",
-  "descricao": "Uma vibrante nação insular nas Antilhas, famosa por suas praias de areia branca, cultura do rum, música calipso e por ser a terra natal da cantora Rihanna.",
-  "bandeira": "https://flagcdn.com/w640/bb.png"
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 267800,
+  "area_km2": 430,
+  "moeda": "Dólar barbadense ($ · BBD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1246",
+  "dominio_internet": ".bb",
+  "iso": "BB",
+  "iso3": "BRB",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Uma vibrante nação insular nas Antilhas, famosa por suas praias de areia branca, cultura do rum, música calipso e por ser a terra natal da cantora Rihanna."
 }

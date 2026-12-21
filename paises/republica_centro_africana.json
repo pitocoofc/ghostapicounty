@@ -1,0 +1,33 @@
+{
+  "nome": "República Centro-Africana",
+  "nome_oficial": "República Centro-Africana",
+  "bandeira": "https://flagcdn.com/w640/cf.png",
+  "capital": "Bangui",
+  "continente": "África",
+  "subregiao": "África Central",
+  "populacao": 6470307,
+  "area_km2": 622984,
+  "moeda": "Franco CFA de BEAC (Fr · XAF)",
+  "idiomas": [
+    "francês",
+    "sango"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+236",
+  "dominio_internet": ".cf",
+  "iso": "CF",
+  "iso3": "CAF",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Camarões",
+    "Chade",
+    "Congo",
+    "República Democrática do Congo",
+    "Sudão",
+    "Sudão do Sul"
+  ],
+  "descricao": "País sem litoral no coração da África, marcado por savanas, florestas tropicais e pelos rios que formam a bacia do rio Congo, com rica diversidade de vida selvagem."
+}

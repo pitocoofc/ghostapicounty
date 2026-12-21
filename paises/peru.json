@@ -1,0 +1,33 @@
+{
+  "nome": "Peru",
+  "nome_oficial": "República do Peru",
+  "bandeira": "https://flagcdn.com/w640/pe.png",
+  "capital": "Lima",
+  "continente": "América do Sul",
+  "subregiao": "América do Sul",
+  "populacao": 34350244,
+  "area_km2": 1285216,
+  "moeda": "Novo sol peruano (S/  · PEN)",
+  "idiomas": [
+    "aimará",
+    "quíchua",
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-05:00"
+  ],
+  "codigo_telefonico": "+51",
+  "dominio_internet": ".pe",
+  "iso": "PE",
+  "iso3": "PER",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bolívia",
+    "Brasil",
+    "Chile",
+    "Colômbia",
+    "Equador"
+  ],
+  "descricao": "País da América do Sul conhecido por suas paisagens andinas, pelas ruínas incas de Machu Picchu, por sua rica gastronomia e por sua herança cultural mestiça."
+}

@@ -1,0 +1,29 @@
+{
+  "nome": "Libéria",
+  "nome_oficial": "República da Libéria",
+  "bandeira": "https://flagcdn.com/w640/lr.png",
+  "capital": "Monróvia",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 5248621,
+  "area_km2": 111369,
+  "moeda": "Dólar liberiano ($ · LRD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+231",
+  "dominio_internet": ".lr",
+  "iso": "LR",
+  "iso3": "LBR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Costa do Marfim",
+    "Guiné",
+    "Serra Leoa"
+  ],
+  "descricao": "País da África Ocidental fundado por ex-escravizados libertos dos Estados Unidos, com longa costa no Atlântico, florestas tropicais e forte influência cultural afro-americana."
+}

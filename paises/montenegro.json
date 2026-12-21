@@ -1,0 +1,31 @@
+{
+  "nome": "Montenegro",
+  "nome_oficial": "Montenegro",
+  "bandeira": "https://flagcdn.com/w640/me.png",
+  "capital": "Podgorica",
+  "continente": "Europa",
+  "subregiao": "Sudeste Europeu",
+  "populacao": 623327,
+  "area_km2": 13812,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "montenegrino"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+382",
+  "dominio_internet": ".me",
+  "iso": "ME",
+  "iso3": "MNE",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Albânia",
+    "Bósnia e Herzegovina",
+    "Croácia",
+    "Kosovo",
+    "Sérvia"
+  ],
+  "descricao": "Pequeno país dos Bálcãs banhado pelo mar Adriático, conhecido por suas montanhas, fiordes, cidades históricas e parques naturais."
+}

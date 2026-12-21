@@ -1,0 +1,31 @@
+{
+  "nome": "Jordânia",
+  "nome_oficial": "Reino Hachemita da Jordânia",
+  "bandeira": "https://flagcdn.com/w640/jo.png",
+  "capital": "Amã",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 11734000,
+  "area_km2": 89342,
+  "moeda": "Dinar jordaniano (د.ا · JOD)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+962",
+  "dominio_internet": ".jo",
+  "iso": "JO",
+  "iso3": "JOR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Arábia Saudita",
+    "Iraque",
+    "Israel",
+    "Palestina",
+    "Síria"
+  ],
+  "descricao": "País do Oriente Médio conhecido por suas ruínas romanas, pelo deserto de Wadi Rum e pela antiga cidade de Petra, esculpida em rocha, além de seu importante papel histórico na região."
+}

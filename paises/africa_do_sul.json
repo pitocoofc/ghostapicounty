@@ -1,9 +1,42 @@
 {
   "nome": "África do Sul",
   "nome_oficial": "República da África do Sul",
-  "capital": "Pretória",
+  "bandeira": "https://flagcdn.com/w640/za.png",
+  "capital": "Pretória (executiva), Cidade do Cabo (legislativa), Bloemfontein (judiciária)",
   "continente": "África",
-  "populacao": "60.6 milhões",
-  "descricao": "Conhecida como a 'Nação Arco-Íris' por sua imensa diversidade cultural, é famosa por suas reservas de safári, montanhas impressionantes e por sua rica e complexa história de superação.",
-  "bandeira": "https://flagcdn.com/w640/za.png"
+  "subregiao": "África Austral",
+  "populacao": 63100945,
+  "area_km2": 1221037,
+  "moeda": "Rand sul-africano (R · ZAR)",
+  "idiomas": [
+    "africâner",
+    "inglês",
+    "ndebele do sul",
+    "soto setentrional",
+    "soto do sul",
+    "suázi",
+    "tswana",
+    "tsonga",
+    "venda",
+    "xhosa",
+    "zulu"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+27",
+  "dominio_internet": ".za",
+  "iso": "ZA",
+  "iso3": "ZAF",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Botsuana",
+    "Essuatíni",
+    "Lesoto",
+    "Moçambique",
+    "Namíbia",
+    "Zimbabwe"
+  ],
+  "descricao": "Conhecida como a 'Nação Arco-Íris' por sua imensa diversidade cultural, é famosa por suas reservas de safári, montanhas impressionantes e por sua rica e complexa história de superação."
 }

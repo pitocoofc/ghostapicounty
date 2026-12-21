@@ -1,9 +1,30 @@
 {
   "nome": "Egito",
   "nome_oficial": "República Árabe do Egito",
+  "bandeira": "https://flagcdn.com/w640/eg.png",
   "capital": "Cairo",
-  "continente": "África / Ásia",
-  "populacao": "112.7 milhões",
-  "descricao": "Uma nação transcontinental que une o nordeste da África ao Oriente Médio. É o berço de uma das civilizações mais antigas e fascinantes da humanidade, mundialmente famosa pelas Pirâmides de Gizé, pelo Rio Nilo e pelos tesouros dos faraós.",
-  "bandeira": "https://flagcdn.com/w640/eg.png"
+  "continente": "África",
+  "subregiao": "Norte da África",
+  "populacao": 107271260,
+  "area_km2": 1002450,
+  "moeda": "Libra egípcia (£ · EGP)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+20",
+  "dominio_internet": ".eg",
+  "iso": "EG",
+  "iso3": "EGY",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Israel",
+    "Líbia",
+    "Palestina",
+    "Sudão"
+  ],
+  "descricao": "Uma nação transcontinental que une o nordeste da África ao Oriente Médio. É o berço de uma das civilizações mais antigas e fascinantes da humanidade, mundialmente famosa pelas Pirâmides de Gizé, pelo Rio Nilo e pelos tesouros dos faraós."
 }

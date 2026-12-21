@@ -1,9 +1,29 @@
 {
   "nome": "Coreia do Norte",
   "nome_oficial": "República Popular Democrática da Coreia",
+  "bandeira": "https://flagcdn.com/w640/kp.png",
   "capital": "Pyongyang",
   "continente": "Ásia",
-  "populacao": "26.0 milhões",
-  "descricao": "Localizada na porção norte da península coreana, é uma nação altamente centralizada e conhecida por seu isolamento político e cultural do restante do mundo, mantendo fortes tradições militares e monumentos estatais colossais.",
-  "bandeira": "https://flagcdn.com/w640/kp.png"
+  "subregiao": "Ásia Oriental",
+  "populacao": 25950000,
+  "area_km2": 120538,
+  "moeda": "Won norte-coreano (₩ · KPW)",
+  "idiomas": [
+    "coreano"
+  ],
+  "fuso_horario": [
+    "UTC+09:00"
+  ],
+  "codigo_telefonico": "+850",
+  "dominio_internet": ".kp",
+  "iso": "KP",
+  "iso3": "PRK",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "China",
+    "Coreia do Sul",
+    "Rússia"
+  ],
+  "descricao": "Localizada na porção norte da península coreana, é uma nação altamente centralizada e conhecida por seu isolamento político e cultural do restante do mundo, mantendo fortes tradições militares e monumentos estatais colossais."
 }

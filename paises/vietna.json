@@ -1,0 +1,29 @@
+{
+  "nome": "Vietnã",
+  "nome_oficial": "República Socialista do Vietnã",
+  "bandeira": "https://flagcdn.com/w640/vn.png",
+  "capital": "Hanói",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 101343800,
+  "area_km2": 331212,
+  "moeda": "Dong vietnamita (₫ · VND)",
+  "idiomas": [
+    "vietnamita"
+  ],
+  "fuso_horario": [
+    "UTC+07:00"
+  ],
+  "codigo_telefonico": "+84",
+  "dominio_internet": ".vn",
+  "iso": "VN",
+  "iso3": "VNM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Camboja",
+    "China",
+    "Laos"
+  ],
+  "descricao": "País do Sudeste Asiático conhecido por suas paisagens naturais, pela baía de Ha Long, por suas praias, cidades históricas, culinária e pela sua economia em rápido crescimento."
+}

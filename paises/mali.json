@@ -1,0 +1,33 @@
+{
+  "nome": "Mali",
+  "nome_oficial": "República do Mali",
+  "bandeira": "https://flagcdn.com/w640/ml.png",
+  "capital": "Bamako",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 22395489,
+  "area_km2": 1240192,
+  "moeda": "Franco CFA de BCEAO (Fr · XOF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+223",
+  "dominio_internet": ".ml",
+  "iso": "ML",
+  "iso3": "MLI",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argélia",
+    "Burkina Faso",
+    "Costa do Marfim",
+    "Guiné",
+    "Mauritânia",
+    "Níger",
+    "Senegal"
+  ],
+  "descricao": "País sem litoral da África Ocidental, conhecido por sua história de grandes impérios como o Mali, pela cidade histórica de Timbuktu, pela música e pelo rio Níger."
+}

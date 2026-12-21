@@ -1,0 +1,31 @@
+{
+  "nome": "Quirguistão",
+  "nome_oficial": "República do Quirguistão",
+  "bandeira": "https://flagcdn.com/w640/kg.png",
+  "capital": "Bishkek",
+  "continente": "Ásia",
+  "subregiao": "Ásia Central",
+  "populacao": 7281800,
+  "area_km2": 199951,
+  "moeda": "Som quirguiz (с · KGS)",
+  "idiomas": [
+    "quirguiz",
+    "russo"
+  ],
+  "fuso_horario": [
+    "UTC+06:00"
+  ],
+  "codigo_telefonico": "+996",
+  "dominio_internet": ".kg",
+  "iso": "KG",
+  "iso3": "KGZ",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Cazaquistão",
+    "China",
+    "Tajiquistão",
+    "Uzbequistão"
+  ],
+  "descricao": "País montanhoso da Ásia Central, conhecido por suas paisagens alpinas, lagos de alta altitude e pela cultura nômade, com forte tradição de equitação e hospitalidade."
+}

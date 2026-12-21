@@ -1,0 +1,28 @@
+{
+  "nome": "Kuwait",
+  "nome_oficial": "Estado do Kuwait",
+  "bandeira": "https://flagcdn.com/w640/kw.png",
+  "capital": "Cidade do Kuwait",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 4881254,
+  "area_km2": 17818,
+  "moeda": "Dinar kuwaitiano (د.ك · KWD)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+965",
+  "dominio_internet": ".kw",
+  "iso": "KW",
+  "iso3": "KWT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Arábia Saudita",
+    "Iraque"
+  ],
+  "descricao": "País do Golfo Pérsico conhecido por suas enormes reservas de petróleo, por sua moderna capital e por sua rica tradição cultural e comercial."
+}

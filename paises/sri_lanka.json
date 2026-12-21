@@ -1,0 +1,26 @@
+{
+  "nome": "Sri Lanka",
+  "nome_oficial": "República Democrática Socialista do Sri Lanka",
+  "bandeira": "https://flagcdn.com/w640/lk.png",
+  "capital": "Sri Jayawardenepura Kotte (oficial) / Colombo (comercial)",
+  "continente": "Ásia",
+  "subregiao": "Ásia Meridional",
+  "populacao": 21763170,
+  "area_km2": 65610,
+  "moeda": "Rupia cingalesa (Rs  රු · LKR)",
+  "idiomas": [
+    "cingalês",
+    "tâmil"
+  ],
+  "fuso_horario": [
+    "UTC+05:30"
+  ],
+  "codigo_telefonico": "+94",
+  "dominio_internet": ".lk",
+  "iso": "LK",
+  "iso3": "LKA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Ilha do sul da Ásia conhecida por suas plantações de chá, templos budistas, cidades históricas, praias tropicais e uma rica biodiversidade."
+}

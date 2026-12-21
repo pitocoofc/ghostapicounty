@@ -1,9 +1,30 @@
 {
   "nome": "Armênia",
   "nome_oficial": "República da Armênia",
+  "bandeira": "https://flagcdn.com/w640/am.png",
   "capital": "Yerevan",
-  "continente": "Ásia/Europa (Cáucaso)",
-  "populacao": "2.8 milhões",
-  "descricao": "Uma nação montanhosa localizada na região do Cáucaso. É uma das civilizações mais antigas do mundo, famosa por seus mosteiros medievais de pedra construídos no topo de penhascos.",
-  "bandeira": "https://flagcdn.com/w640/am.png"
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 3076200,
+  "area_km2": 29743,
+  "moeda": "Dram armênio (֏ · AMD)",
+  "idiomas": [
+    "armênio"
+  ],
+  "fuso_horario": [
+    "UTC+04:00"
+  ],
+  "codigo_telefonico": "+374",
+  "dominio_internet": ".am",
+  "iso": "AM",
+  "iso3": "ARM",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Azerbaijão",
+    "Geórgia",
+    "Irã",
+    "Turquia"
+  ],
+  "descricao": "Uma nação montanhosa localizada na região do Cáucaso. É uma das civilizações mais antigas do mundo, famosa por seus mosteiros medievais de pedra construídos no topo de penhascos."
 }

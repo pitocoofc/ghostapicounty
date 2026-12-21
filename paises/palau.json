@@ -1,0 +1,26 @@
+{
+  "nome": "Palau",
+  "nome_oficial": "República de Palau",
+  "bandeira": "https://flagcdn.com/w640/pw.png",
+  "capital": "Ngerulmud",
+  "continente": "Oceania",
+  "subregiao": "Micronésia",
+  "populacao": 16733,
+  "area_km2": 459,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "inglês",
+    "palauano"
+  ],
+  "fuso_horario": [
+    "UTC+09:00"
+  ],
+  "codigo_telefonico": "+680",
+  "dominio_internet": ".pw",
+  "iso": "PW",
+  "iso3": "PLW",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Arquipélago do Pacífico conhecido por suas águas cristalinas, recifes de coral, pelo lago das Águas-vivas e por sua forte cultura de conservação marinha."
+}

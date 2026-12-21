@@ -1,0 +1,34 @@
+{
+  "nome": "Sérvia",
+  "nome_oficial": "República da Sérvia",
+  "bandeira": "https://flagcdn.com/w640/rs.png",
+  "capital": "Belgrado",
+  "continente": "Europa",
+  "subregiao": "Sudeste Europeu",
+  "populacao": 6567783,
+  "area_km2": 77589,
+  "moeda": "Dinar sérvio (дин. · RSD)",
+  "idiomas": [
+    "sérvio"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+381",
+  "dominio_internet": ".rs",
+  "iso": "RS",
+  "iso3": "SRB",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bósnia e Herzegovina",
+    "Bulgária",
+    "Croácia",
+    "Hungria",
+    "Kosovo",
+    "Macedônia do Norte",
+    "Montenegro",
+    "Romênia"
+  ],
+  "descricao": "País dos Bálcãs sem litoral, conhecido por sua capital histórica, Belgrado, por seus mosteiros ortodoxos, por sua música e por sua rica cultura eslava."
+}

@@ -1,0 +1,26 @@
+{
+  "nome": "Micronésia",
+  "nome_oficial": "Estados Federados da Micronésia",
+  "bandeira": "https://flagcdn.com/w640/fm.png",
+  "capital": "Palikir",
+  "continente": "Oceania",
+  "subregiao": "Micronésia",
+  "populacao": 105564,
+  "area_km2": 702,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC+10:00",
+    "UTC+11:00"
+  ],
+  "codigo_telefonico": "+691",
+  "dominio_internet": ".fm",
+  "iso": "FM",
+  "iso3": "FSM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular da Oceania formado por mais de 600 ilhas no oeste do Pacífico, conhecido por suas águas cristalinas, recifes de coral e antigas ruínas de Nan Madol."
+}

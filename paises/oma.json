@@ -1,0 +1,29 @@
+{
+  "nome": "Omã",
+  "nome_oficial": "Sultanato de Omã",
+  "bandeira": "https://flagcdn.com/w640/om.png",
+  "capital": "Mascate",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 5343630,
+  "area_km2": 309500,
+  "moeda": "Rial omanense (ر.ع. · OMR)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+04:00"
+  ],
+  "codigo_telefonico": "+968",
+  "dominio_internet": ".om",
+  "iso": "OM",
+  "iso3": "OMN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Arábia Saudita",
+    "Emirados Árabes Unidos",
+    "Iêmen"
+  ],
+  "descricao": "País do sudeste da Península Arábica, banhado pelo golfo de Omã, conhecido por suas dunas, montanhas, cidades históricas, pelo cultivo de incenso e pela hospitalidade árabe."
+}

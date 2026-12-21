@@ -1,0 +1,30 @@
+{
+  "nome": "Letônia",
+  "nome_oficial": "República da Letónia",
+  "bandeira": "https://flagcdn.com/w640/lv.png",
+  "capital": "Riga",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 1829000,
+  "area_km2": 64559,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "letão"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+371",
+  "dominio_internet": ".lv",
+  "iso": "LV",
+  "iso3": "LVA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bielorrússia",
+    "Estônia",
+    "Lituânia",
+    "Rússia"
+  ],
+  "descricao": "País báltico conhecido por sua capital histórica, Riga, sua arquitetura art nouveau, florestas, praias no mar Báltico e rica tradição de canções folclóricas."
+}

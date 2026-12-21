@@ -1,0 +1,31 @@
+{
+  "nome": "México",
+  "nome_oficial": "Estados Unidos Mexicanos",
+  "bandeira": "https://flagcdn.com/w640/mx.png",
+  "capital": "Cidade do México",
+  "continente": "América do Norte",
+  "subregiao": "América do Norte",
+  "populacao": 130575786,
+  "area_km2": 1964375,
+  "moeda": "Peso mexicano ($ · MXN)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-08:00",
+    "UTC-07:00",
+    "UTC-06:00"
+  ],
+  "codigo_telefonico": "+52",
+  "dominio_internet": ".mx",
+  "iso": "MX",
+  "iso3": "MEX",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Belize",
+    "Estados Unidos",
+    "Guatemala"
+  ],
+  "descricao": "País da América do Norte conhecido por sua rica cultura indígena e espanhola, culinária reconhecida mundialmente, pelas praias do Caribe e do Pacífico e por antigas cidades como Teotihuacán e Chichén Itzá."
+}

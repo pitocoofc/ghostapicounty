@@ -1,0 +1,30 @@
+{
+  "nome": "Nigéria",
+  "nome_oficial": "República Federal da Nigéria",
+  "bandeira": "https://flagcdn.com/w640/ng.png",
+  "capital": "Abuja",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 223800000,
+  "area_km2": 923768,
+  "moeda": "Naira nigeriana (₦ · NGN)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+234",
+  "dominio_internet": ".ng",
+  "iso": "NG",
+  "iso3": "NGA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Benim",
+    "Camarões",
+    "Chade",
+    "Níger"
+  ],
+  "descricao": "País mais populoso da África, conhecido por sua diversidade étnica e cultural, pela indústria cinematográfica de Nollywood, pela música afrobeat e por sua economia em expansão."
+}

@@ -1,0 +1,28 @@
+{
+  "nome": "Liechtenstein",
+  "nome_oficial": "Principado de Liechtenstein",
+  "bandeira": "https://flagcdn.com/w640/li.png",
+  "capital": "Vaduz",
+  "continente": "Europa",
+  "subregiao": "Europa Ocidental",
+  "populacao": 40900,
+  "area_km2": 160,
+  "moeda": "Franco suíço (Fr · CHF)",
+  "idiomas": [
+    "alemão"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+423",
+  "dominio_internet": ".li",
+  "iso": "LI",
+  "iso3": "LIE",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Áustria",
+    "Suíça"
+  ],
+  "descricao": "Pequeno principado alpino entre a Suíça e a Áustria, conhecido por suas paisagens montanhosas, castelos medievais e por ser um importante centro financeiro."
+}

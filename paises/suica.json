@@ -1,0 +1,34 @@
+{
+  "nome": "Suíça",
+  "nome_oficial": "Confederação Suíça",
+  "bandeira": "https://flagcdn.com/w640/ch.png",
+  "capital": "Berna",
+  "continente": "Europa",
+  "subregiao": "Europa Ocidental",
+  "populacao": 9082848,
+  "area_km2": 41284,
+  "moeda": "Franco suíço (Fr. · CHF)",
+  "idiomas": [
+    "francês",
+    "alemão suíço",
+    "italiano",
+    "romanche"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+41",
+  "dominio_internet": ".ch",
+  "iso": "CH",
+  "iso3": "CHE",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Áustria",
+    "França",
+    "Itália",
+    "Liechtenstein"
+  ],
+  "descricao": "País montanhoso dos Alpes, conhecido pelos relógios, chocolates, queijos, pelo sistema bancário e pela neutralidade política, além de suas belas paisagens e estações de esqui."
+}

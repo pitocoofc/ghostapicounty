@@ -1,0 +1,30 @@
+{
+  "nome": "Marrocos",
+  "nome_oficial": "Reino de Marrocos",
+  "bandeira": "https://flagcdn.com/w640/ma.png",
+  "capital": "Rabat",
+  "continente": "África",
+  "subregiao": "Norte da África",
+  "populacao": 36828330,
+  "area_km2": 446550,
+  "moeda": "Dirham marroquino (د.م. · MAD)",
+  "idiomas": [
+    "árabe",
+    "berbere"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+212",
+  "dominio_internet": ".ma",
+  "iso": "MA",
+  "iso3": "MAR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argélia",
+    "Espanha",
+    "Saara Ocidental"
+  ],
+  "descricao": "País do norte da África conhecido por suas medinas históricas, souks, cidades imperiais, pelo deserto do Saara, pelas montanhas do Atlas e por sua mistura de culturas árabe, berbere e europeia."
+}

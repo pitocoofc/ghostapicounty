@@ -1,0 +1,28 @@
+{
+  "nome": "Iêmen",
+  "nome_oficial": "República do Iêmen",
+  "bandeira": "https://flagcdn.com/w640/ye.png",
+  "capital": "Sanaã",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 32684503,
+  "area_km2": 527968,
+  "moeda": "Rial iemenita (﷼ · YER)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+967",
+  "dominio_internet": ".ye",
+  "iso": "YE",
+  "iso3": "YEM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Arábia Saudita",
+    "Omã"
+  ],
+  "descricao": "País do sul da Península Arábica conhecido por suas cidades históricas de arquitetura única, como Sanaã, por suas montanhas e por sua localização estratégica."
+}

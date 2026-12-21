@@ -1,9 +1,28 @@
 {
   "nome": "Bangladesh",
   "nome_oficial": "República Popular de Bangladesh",
+  "bandeira": "https://flagcdn.com/w640/bd.png",
   "capital": "Daca",
   "continente": "Ásia",
-  "populacao": "171.1 milhões",
-  "descricao": "Localizado a leste da Índia, é um dos países com maior densidade demográfica do mundo, marcado por rios majestosos como o Ganges e o Bramaputra, e por abrigar Sundarbans, a maior floresta de mangue da Terra.",
-  "bandeira": "https://flagcdn.com/w640/bd.png"
-    }
+  "subregiao": "Ásia Meridional",
+  "populacao": 169828911,
+  "area_km2": 147570,
+  "moeda": "Taka bengali (৳ · BDT)",
+  "idiomas": [
+    "bengali"
+  ],
+  "fuso_horario": [
+    "UTC+06:00"
+  ],
+  "codigo_telefonico": "+880",
+  "dominio_internet": ".bd",
+  "iso": "BD",
+  "iso3": "BGD",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Índia",
+    "Myanmar"
+  ],
+  "descricao": "Localizado a leste da Índia, é um dos países com maior densidade demográfica do mundo, marcado por rios majestosos como o Ganges e o Bramaputra, e por abrigar Sundarbans, a maior floresta de mangue da Terra."
+}

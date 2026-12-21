@@ -1,0 +1,31 @@
+{
+  "nome": "Myanmar",
+  "nome_oficial": "República da União de Myanmar",
+  "bandeira": "https://flagcdn.com/w640/mm.png",
+  "capital": "Naypyidaw",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 51316756,
+  "area_km2": 676578,
+  "moeda": "Quiate mianmarense (Ks · MMK)",
+  "idiomas": [
+    "birmanês"
+  ],
+  "fuso_horario": [
+    "UTC+06:30"
+  ],
+  "codigo_telefonico": "+95",
+  "dominio_internet": ".mm",
+  "iso": "MM",
+  "iso3": "MMR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bangladesh",
+    "China",
+    "Índia",
+    "Laos",
+    "Tailândia"
+  ],
+  "descricao": "País do Sudeste Asiático conhecido por seus milhares de templos e pagodes budistas, pelas paisagens de Bagan, por suas etnias diversas e por sua rica história."
+}

@@ -1,9 +1,26 @@
 {
   "nome": "Chipre",
   "nome_oficial": "República do Chipre",
+  "bandeira": "https://flagcdn.com/w640/cy.png",
   "capital": "Nicósia",
-  "continente": "Europa / Ásia",
-  "populacao": "1.2 milhão",
-  "descricao": "Uma nação insular localizada no leste do Mar Mediterrâneo, rica em mitologias (conhecida como o local de nascimento da deusa Afrodite). Possui uma cultura única com fortes laços históricos gregos e turcos.",
-  "bandeira": "https://flagcdn.com/w640/cy.png"
+  "continente": "Europa",
+  "subregiao": "Europa Meridional",
+  "populacao": 1442614,
+  "area_km2": 9251,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "grego",
+    "turco"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+357",
+  "dominio_internet": ".cy",
+  "iso": "CY",
+  "iso3": "CYP",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Uma nação insular localizada no leste do Mar Mediterrâneo, rica em mitologias (conhecida como o local de nascimento da deusa Afrodite). Possui uma cultura única com fortes laços históricos gregos e turcos."
 }

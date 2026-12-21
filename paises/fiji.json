@@ -1,8 +1,27 @@
 {
   "nome": "Fiji",
   "nome_oficial": "República de Fiji",
+  "bandeira": "https://flagcdn.com/w640/fj.png",
   "capital": "Suva",
   "continente": "Oceania",
-  "populacao": "926 mil",
+  "subregiao": "Melanésia",
+  "populacao": 900869,
+  "area_km2": 18272,
+  "moeda": "Dólar fijiano ($ · FJD)",
+  "idiomas": [
+    "inglês",
+    "fijiano",
+    "hindi fijiano"
+  ],
+  "fuso_horario": [
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+679",
+  "dominio_internet": ".fj",
+  "iso": "FJ",
+  "iso3": "FJI",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
   "descricao": "Um país insular na Oceania composto por um arquipélago de mais de 300 ilhas tropicais no Pacífico Sul. É mundialmente famoso por suas paisagens acidentadas, praias repletas de palmeiras, recifes de corais perfeitos para mergulho e pela hospitalidade do seu povo."
 }

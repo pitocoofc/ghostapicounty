@@ -1,9 +1,30 @@
 {
   "nome": "Geórgia",
   "nome_oficial": "Geórgia",
+  "bandeira": "https://flagcdn.com/w640/ge.png",
   "capital": "Tbilisi",
-  "continente": "Europa / Ásia (Cáucaso)",
-  "populacao": "3.7 milhões",
-  "descricao": "Uma nação na intersecção da Europa Oriental com a Ásia Ocidental, localizada na região do Cáucaso. É mundialmente famosa por suas impressionantes vilas nas montanhas do Cáucaso e por ser considerada um dos berços mais antigos da produção de vinho no mundo.",
-  "bandeira": "https://flagcdn.com/w640/ge.png"
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 4000921,
+  "area_km2": 69700,
+  "moeda": "Lari georgiano (₾ · GEL)",
+  "idiomas": [
+    "georgiano"
+  ],
+  "fuso_horario": [
+    "UTC+04:00"
+  ],
+  "codigo_telefonico": "+995",
+  "dominio_internet": ".ge",
+  "iso": "GE",
+  "iso3": "GEO",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Armênia",
+    "Azerbaijão",
+    "Rússia",
+    "Turquia"
+  ],
+  "descricao": "Uma nação na intersecção da Europa Oriental com a Ásia Ocidental, localizada na região do Cáucaso. É mundialmente famosa por suas impressionantes vilas nas montanhas do Cáucaso e por ser considerada um dos berços mais antigos da produção de vinho no mundo."
 }

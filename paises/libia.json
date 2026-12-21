@@ -1,0 +1,32 @@
+{
+  "nome": "Líbia",
+  "nome_oficial": "Estado da Líbia",
+  "bandeira": "https://flagcdn.com/w640/ly.png",
+  "capital": "Trípoli",
+  "continente": "África",
+  "subregiao": "Norte da África",
+  "populacao": 7459000,
+  "area_km2": 1759540,
+  "moeda": "Dinar líbio (ل.د · LYD)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+218",
+  "dominio_internet": ".ly",
+  "iso": "LY",
+  "iso3": "LBY",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argélia",
+    "Chade",
+    "Egito",
+    "Níger",
+    "Sudão",
+    "Tunísia"
+  ],
+  "descricao": "País do norte da África com grande parte do território coberta pelo deserto do Saara, conhecido por suas antigas cidades gregas e romanas e por suas importantes reservas de petróleo."
+}

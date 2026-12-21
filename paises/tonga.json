@@ -1,0 +1,26 @@
+{
+  "nome": "Tonga",
+  "nome_oficial": "Reino de Tonga",
+  "bandeira": "https://flagcdn.com/w640/to.png",
+  "capital": "Nuku'alofa",
+  "continente": "Oceania",
+  "subregiao": "Polinésia",
+  "populacao": 100179,
+  "area_km2": 747,
+  "moeda": "Paʻanga tonganesa (T$ · TOP)",
+  "idiomas": [
+    "inglês",
+    "tonganês"
+  ],
+  "fuso_horario": [
+    "UTC+13:00"
+  ],
+  "codigo_telefonico": "+676",
+  "dominio_internet": ".to",
+  "iso": "TO",
+  "iso3": "TON",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Último reino polinésio independente, formado por cerca de 170 ilhas no Pacífico, conhecido por suas praias, recifes de coral e forte cultura tradicional."
+}

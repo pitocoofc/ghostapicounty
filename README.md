@@ -1,0 +1,99 @@
+# Global Explorer
+
+Atlas interativo das nações, feito em HTML, CSS e JavaScript puros (sem dependências).
+O site mostra informações de **195 países**: os 193 membros da ONU, mais o Vaticano e a Palestina.
+
+## Funcionalidades
+
+- Busca por nome, sigla (ISO 2 e ISO 3), capital, nome em inglês e apelidos (ex.: "EUA", "UK", "Holanda").
+- Sugestões com navegação pelo teclado (setas, Enter e Esc).
+- Filtro por continente e grade com todos os países.
+- Botão "País aleatório".
+- Card de detalhes com: nome oficial, capital, continente, sub-região, população, área,
+  moeda, idiomas, fuso horário, código telefônico, domínio de internet, códigos ISO,
+  acesso ao mar, países vizinhos e descrição.
+
+## Estrutura
+
+```
+index.html                  Página única do site
+paises/
+  mapa.json                 Índice usado pela busca e pela grade
+  <pais>.json               Um arquivo por país (195 arquivos)
+ferramentas/
+  gerar_dados.mjs           Gera todos os arquivos de paises/ a partir da base pública
+  dados_pt.mjs              Nomes, capitais, idiomas, moedas e apelidos em pt-BR
+  descricoes.mjs            Descrições em pt-BR dos países adicionados
+LICENSE                     Licença GPL-3.0
+```
+
+## Como rodar localmente
+
+O site usa `fetch` para ler os arquivos JSON, então precisa de um servidor local
+(não abra o `index.html` direto pelo sistema de arquivos).
+
+```bash
+# com Python
+python -m http.server 8080
+
+# ou com Node.js
+npx serve .
+```
+
+Depois abra `http://localhost:8080` no navegador.
+
+## Formato de um país
+
+```json
+{
+  "nome": "Brasil",
+  "nome_oficial": "República Federativa do Brasil",
+  "bandeira": "https://flagcdn.com/w640/br.png",
+  "capital": "Brasília",
+  "continente": "América do Sul",
+  "subregiao": "América do Sul",
+  "populacao": 213421037,
+  "area_km2": 8515767,
+  "moeda": "Real brasileiro (R$ · BRL)",
+  "idiomas": ["português"],
+  "fuso_horario": ["UTC-05:00", "UTC-04:00", "UTC-03:00", "UTC-02:00"],
+  "codigo_telefonico": "+55",
+  "dominio_internet": ".br",
+  "iso": "BR",
+  "iso3": "BRA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": ["Argentina", "Bolívia", "..."],
+  "descricao": "..."
+}
+```
+
+## Como regenerar ou editar os dados
+
+Os arquivos da pasta `paises/` são gerados por um script. Para editar um país,
+ajuste os mapas em `ferramentas/` e rode o gerador novamente:
+
+```bash
+node ferramentas/gerar_dados.mjs
+```
+
+O script baixa a base pública do projeto
+[restcountries](https://github.com/restcountries/restcountries) e grava os 195
+arquivos e o `mapa.json`. As descrições dos 80 países originais são preservadas
+automaticamente; os países novos usam `ferramentas/descricoes.mjs`.
+
+Também é possível usar um arquivo local da base:
+
+```bash
+node ferramentas/gerar_dados.mjs caminho/para/countriesV3.1.json
+```
+
+## Créditos
+
+- Bandeiras: [FlagCDN](https://flagcdn.com)
+- Dados base: [REST Countries](https://github.com/restcountries/restcountries)
+- Projeto original: [pitocoofc/ghostapicounty](https://github.com/pitocoofc/ghostapicounty)
+
+## Licença
+
+GNU General Public License v3.0. Veja o arquivo [LICENSE](LICENSE).

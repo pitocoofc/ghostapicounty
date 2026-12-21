@@ -1,9 +1,25 @@
 {
   "nome": "Cuba",
   "nome_oficial": "República de Cuba",
+  "bandeira": "https://flagcdn.com/w640/cu.png",
   "capital": "Havana",
-  "continente": "América Central (Caribe)",
-  "populacao": "11.2 milhões",
-  "descricao": "Uma grande nação insular caribenha sob regime socialista, famosa por suas praias de areia branca, arquitetura colonial colorida preservada no tempo, carros clássicos dos anos 1950, música tradicional e produção de charutos.",
-  "bandeira": "https://flagcdn.com/w640/cu.png"
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 9748007,
+  "area_km2": 109884,
+  "moeda": "Peso cubano conversível ($ · CUC) / Peso cubano ($ · CUP)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-05:00"
+  ],
+  "codigo_telefonico": "+53",
+  "dominio_internet": ".cu",
+  "iso": "CU",
+  "iso3": "CUB",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Uma grande nação insular caribenha sob regime socialista, famosa por suas praias de areia branca, arquitetura colonial colorida preservada no tempo, carros clássicos dos anos 1950, música tradicional e produção de charutos."
 }

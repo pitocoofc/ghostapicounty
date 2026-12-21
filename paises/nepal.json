@@ -1,0 +1,28 @@
+{
+  "nome": "Nepal",
+  "nome_oficial": "República Democrática Federal do Nepal",
+  "bandeira": "https://flagcdn.com/w640/np.png",
+  "capital": "Catmandu",
+  "continente": "Ásia",
+  "subregiao": "Ásia Meridional",
+  "populacao": 29911840,
+  "area_km2": 147181,
+  "moeda": "Rupia nepalesa (₨ · NPR)",
+  "idiomas": [
+    "nepalês"
+  ],
+  "fuso_horario": [
+    "UTC+05:45"
+  ],
+  "codigo_telefonico": "+977",
+  "dominio_internet": ".np",
+  "iso": "NP",
+  "iso3": "NPL",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "China",
+    "Índia"
+  ],
+  "descricao": "País montanhoso do sul da Ásia, lar do Monte Everest, o ponto mais alto do mundo, conhecido por suas trilhas de trekking, templos e rica cultura hindu e budista."
+}

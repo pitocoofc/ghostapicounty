@@ -1,0 +1,28 @@
+{
+  "nome": "Timor-Leste",
+  "nome_oficial": "República Democrática de Timor-Leste",
+  "bandeira": "https://flagcdn.com/w640/tl.png",
+  "capital": "Díli",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 1391221,
+  "area_km2": 14874,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "português",
+    "tétum"
+  ],
+  "fuso_horario": [
+    "UTC+09:00"
+  ],
+  "codigo_telefonico": "+670",
+  "dominio_internet": ".tl",
+  "iso": "TL",
+  "iso3": "TLS",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Indonésia"
+  ],
+  "descricao": "País do Sudeste Asiático que ocupa a metade oriental da ilha de Timor, conhecido por suas montanhas, praias e pela luta por sua independência conquistada em 2002."
+}

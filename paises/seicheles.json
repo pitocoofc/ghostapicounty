@@ -1,0 +1,27 @@
+{
+  "nome": "Seicheles",
+  "nome_oficial": "República das Seychelles",
+  "bandeira": "https://flagcdn.com/w640/sc.png",
+  "capital": "Vitória",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 122729,
+  "area_km2": 452,
+  "moeda": "Rupia seichelense (₨ · SCR)",
+  "idiomas": [
+    "crioulo seichelense",
+    "inglês",
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+04:00"
+  ],
+  "codigo_telefonico": "+248",
+  "dominio_internet": ".sc",
+  "iso": "SC",
+  "iso3": "SYC",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Arquipélago de 115 ilhas no oceano Índico, famoso por suas praias de areia branca, águas cristalinas, pela preservação da natureza e por suas tartarugas-gigantes."
+}

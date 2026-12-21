@@ -1,0 +1,40 @@
+{
+  "nome": "República Democrática do Congo",
+  "nome_oficial": "República Democrática do Congo",
+  "bandeira": "https://flagcdn.com/w640/cd.png",
+  "capital": "Kinshasa",
+  "continente": "África",
+  "subregiao": "África Central",
+  "populacao": 112832000,
+  "area_km2": 2344858,
+  "moeda": "Franco congolês (FC · CDF)",
+  "idiomas": [
+    "francês",
+    "congolês",
+    "lingala",
+    "luba-lulua",
+    "suaíli"
+  ],
+  "fuso_horario": [
+    "UTC+01:00",
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+243",
+  "dominio_internet": ".cd",
+  "iso": "CD",
+  "iso3": "COD",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Angola",
+    "Burundi",
+    "Congo",
+    "República Centro-Africana",
+    "Ruanda",
+    "Sudão do Sul",
+    "Tanzânia",
+    "Uganda",
+    "Zâmbia"
+  ],
+  "descricao": "Maior país da África Central e um dos mais ricos em recursos naturais do planeta, abrigando grande parte da floresta tropical do Congo e o rio de mesmo nome."
+}

@@ -1,9 +1,29 @@
 {
   "nome": "Gabão",
   "nome_oficial": "República Gabonesa",
+  "bandeira": "https://flagcdn.com/w640/ga.png",
   "capital": "Libreville",
   "continente": "África",
-  "populacao": "2.4 milhões",
-  "descricao": "Localizado na costa ocidental da África Central, o Gabão destaca-se por sua imensa cobertura florestal preservada, que ocupa mais de 80% do seu território, servindo como um santuário crucial para gorilas e elefantes-da-floresta.",
-  "bandeira": "https://flagcdn.com/w640/ga.png"
+  "subregiao": "África Central",
+  "populacao": 2469296,
+  "area_km2": 267668,
+  "moeda": "Franco CFA de BEAC (Fr · XAF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+241",
+  "dominio_internet": ".ga",
+  "iso": "GA",
+  "iso3": "GAB",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Camarões",
+    "Congo",
+    "Guiné Equatorial"
+  ],
+  "descricao": "Localizado na costa ocidental da África Central, o Gabão destaca-se por sua imensa cobertura florestal preservada, que ocupa mais de 80% do seu território, servindo como um santuário crucial para gorilas e elefantes-da-floresta."
 }

@@ -1,0 +1,30 @@
+{
+  "nome": "Paraguai",
+  "nome_oficial": "República do Paraguai",
+  "bandeira": "https://flagcdn.com/w640/py.png",
+  "capital": "Assunção",
+  "continente": "América do Sul",
+  "subregiao": "América do Sul",
+  "populacao": 6109644,
+  "area_km2": 406752,
+  "moeda": "Guarani paraguaio (₲ · PYG)",
+  "idiomas": [
+    "guarani",
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+595",
+  "dominio_internet": ".py",
+  "iso": "PY",
+  "iso3": "PRY",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argentina",
+    "Bolívia",
+    "Brasil"
+  ],
+  "descricao": "País sem litoral da América do Sul conhecido por sua cultura guarani, por suas paisagens de savana e pelo rio Paraguai, além de suas usinas hidrelétricas."
+}

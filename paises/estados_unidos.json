@@ -1,9 +1,38 @@
 {
   "nome": "Estados Unidos",
   "nome_oficial": "Estados Unidos da América",
+  "bandeira": "https://flagcdn.com/w640/us.png",
   "capital": "Washington, D.C.",
   "continente": "América do Norte",
-  "populacao": "333.2 milhões",
-  "descricao": "Uma superpotência econômica, militar e cultural global. Composto por 50 estados, possui territórios imensos e geografias extremamente variadas, sendo o principal polo global de indústrias de entretenimento, finanças e inovação tecnológica.",
-  "bandeira": "https://flagcdn.com/w640/us.png"
+  "subregiao": "América do Norte",
+  "populacao": 340110988,
+  "area_km2": 9525067,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-12:00",
+    "UTC-11:00",
+    "UTC-10:00",
+    "UTC-09:00",
+    "UTC-08:00",
+    "UTC-07:00",
+    "UTC-06:00",
+    "UTC-05:00",
+    "UTC-04:00",
+    "UTC+10:00",
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+1",
+  "dominio_internet": ".us",
+  "iso": "US",
+  "iso3": "USA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Canadá",
+    "México"
+  ],
+  "descricao": "Uma superpotência econômica, militar e cultural global. Composto por 50 estados, possui territórios imensos e geografias extremamente variadas, sendo o principal polo global de indústrias de entretenimento, finanças e inovação tecnológica."
 }

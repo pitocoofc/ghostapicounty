@@ -1,0 +1,25 @@
+{
+  "nome": "Maldivas",
+  "nome_oficial": "República das Maldivas",
+  "bandeira": "https://flagcdn.com/w640/mv.png",
+  "capital": "Malé",
+  "continente": "Ásia",
+  "subregiao": "Ásia Meridional",
+  "populacao": 515132,
+  "area_km2": 300,
+  "moeda": "Rupia maldivana (.ރ · MVR)",
+  "idiomas": [
+    "divehi"
+  ],
+  "fuso_horario": [
+    "UTC+05:00"
+  ],
+  "codigo_telefonico": "+960",
+  "dominio_internet": ".mv",
+  "iso": "MV",
+  "iso3": "MDV",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Arquipélago de mais de mil ilhas no oceano Índico, famoso por seus resorts de luxo, águas cristalinas, recifes de coral e por ser o país mais baixo do mundo."
+}

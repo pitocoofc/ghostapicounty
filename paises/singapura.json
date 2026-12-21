@@ -1,0 +1,28 @@
+{
+  "nome": "Singapura",
+  "nome_oficial": "República de Singapura",
+  "bandeira": "https://flagcdn.com/w640/sg.png",
+  "capital": "Singapura",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 6110200,
+  "area_km2": 710,
+  "moeda": "Dólar singapuriano ($ · SGD)",
+  "idiomas": [
+    "inglês",
+    "chinês",
+    "malaio",
+    "tâmil"
+  ],
+  "fuso_horario": [
+    "UTC+08:00"
+  ],
+  "codigo_telefonico": "+65",
+  "dominio_internet": ".sg",
+  "iso": "SG",
+  "iso3": "SGP",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Cidade-estado insular do Sudeste Asiático, conhecida por sua economia avançada, arranha-céus, jardins futuristas, pela diversidade cultural e por ser um dos países mais ricos do mundo."
+}

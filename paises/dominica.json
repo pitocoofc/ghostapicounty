@@ -1,9 +1,25 @@
 {
   "nome": "Dominica",
   "nome_oficial": "Comunidade de Dominica",
+  "bandeira": "https://flagcdn.com/w640/dm.png",
   "capital": "Roseau",
-  "continente": "América Central (Caribe)",
-  "populacao": "73 mil",
-  "descricao": "Conhecida como a 'Ilha Natureza do Caribe', Dominica destaca-se por sua beleza natural intocada, repleta de florestas tropicais montanhosas, cachoeiras, fontes termais e o famoso 'Boiling Lake' (Lago Fervente).",
-  "bandeira": "https://flagcdn.com/w640/dm.png"
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 67408,
+  "area_km2": 751,
+  "moeda": "Dólar do Caribe Oriental ($ · XCD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1767",
+  "dominio_internet": ".dm",
+  "iso": "DM",
+  "iso3": "DMA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Conhecida como a 'Ilha Natureza do Caribe', Dominica destaca-se por sua beleza natural intocada, repleta de florestas tropicais montanhosas, cachoeiras, fontes termais e o famoso 'Boiling Lake' (Lago Fervente)."
 }

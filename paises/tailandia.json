@@ -1,0 +1,30 @@
+{
+  "nome": "Tailândia",
+  "nome_oficial": "Reino da Tailândia",
+  "bandeira": "https://flagcdn.com/w640/th.png",
+  "capital": "Bancoque",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 65859640,
+  "area_km2": 513120,
+  "moeda": "Baht tailandês (฿ · THB)",
+  "idiomas": [
+    "tailandês"
+  ],
+  "fuso_horario": [
+    "UTC+07:00"
+  ],
+  "codigo_telefonico": "+66",
+  "dominio_internet": ".th",
+  "iso": "TH",
+  "iso3": "THA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Camboja",
+    "Laos",
+    "Malásia",
+    "Myanmar"
+  ],
+  "descricao": "País do Sudeste Asiático conhecido por seus templos budistas, praias tropicais, culinária saborosa, pela hospitalidade e por sua indústria turística muito desenvolvida."
+}

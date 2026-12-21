@@ -1,0 +1,29 @@
+{
+  "nome": "Venezuela",
+  "nome_oficial": "República Bolivariana da Venezuela",
+  "bandeira": "https://flagcdn.com/w640/ve.png",
+  "capital": "Caracas",
+  "continente": "América do Sul",
+  "subregiao": "América do Sul",
+  "populacao": 28517000,
+  "area_km2": 916445,
+  "moeda": "Bolívar venezuelano (Bs.S. · VES)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+58",
+  "dominio_internet": ".ve",
+  "iso": "VE",
+  "iso3": "VEN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Brasil",
+    "Colômbia",
+    "Guiana"
+  ],
+  "descricao": "País do norte da América do Sul conhecido por suas enormes reservas de petróleo, pelo Salto Anjo, o maior do mundo, por suas praias caribenhas e por sua rica cultura."
+}

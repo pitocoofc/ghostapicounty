@@ -1,0 +1,29 @@
+{
+  "nome": "Mongólia",
+  "nome_oficial": "Mongólia",
+  "bandeira": "https://flagcdn.com/w640/mn.png",
+  "capital": "Ulan Bator",
+  "continente": "Ásia",
+  "subregiao": "Ásia Oriental",
+  "populacao": 3544835,
+  "area_km2": 1564110,
+  "moeda": "Tugrik mongol (₮ · MNT)",
+  "idiomas": [
+    "mongol"
+  ],
+  "fuso_horario": [
+    "UTC+07:00",
+    "UTC+08:00"
+  ],
+  "codigo_telefonico": "+976",
+  "dominio_internet": ".mn",
+  "iso": "MN",
+  "iso3": "MNG",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "China",
+    "Rússia"
+  ],
+  "descricao": "País sem litoral da Ásia Oriental, conhecido por suas vastas estepes, pelo deserto de Gobi e pela cultura nômade, com forte tradição de vida em ger (tendas)."
+}

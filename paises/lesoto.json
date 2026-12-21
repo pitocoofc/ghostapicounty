@@ -1,0 +1,28 @@
+{
+  "nome": "Lesoto",
+  "nome_oficial": "Reino do Lesoto",
+  "bandeira": "https://flagcdn.com/w640/ls.png",
+  "capital": "Maseru",
+  "continente": "África",
+  "subregiao": "África Austral",
+  "populacao": 2116427,
+  "area_km2": 30355,
+  "moeda": "Loti lesotiano (L · LSL) / Rand sul-africano (R · ZAR)",
+  "idiomas": [
+    "inglês",
+    "soto do sul"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+266",
+  "dominio_internet": ".ls",
+  "iso": "LS",
+  "iso3": "LSO",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "África do Sul"
+  ],
+  "descricao": "País montanhoso e sem litoral totalmente cercado pela África do Sul, conhecido como o \"Reino do Céu\" por sua alta altitude, com paisagens impressionantes e cultura basoto."
+}

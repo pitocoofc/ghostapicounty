@@ -1,9 +1,35 @@
 {
   "nome": "Alemanha",
   "nome_oficial": "República Federal da Alemanha",
+  "bandeira": "https://flagcdn.com/w640/de.png",
   "capital": "Berlim",
   "continente": "Europa",
-  "populacao": "83.8 milhões",
-  "descricao": "Uma das maiores potências econômicas e tecnológicas do mundo, a Alemanha combina cidades dinâmicas, florestas densas como a Floresta Negra e uma enorme importância histórica no cenário global.",
-  "bandeira": "https://flagcdn.com/w640/de.png"
+  "subregiao": "Europa Ocidental",
+  "populacao": 83491249,
+  "area_km2": 357114,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "alemão"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+49",
+  "dominio_internet": ".de",
+  "iso": "DE",
+  "iso3": "DEU",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Áustria",
+    "Bélgica",
+    "Dinamarca",
+    "França",
+    "Luxemburgo",
+    "Países Baixos",
+    "Polônia",
+    "Suíça",
+    "Tchéquia"
+  ],
+  "descricao": "Uma das maiores potências econômicas e tecnológicas do mundo, a Alemanha combina cidades dinâmicas, florestas densas como a Floresta Negra e uma enorme importância histórica no cenário global."
 }

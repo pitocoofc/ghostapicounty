@@ -1,0 +1,29 @@
+{
+  "nome": "Líbano",
+  "nome_oficial": "República Libanesa",
+  "bandeira": "https://flagcdn.com/w640/lb.png",
+  "capital": "Beirute",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 5490000,
+  "area_km2": 10452,
+  "moeda": "Libra libanesa (ل.ل · LBP)",
+  "idiomas": [
+    "árabe",
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+961",
+  "dominio_internet": ".lb",
+  "iso": "LB",
+  "iso3": "LBN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Israel",
+    "Síria"
+  ],
+  "descricao": "País do Oriente Médio banhado pelo Mediterrâneo, conhecido por sua história milenar, por suas montanhas, culinária renomada e por sua vibrante vida cultural."
+}

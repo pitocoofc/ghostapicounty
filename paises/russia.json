@@ -1,0 +1,48 @@
+{
+  "nome": "Rússia",
+  "nome_oficial": "Federação Russa",
+  "bandeira": "https://flagcdn.com/w640/ru.png",
+  "capital": "Moscou",
+  "continente": "Europa",
+  "subregiao": "Europa Oriental",
+  "populacao": 146028325,
+  "area_km2": 17098246,
+  "moeda": "Rublo russo (₽ · RUB)",
+  "idiomas": [
+    "russo"
+  ],
+  "fuso_horario": [
+    "UTC+03:00",
+    "UTC+04:00",
+    "UTC+06:00",
+    "UTC+07:00",
+    "UTC+08:00",
+    "UTC+09:00",
+    "UTC+10:00",
+    "UTC+11:00",
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+7",
+  "dominio_internet": ".ru",
+  "iso": "RU",
+  "iso3": "RUS",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Azerbaijão",
+    "Bielorrússia",
+    "Cazaquistão",
+    "China",
+    "Coreia do Norte",
+    "Estônia",
+    "Finlândia",
+    "Geórgia",
+    "Letônia",
+    "Lituânia",
+    "Mongólia",
+    "Noruega",
+    "Polônia",
+    "Ucrânia"
+  ],
+  "descricao": "Maior país do mundo em extensão territorial, abrangendo onze fusos horários entre a Europa e a Ásia, conhecido por sua história, literatura, arquitetura e enormes reservas naturais."
+}

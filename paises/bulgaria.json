@@ -1,9 +1,31 @@
 {
   "nome": "Bulgária",
   "nome_oficial": "República da Bulgária",
+  "bandeira": "https://flagcdn.com/w640/bg.png",
   "capital": "Sófia",
   "continente": "Europa",
-  "populacao": "6.4 milhões",
-  "descricao": "Uma nação com terreno diversificado que inclui o litoral do Mar Negro, rios e regiões montanhosas. Mistura influências culturais gregas, eslavas, otomanas e persas, além de ser uma das civilizações mais antigas da Europa.",
-  "bandeira": "https://flagcdn.com/w640/bg.png"
+  "subregiao": "Sudeste Europeu",
+  "populacao": 6437360,
+  "area_km2": 110879,
+  "moeda": "Lev búlgaro (лв · BGN)",
+  "idiomas": [
+    "búlgaro"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+359",
+  "dominio_internet": ".bg",
+  "iso": "BG",
+  "iso3": "BGR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Grécia",
+    "Macedônia do Norte",
+    "Romênia",
+    "Sérvia",
+    "Turquia"
+  ],
+  "descricao": "Uma nação com terreno diversificado que inclui o litoral do Mar Negro, rios e regiões montanhosas. Mistura influências culturais gregas, eslavas, otomanas e persas, além de ser uma das civilizações mais antigas da Europa."
 }

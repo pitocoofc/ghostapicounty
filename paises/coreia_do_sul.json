@@ -1,9 +1,27 @@
 {
   "nome": "Coreia do Sul",
   "nome_oficial": "República da Coreia",
+  "bandeira": "https://flagcdn.com/w640/kr.png",
   "capital": "Seul",
   "continente": "Ásia",
-  "populacao": "51.7 milhões",
-  "descricao": "Uma potência tecnológica global localizada no leste asiático, famosa por sua economia de alta tecnologia e pela imensa onda cultural do 'Hallyu', que exportou música pop (K-pop), doramas e cinema para o mundo inteiro.",
-  "bandeira": "https://flagcdn.com/w640/kr.png"
+  "subregiao": "Ásia Oriental",
+  "populacao": 51159889,
+  "area_km2": 100210,
+  "moeda": "Won sul-coreano (₩ · KRW)",
+  "idiomas": [
+    "coreano"
+  ],
+  "fuso_horario": [
+    "UTC+09:00"
+  ],
+  "codigo_telefonico": "+82",
+  "dominio_internet": ".kr",
+  "iso": "KR",
+  "iso3": "KOR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Coreia do Norte"
+  ],
+  "descricao": "Uma potência tecnológica global localizada no leste asiático, famosa por sua economia de alta tecnologia e pela imensa onda cultural do 'Hallyu', que exportou música pop (K-pop), doramas e cinema para o mundo inteiro."
 }

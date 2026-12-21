@@ -1,0 +1,33 @@
+{
+  "nome": "Níger",
+  "nome_oficial": "República do Níger",
+  "bandeira": "https://flagcdn.com/w640/ne.png",
+  "capital": "Niamei",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 26312034,
+  "area_km2": 1267000,
+  "moeda": "Franco CFA de BCEAO (Fr · XOF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+227",
+  "dominio_internet": ".ne",
+  "iso": "NE",
+  "iso3": "NER",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argélia",
+    "Benim",
+    "Burkina Faso",
+    "Chade",
+    "Líbia",
+    "Mali",
+    "Nigéria"
+  ],
+  "descricao": "País sem litoral do Sahel africano, conhecido por suas paisagens desérticas, pelas reservas naturais e por sua rica cultura dos povos pastores do Saara."
+}

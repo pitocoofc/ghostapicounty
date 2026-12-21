@@ -1,0 +1,29 @@
+{
+  "nome": "Papua Nova Guiné",
+  "nome_oficial": "Estado Independente da Papua Nova Guiné",
+  "bandeira": "https://flagcdn.com/w640/pg.png",
+  "capital": "Porto Moresby",
+  "continente": "Oceania",
+  "subregiao": "Melanésia",
+  "populacao": 11781559,
+  "area_km2": 462840,
+  "moeda": "Kina papuásia (K · PGK)",
+  "idiomas": [
+    "inglês",
+    "hiri motu",
+    "tok pisin"
+  ],
+  "fuso_horario": [
+    "UTC+10:00"
+  ],
+  "codigo_telefonico": "+675",
+  "dominio_internet": ".pg",
+  "iso": "PG",
+  "iso3": "PNG",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Indonésia"
+  ],
+  "descricao": "País da Oceania que ocupa a metade oriental da ilha da Nova Guiné, conhecido por sua enorme diversidade linguística e cultural, além de florestas tropicais e vida marinha."
+}

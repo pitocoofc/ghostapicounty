@@ -1,0 +1,26 @@
+{
+  "nome": "Nauru",
+  "nome_oficial": "República de Nauru",
+  "bandeira": "https://flagcdn.com/w640/nr.png",
+  "capital": "Yaren",
+  "continente": "Oceania",
+  "subregiao": "Micronésia",
+  "populacao": 11680,
+  "area_km2": 21,
+  "moeda": "Dólar australiano ($ · AUD)",
+  "idiomas": [
+    "inglês",
+    "nauruano"
+  ],
+  "fuso_horario": [
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+674",
+  "dominio_internet": ".nr",
+  "iso": "NR",
+  "iso3": "NRU",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Pequena nação insular do Pacífico, uma das menores do mundo, conhecida por sua história ligada à mineração de fosfato e por suas paisagens costeiras."
+}

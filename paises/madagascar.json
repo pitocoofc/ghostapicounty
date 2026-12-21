@@ -1,0 +1,26 @@
+{
+  "nome": "Madagascar",
+  "nome_oficial": "República de Madagáscar",
+  "bandeira": "https://flagcdn.com/w640/mg.png",
+  "capital": "Antananarivo",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 31727042,
+  "area_km2": 587041,
+  "moeda": "Ariary malgaxe (Ar · MGA)",
+  "idiomas": [
+    "francês",
+    "malgaxe"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+261",
+  "dominio_internet": ".mg",
+  "iso": "MG",
+  "iso3": "MDG",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Grande ilha do oceano Índico conhecida por sua biodiversidade única, com espécies endêmicas como os lêmures e as árvores baobás, além de praias e florestas tropicais."
+}

@@ -1,0 +1,27 @@
+{
+  "nome": "Vanuatu",
+  "nome_oficial": "República de Vanuatu",
+  "bandeira": "https://flagcdn.com/w640/vu.png",
+  "capital": "Porto Vila",
+  "continente": "Oceania",
+  "subregiao": "Melanésia",
+  "populacao": 321409,
+  "area_km2": 12189,
+  "moeda": "Vatu de Vanuatu (Vt · VUV)",
+  "idiomas": [
+    "bislamá",
+    "inglês",
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+11:00"
+  ],
+  "codigo_telefonico": "+678",
+  "dominio_internet": ".vu",
+  "iso": "VU",
+  "iso3": "VUT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Arquipélago do Pacífico formado por cerca de 80 ilhas, conhecido por seus vulcões, praias, recifes de coral e pela rica cultura tradicional melanésia."
+}

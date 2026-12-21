@@ -1,0 +1,31 @@
+{
+  "nome": "Romênia",
+  "nome_oficial": "Romênia",
+  "bandeira": "https://flagcdn.com/w640/ro.png",
+  "capital": "Bucareste",
+  "continente": "Europa",
+  "subregiao": "Sudeste Europeu",
+  "populacao": 19036031,
+  "area_km2": 238391,
+  "moeda": "Leu romeno (lei · RON)",
+  "idiomas": [
+    "romeno"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+40",
+  "dominio_internet": ".ro",
+  "iso": "RO",
+  "iso3": "ROU",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bulgária",
+    "Hungria",
+    "Moldávia",
+    "Sérvia",
+    "Ucrânia"
+  ],
+  "descricao": "País da Europa Oriental conhecido pelas montanhas dos Cárpatos, por suas florestas, castelos medievais, em especial o Castelo de Bran, e por sua cultura latina."
+}

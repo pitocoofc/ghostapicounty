@@ -1,0 +1,25 @@
+{
+  "nome": "São Vicente e Granadinas",
+  "nome_oficial": "São Vicente e Granadinas",
+  "bandeira": "https://flagcdn.com/w640/vc.png",
+  "capital": "Kingstown",
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 110872,
+  "area_km2": 389,
+  "moeda": "Dólar do Caribe Oriental ($ · XCD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1784",
+  "dominio_internet": ".vc",
+  "iso": "VC",
+  "iso3": "VCT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular do Caribe formado por uma ilha principal e várias ilhas menores, conhecido por suas praias, montanhas vulcânicas, recifes e cultura crioula."
+}

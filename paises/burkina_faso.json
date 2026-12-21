@@ -1,9 +1,32 @@
 {
   "nome": "Burkina Faso",
   "nome_oficial": "Burkina Faso",
+  "bandeira": "https://flagcdn.com/w640/bf.png",
   "capital": "Ouagadougou",
   "continente": "África",
-  "populacao": "22.6 milhões",
-  "descricao": "Um país sem costa marítima na África Ocidental cujo nome significa 'Terra das Pessoas Honestas'. É um polo cultural vibrante para o cinema e artesanato africano.",
-  "bandeira": "https://flagcdn.com/w640/bf.png"
+  "subregiao": "África Ocidental",
+  "populacao": 24070553,
+  "area_km2": 272967,
+  "moeda": "Franco CFA de BCEAO (Fr · XOF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+226",
+  "dominio_internet": ".bf",
+  "iso": "BF",
+  "iso3": "BFA",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Benim",
+    "Costa do Marfim",
+    "Gana",
+    "Mali",
+    "Níger",
+    "Togo"
+  ],
+  "descricao": "Um país sem costa marítima na África Ocidental cujo nome significa 'Terra das Pessoas Honestas'. É um polo cultural vibrante para o cinema e artesanato africano."
 }

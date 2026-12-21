@@ -1,0 +1,30 @@
+{
+  "nome": "Malawi",
+  "nome_oficial": "República do Malawi",
+  "bandeira": "https://flagcdn.com/w640/mw.png",
+  "capital": "Lilongwe",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 20734262,
+  "area_km2": 118484,
+  "moeda": "Kwacha malauiana (MK · MWK)",
+  "idiomas": [
+    "inglês",
+    "nianja"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+265",
+  "dominio_internet": ".mw",
+  "iso": "MW",
+  "iso3": "MWI",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Moçambique",
+    "Tanzânia",
+    "Zâmbia"
+  ],
+  "descricao": "País sem litoral do sudeste da África conhecido pelo lago Malawi, por sua rica vida selvagem, parques nacionais e pela hospitalidade de seu povo."
+}

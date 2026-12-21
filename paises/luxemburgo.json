@@ -1,0 +1,31 @@
+{
+  "nome": "Luxemburgo",
+  "nome_oficial": "Grão-Ducado do Luxemburgo",
+  "bandeira": "https://flagcdn.com/w640/lu.png",
+  "capital": "Luxemburgo",
+  "continente": "Europa",
+  "subregiao": "Europa Ocidental",
+  "populacao": 681973,
+  "area_km2": 2586,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "alemão",
+    "francês",
+    "luxemburguês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+352",
+  "dominio_internet": ".lu",
+  "iso": "LU",
+  "iso3": "LUX",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Bélgica",
+    "França"
+  ],
+  "descricao": "Pequeno país da Europa Ocidental conhecido por sua paisagem de colinas, castelos, pela capital histórica e por ser um dos maiores centros financeiros do mundo."
+}

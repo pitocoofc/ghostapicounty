@@ -1,0 +1,30 @@
+{
+  "nome": "Lituânia",
+  "nome_oficial": "República da Lituânia",
+  "bandeira": "https://flagcdn.com/w640/lt.png",
+  "capital": "Vilnius",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 2894886,
+  "area_km2": 65300,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "lituano"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+370",
+  "dominio_internet": ".lt",
+  "iso": "LT",
+  "iso3": "LTU",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bielorrússia",
+    "Letônia",
+    "Polônia",
+    "Rússia"
+  ],
+  "descricao": "País báltico da Europa do Norte, com rica história medieval, belas cidades históricas como Vilnius, florestas e uma forte cultura de canto e tradições."
+}

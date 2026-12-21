@@ -1,0 +1,33 @@
+{
+  "nome": "Irã",
+  "nome_oficial": "República Islâmica do Irã",
+  "bandeira": "https://flagcdn.com/w640/ir.png",
+  "capital": "Teerã",
+  "continente": "Ásia",
+  "subregiao": "Ásia Meridional",
+  "populacao": 85961000,
+  "area_km2": 1648195,
+  "moeda": "Rial iraniano (﷼ · IRR)",
+  "idiomas": [
+    "persa"
+  ],
+  "fuso_horario": [
+    "UTC+03:30"
+  ],
+  "codigo_telefonico": "+98",
+  "dominio_internet": ".ir",
+  "iso": "IR",
+  "iso3": "IRN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Afeganistão",
+    "Armênia",
+    "Azerbaijão",
+    "Iraque",
+    "Paquistão",
+    "Turcomenistão",
+    "Turquia"
+  ],
+  "descricao": "País do Oriente Médio com milênios de história, berço do Império Persa, conhecido por sua arquitetura islâmica, tapetes, poesia, culinária e ricas reservas de petróleo e gás."
+}

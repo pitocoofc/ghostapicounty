@@ -1,0 +1,30 @@
+{
+  "nome": "Malásia",
+  "nome_oficial": "Malásia",
+  "bandeira": "https://flagcdn.com/w640/my.png",
+  "capital": "Kuala Lumpur",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 34231700,
+  "area_km2": 330803,
+  "moeda": "Ringgit malaio (RM · MYR)",
+  "idiomas": [
+    "inglês",
+    "malaio"
+  ],
+  "fuso_horario": [
+    "UTC+08:00"
+  ],
+  "codigo_telefonico": "+60",
+  "dominio_internet": ".my",
+  "iso": "MY",
+  "iso3": "MYS",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Brunei",
+    "Indonésia",
+    "Tailândia"
+  ],
+  "descricao": "País do Sudeste Asiático dividido entre a península malaia e a ilha de Bornéu, conhecido por suas florestas tropicais, cidades modernas, como Kuala Lumpur, e pela diversidade cultural."
+}

@@ -1,0 +1,32 @@
+{
+  "nome": "Uzbequistão",
+  "nome_oficial": "República do Uzbequistão",
+  "bandeira": "https://flagcdn.com/w640/uz.png",
+  "capital": "Tashkent",
+  "continente": "Ásia",
+  "subregiao": "Ásia Central",
+  "populacao": 37859698,
+  "area_km2": 447400,
+  "moeda": "Som uzbeque (so'm · UZS)",
+  "idiomas": [
+    "russo",
+    "uzbeque"
+  ],
+  "fuso_horario": [
+    "UTC+05:00"
+  ],
+  "codigo_telefonico": "+998",
+  "dominio_internet": ".uz",
+  "iso": "UZ",
+  "iso3": "UZB",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Afeganistão",
+    "Cazaquistão",
+    "Quirguistão",
+    "Tajiquistão",
+    "Turcomenistão"
+  ],
+  "descricao": "País da Ásia Central conhecido por suas cidades históricas da Rota da Seda, como Samarcanda e Bukhara, por sua arquitetura islâmica e por sua rica cultura."
+}

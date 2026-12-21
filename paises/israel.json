@@ -1,0 +1,32 @@
+{
+  "nome": "Israel",
+  "nome_oficial": "Estado de Israel",
+  "bandeira": "https://flagcdn.com/w640/il.png",
+  "capital": "Jerusalém",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 10134800,
+  "area_km2": 21937,
+  "moeda": "Novo shekel israelense (₪ · ILS)",
+  "idiomas": [
+    "árabe",
+    "hebraico"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+972",
+  "dominio_internet": ".il",
+  "iso": "IL",
+  "iso3": "ISR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Egito",
+    "Jordânia",
+    "Líbano",
+    "Palestina",
+    "Síria"
+  ],
+  "descricao": "País do Oriente Médio às margens do mar Mediterrâneo, com forte significado histórico e religioso para judeus, cristãos e muçulmanos, além de grande polo de tecnologia e inovação."
+}

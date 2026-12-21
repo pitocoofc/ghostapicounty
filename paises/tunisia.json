@@ -1,0 +1,28 @@
+{
+  "nome": "Tunísia",
+  "nome_oficial": "República da Tunísia",
+  "bandeira": "https://flagcdn.com/w640/tn.png",
+  "capital": "Túnis",
+  "continente": "África",
+  "subregiao": "Norte da África",
+  "populacao": 11972169,
+  "area_km2": 163610,
+  "moeda": "Dinar tunisiano (د.ت · TND)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+216",
+  "dominio_internet": ".tn",
+  "iso": "TN",
+  "iso3": "TUN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argélia",
+    "Líbia"
+  ],
+  "descricao": "País do norte da África banhado pelo Mediterrâneo, conhecido por suas praias, ruínas romanas, cidades históricas e por ser o berço da Primavera Árabe."
+}

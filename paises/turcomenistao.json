@@ -1,0 +1,31 @@
+{
+  "nome": "Turcomenistão",
+  "nome_oficial": "República do Turcomenistão",
+  "bandeira": "https://flagcdn.com/w640/tm.png",
+  "capital": "Ashgabat",
+  "continente": "Ásia",
+  "subregiao": "Ásia Central",
+  "populacao": 7057841,
+  "area_km2": 488100,
+  "moeda": "Manat turcomeno (m · TMT)",
+  "idiomas": [
+    "russo",
+    "turcomeno"
+  ],
+  "fuso_horario": [
+    "UTC+05:00"
+  ],
+  "codigo_telefonico": "+993",
+  "dominio_internet": ".tm",
+  "iso": "TM",
+  "iso3": "TKM",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Afeganistão",
+    "Cazaquistão",
+    "Irã",
+    "Uzbequistão"
+  ],
+  "descricao": "País da Ásia Central conhecido por suas vastas paisagens desérticas, pelas ruínas da Rota da Seda e por suas grandes reservas de gás natural."
+}

@@ -1,0 +1,27 @@
+{
+  "nome": "San Marino",
+  "nome_oficial": "Sereníssima República de San Marino",
+  "bandeira": "https://flagcdn.com/w640/sm.png",
+  "capital": "Cidade de San Marino",
+  "continente": "Europa",
+  "subregiao": "Europa Meridional",
+  "populacao": 34132,
+  "area_km2": 61,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "italiano"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+378",
+  "dominio_internet": ".sm",
+  "iso": "SM",
+  "iso3": "SMR",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Itália"
+  ],
+  "descricao": "Pequena república enclavada na Itália, conhecida como a mais antiga república do mundo e famosa por sua cidade histórica murada sobre o monte Titano."
+}

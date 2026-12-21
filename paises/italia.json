@@ -1,0 +1,33 @@
+{
+  "nome": "Itália",
+  "nome_oficial": "República Italiana",
+  "bandeira": "https://flagcdn.com/w640/it.png",
+  "capital": "Roma",
+  "continente": "Europa",
+  "subregiao": "Europa Meridional",
+  "populacao": 58927633,
+  "area_km2": 301336,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "italiano",
+    "catalão"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+39",
+  "dominio_internet": ".it",
+  "iso": "IT",
+  "iso3": "ITA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Áustria",
+    "Eslovênia",
+    "França",
+    "San Marino",
+    "Suíça",
+    "Vaticano"
+  ],
+  "descricao": "País do sul da Europa com forma de bota, berço do Império Romano e do Renascimento, famoso por sua arte, gastronomia, cidades históricas, moda e belas paisagens."
+}

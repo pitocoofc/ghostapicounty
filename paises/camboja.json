@@ -1,0 +1,29 @@
+{
+  "nome": "Camboja",
+  "nome_oficial": "Reino do Camboja",
+  "bandeira": "https://flagcdn.com/w640/kh.png",
+  "capital": "Phnom Penh",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 17577760,
+  "area_km2": 181035,
+  "moeda": "Riel cambojano (៛ · KHR) / Dólar americano ($ · USD)",
+  "idiomas": [
+    "khmer"
+  ],
+  "fuso_horario": [
+    "UTC+07:00"
+  ],
+  "codigo_telefonico": "+855",
+  "dominio_internet": ".kh",
+  "iso": "KH",
+  "iso3": "KHM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Laos",
+    "Tailândia",
+    "Vietnã"
+  ],
+  "descricao": "País do Sudeste Asiático conhecido pelo complexo de templos de Angkor Wat, por sua rica história do Império Khmer, pelo rio Mekong e por suas praias tropicais."
+}

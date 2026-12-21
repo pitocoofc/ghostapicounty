@@ -1,0 +1,28 @@
+{
+  "nome": "Irlanda",
+  "nome_oficial": "República da Irlanda",
+  "bandeira": "https://flagcdn.com/w640/ie.png",
+  "capital": "Dublin",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 5458600,
+  "area_km2": 70273,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "inglês",
+    "irlandês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+353",
+  "dominio_internet": ".ie",
+  "iso": "IE",
+  "iso3": "IRL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Reino Unido"
+  ],
+  "descricao": "Ilha verde da Europa Ocidental, conhecida por suas paisagens exuberantes, falésias, cultura celta, pubs tradicionais e por ser a terra da cerveja Guinness e do Dia de São Patrício."
+}

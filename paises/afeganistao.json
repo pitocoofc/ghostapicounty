@@ -1,9 +1,34 @@
 {
   "nome": "Afeganistão",
   "nome_oficial": "Emirado Islâmico do Afeganistão",
+  "bandeira": "https://flagcdn.com/w640/af.png",
   "capital": "Cabul",
   "continente": "Ásia",
-  "populacao": "41.1 milhões",
-  "descricao": "Localizado no coração da Ásia Central, é um país montanhoso e sem costa marítima, historicamente conhecido como um ponto crucial de conexão da antiga Rota da Seda.",
-  "bandeira": "https://flagcdn.com/w640/af.png"
+  "subregiao": "Ásia Meridional",
+  "populacao": 43844000,
+  "area_km2": 652230,
+  "moeda": "Afegane afegão (؋ · AFN)",
+  "idiomas": [
+    "dari",
+    "pashto",
+    "turcomeno"
+  ],
+  "fuso_horario": [
+    "UTC+04:30"
+  ],
+  "codigo_telefonico": "+93",
+  "dominio_internet": ".af",
+  "iso": "AF",
+  "iso3": "AFG",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "China",
+    "Irã",
+    "Paquistão",
+    "Tajiquistão",
+    "Turcomenistão",
+    "Uzbequistão"
+  ],
+  "descricao": "Localizado no coração da Ásia Central, é um país montanhoso e sem costa marítima, historicamente conhecido como um ponto crucial de conexão da antiga Rota da Seda."
 }

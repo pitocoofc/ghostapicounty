@@ -1,0 +1,34 @@
+{
+  "nome": "Índia",
+  "nome_oficial": "República da Índia",
+  "bandeira": "https://flagcdn.com/w640/in.png",
+  "capital": "Nova Délhi",
+  "continente": "Ásia",
+  "subregiao": "Ásia Meridional",
+  "populacao": 1417492000,
+  "area_km2": 3287263,
+  "moeda": "Rupia indiana (₹ · INR)",
+  "idiomas": [
+    "inglês",
+    "hindi",
+    "tâmil"
+  ],
+  "fuso_horario": [
+    "UTC+05:30"
+  ],
+  "codigo_telefonico": "+91",
+  "dominio_internet": ".in",
+  "iso": "IN",
+  "iso3": "IND",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bangladesh",
+    "Butão",
+    "China",
+    "Myanmar",
+    "Nepal",
+    "Paquistão"
+  ],
+  "descricao": "País do sul da Ásia com uma das civilizações mais antigas do mundo, conhecido pela diversidade cultural e religiosa, pelo Taj Mahal, pela culinária e por sua indústria de tecnologia em rápido crescimento."
+}

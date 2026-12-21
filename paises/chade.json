@@ -1,9 +1,33 @@
 {
   "nome": "Chade",
   "nome_oficial": "República do Chade",
+  "bandeira": "https://flagcdn.com/w640/td.png",
   "capital": "N'Djamena",
   "continente": "África",
-  "populacao": "17.7 milhões",
-  "descricao": "Um país sem costa marítima na África Central, dominado ao norte pelo deserto do Saara e cortado pela região semiárida do Sahel. Recebe o nome do famoso Lago Chade, uma das massas de água mais cruciais para a sobrevivência na região.",
-  "bandeira": "https://flagcdn.com/w640/td.png"
+  "subregiao": "África Central",
+  "populacao": 19340757,
+  "area_km2": 1284000,
+  "moeda": "Franco CFA de BEAC (Fr · XAF)",
+  "idiomas": [
+    "árabe",
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+235",
+  "dominio_internet": ".td",
+  "iso": "TD",
+  "iso3": "TCD",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Camarões",
+    "Líbia",
+    "Níger",
+    "Nigéria",
+    "República Centro-Africana",
+    "Sudão"
+  ],
+  "descricao": "Um país sem costa marítima na África Central, dominado ao norte pelo deserto do Saara e cortado pela região semiárida do Sahel. Recebe o nome do famoso Lago Chade, uma das massas de água mais cruciais para a sobrevivência na região."
 }

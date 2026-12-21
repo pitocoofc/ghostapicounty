@@ -1,0 +1,25 @@
+{
+  "nome": "São Tomé e Príncipe",
+  "nome_oficial": "República Democrática de São Tomé e Príncipe",
+  "bandeira": "https://flagcdn.com/w640/st.png",
+  "capital": "São Tomé",
+  "continente": "África",
+  "subregiao": "África Central",
+  "populacao": 209607,
+  "area_km2": 964,
+  "moeda": "Dobra de São Tomé e Príncipe (Db · STN)",
+  "idiomas": [
+    "português"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+239",
+  "dominio_internet": ".st",
+  "iso": "ST",
+  "iso3": "STP",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular africano formado por duas ilhas no golfo da Guiné, conhecido por suas praias remotas, florestas tropicais e pela produção de cacau."
+}

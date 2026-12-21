@@ -1,0 +1,28 @@
+{
+  "nome": "Moldávia",
+  "nome_oficial": "República da Moldávia",
+  "bandeira": "https://flagcdn.com/w640/md.png",
+  "capital": "Chisinau",
+  "continente": "Europa",
+  "subregiao": "Europa Oriental",
+  "populacao": 2749076,
+  "area_km2": 33847,
+  "moeda": "Leu moldávio (L · MDL)",
+  "idiomas": [
+    "romeno"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+373",
+  "dominio_internet": ".md",
+  "iso": "MD",
+  "iso3": "MDA",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Romênia",
+    "Ucrânia"
+  ],
+  "descricao": "Pequeno país da Europa Oriental entre a Romênia e a Ucrânia, conhecido por suas vinícolas, mosteiros e paisagens rurais."
+}

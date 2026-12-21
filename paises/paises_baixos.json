@@ -1,0 +1,28 @@
+{
+  "nome": "Países Baixos",
+  "nome_oficial": "Reino dos Países Baixos",
+  "bandeira": "https://flagcdn.com/w640/nl.png",
+  "capital": "Amsterdã (capital), Haia (sede do governo)",
+  "continente": "Europa",
+  "subregiao": "Europa Ocidental",
+  "populacao": 18100436,
+  "area_km2": 41865,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "holandês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+31",
+  "dominio_internet": ".nl",
+  "iso": "NL",
+  "iso3": "NLD",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Bélgica"
+  ],
+  "descricao": "País da Europa Ocidental conhecido por suas paisagens planas, canais, moinhos de vento, tulipas, bicicletas e por ser um importante centro comercial e financeiro."
+}

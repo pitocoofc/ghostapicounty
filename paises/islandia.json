@@ -1,0 +1,25 @@
+{
+  "nome": "Islândia",
+  "nome_oficial": "Islândia",
+  "bandeira": "https://flagcdn.com/w640/is.png",
+  "capital": "Reykjavik",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 391810,
+  "area_km2": 103000,
+  "moeda": "Coroa islandesa (kr · ISK)",
+  "idiomas": [
+    "islandês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+354",
+  "dominio_internet": ".is",
+  "iso": "IS",
+  "iso3": "ISL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Ilha nórdica conhecida por seus vulcões, gêiseres, geleiras, auroras boreais e fontes termais, além de ser um dos países com maior uso de energia renovável do mundo."
+}

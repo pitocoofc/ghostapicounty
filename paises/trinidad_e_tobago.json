@@ -1,0 +1,25 @@
+{
+  "nome": "Trinidad e Tobago",
+  "nome_oficial": "República de Trinidad e Tobago",
+  "bandeira": "https://flagcdn.com/w640/tt.png",
+  "capital": "Porto de Espanha",
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 1367764,
+  "area_km2": 5130,
+  "moeda": "Dólar de Trinidad e Tobago ($ · TTD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1868",
+  "dominio_internet": ".tt",
+  "iso": "TT",
+  "iso3": "TTO",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular do Caribe formado por duas ilhas, conhecido por seu carnaval, pela música calipso e soca, por sua diversidade cultural e por suas reservas de petróleo e gás."
+}

@@ -1,0 +1,25 @@
+{
+  "nome": "Ilhas Salomão",
+  "nome_oficial": "Ilhas Salomão",
+  "bandeira": "https://flagcdn.com/w640/sb.png",
+  "capital": "Honiara",
+  "continente": "Oceania",
+  "subregiao": "Melanésia",
+  "populacao": 750325,
+  "area_km2": 28896,
+  "moeda": "Dólar das Ilhas Salomão ($ · SBD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC+11:00"
+  ],
+  "codigo_telefonico": "+677",
+  "dominio_internet": ".sb",
+  "iso": "SB",
+  "iso3": "SLB",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Arquipélago da Oceania formado por centenas de ilhas, conhecido por suas florestas tropicais, praias, recifes de coral e rica diversidade cultural e linguística."
+}

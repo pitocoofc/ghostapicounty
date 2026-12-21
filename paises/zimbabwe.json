@@ -1,0 +1,44 @@
+{
+  "nome": "Zimbabwe",
+  "nome_oficial": "República do Zimbabwe",
+  "bandeira": "https://flagcdn.com/w640/zw.png",
+  "capital": "Harare",
+  "continente": "África",
+  "subregiao": "África Austral",
+  "populacao": 17073087,
+  "area_km2": 390757,
+  "moeda": "Dólar zimbabuano ($ · ZWL)",
+  "idiomas": [
+    "chibarwe",
+    "inglês",
+    "kalanga",
+    "coissã",
+    "ndau",
+    "ndebele do norte",
+    "nianja",
+    "xona",
+    "soto do sul",
+    "tonga (Zâmbia)",
+    "tswana",
+    "tsonga",
+    "venda",
+    "xhosa",
+    "língua de sinais zimbabuense"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+263",
+  "dominio_internet": ".zw",
+  "iso": "ZW",
+  "iso3": "ZWE",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "África do Sul",
+    "Botsuana",
+    "Moçambique",
+    "Zâmbia"
+  ],
+  "descricao": "País do sul da África conhecido pelas ruínas do Grande Zimbabwe, pelas Cataratas Vitória, por suas paisagens e parques nacionais e por sua rica história."
+}

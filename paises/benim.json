@@ -1,9 +1,30 @@
 {
   "nome": "Benim",
   "nome_oficial": "República do Benim",
+  "bandeira": "https://flagcdn.com/w640/bj.png",
   "capital": "Porto Novo",
   "continente": "África",
-  "populacao": "13.3 milhões",
-  "descricao": "Localizado na África Ocidental, o Benim é historicamente conhecido por ter sido o berço do antigo Reino de Daomé e é amplamente reconhecido como o local de origem oficial da cultura e religião vodu.",
-  "bandeira": "https://flagcdn.com/w640/bj.png"
+  "subregiao": "África Ocidental",
+  "populacao": 13224860,
+  "area_km2": 112622,
+  "moeda": "Franco CFA de BCEAO (Fr · XOF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+229",
+  "dominio_internet": ".bj",
+  "iso": "BJ",
+  "iso3": "BEN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Burkina Faso",
+    "Níger",
+    "Nigéria",
+    "Togo"
+  ],
+  "descricao": "Localizado na África Ocidental, o Benim é historicamente conhecido por ter sido o berço do antigo Reino de Daomé e é amplamente reconhecido como o local de origem oficial da cultura e religião vodu."
 }

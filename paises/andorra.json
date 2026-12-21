@@ -1,9 +1,28 @@
 {
   "nome": "Andorra",
   "nome_oficial": "Principado de Andorra",
+  "bandeira": "https://flagcdn.com/w640/ad.png",
   "capital": "Andorra-a-Velha",
   "continente": "Europa",
-  "populacao": "79 mil",
-  "descricao": "Um microestado soberano localizado nas montanhas dos Pirenéus, entre a França e a Espanha. É muito procurado por suas estações de esqui e pelo comércio com isenção de impostos.",
-  "bandeira": "https://flagcdn.com/w640/ad.png"
+  "subregiao": "Europa Meridional",
+  "populacao": 88406,
+  "area_km2": 468,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "catalão"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+376",
+  "dominio_internet": ".ad",
+  "iso": "AD",
+  "iso3": "AND",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Espanha",
+    "França"
+  ],
+  "descricao": "Um microestado soberano localizado nas montanhas dos Pirenéus, entre a França e a Espanha. É muito procurado por suas estações de esqui e pelo comércio com isenção de impostos."
 }

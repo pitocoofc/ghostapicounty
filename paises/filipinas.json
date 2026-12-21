@@ -1,8 +1,26 @@
 {
   "nome": "Filipinas",
   "nome_oficial": "República das Filipinas",
+  "bandeira": "https://flagcdn.com/w640/ph.png",
   "capital": "Manila",
   "continente": "Ásia",
-  "populacao": "115.5 milhões",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 114123600,
+  "area_km2": 342353,
+  "moeda": "Peso filipino (₱ · PHP)",
+  "idiomas": [
+    "inglês",
+    "filipino"
+  ],
+  "fuso_horario": [
+    "UTC+08:00"
+  ],
+  "codigo_telefonico": "+63",
+  "dominio_internet": ".ph",
+  "iso": "PH",
+  "iso3": "PHL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
   "descricao": "Um arquipélago vibrante no Sudeste Asiático composto por mais de 7.000 ilhas no Oceano Pacífico. Destaca-se por sua rica fusão cultural que mistura heranças asiáticas, espanholas e americanas, além de possuir praias paradisíacas e uma biodiversidade marinha espetacular."
 }

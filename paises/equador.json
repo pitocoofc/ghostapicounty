@@ -1,9 +1,29 @@
 {
   "nome": "Equador",
   "nome_oficial": "República do Equador",
+  "bandeira": "https://flagcdn.com/w640/ec.png",
   "capital": "Quito",
   "continente": "América do Sul",
-  "populacao": "18.0 milhões",
-  "descricao": "Cortado ao meio pela linha imaginária que divide os hemisférios do planeta, o país possui paisagens andinas impressionantes e abriga as famosas Ilhas Galápagos, cujo ecossistema único inspirou a Teoria da Evolução de Charles Darwin.",
-  "bandeira": "https://flagcdn.com/w640/ec.png"
+  "subregiao": "América do Sul",
+  "populacao": 18103660,
+  "area_km2": 276841,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00",
+    "UTC-05:00"
+  ],
+  "codigo_telefonico": "+593",
+  "dominio_internet": ".ec",
+  "iso": "EC",
+  "iso3": "ECU",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Colômbia",
+    "Peru"
+  ],
+  "descricao": "Cortado ao meio pela linha imaginária que divide os hemisférios do planeta, o país possui paisagens andinas impressionantes e abriga as famosas Ilhas Galápagos, cujo ecossistema único inspirou a Teoria da Evolução de Charles Darwin."
 }

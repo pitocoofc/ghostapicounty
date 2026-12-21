@@ -1,9 +1,30 @@
 {
   "nome": "Chile",
   "nome_oficial": "República do Chile",
+  "bandeira": "https://flagcdn.com/w640/cl.png",
   "capital": "Santiago",
   "continente": "América do Sul",
-  "populacao": "19.6 milhões",
-  "descricao": "Um país longo e estreito que se estende ao longo da borda ocidental da América do Sul. É caracterizado por paisagens extremas, abrigando desde o deserto mais seco do mundo (Atacama) até as geleiras da Patagônia.",
-  "bandeira": "https://flagcdn.com/w640/cl.png"
+  "subregiao": "América do Sul",
+  "populacao": 20206953,
+  "area_km2": 756102,
+  "moeda": "Peso chileno ($ · CLP)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00",
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+56",
+  "dominio_internet": ".cl",
+  "iso": "CL",
+  "iso3": "CHL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argentina",
+    "Bolívia",
+    "Peru"
+  ],
+  "descricao": "Um país longo e estreito que se estende ao longo da borda ocidental da América do Sul. É caracterizado por paisagens extremas, abrigando desde o deserto mais seco do mundo (Atacama) até as geleiras da Patagônia."
 }

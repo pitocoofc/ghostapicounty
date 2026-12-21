@@ -1,0 +1,28 @@
+{
+  "nome": "Serra Leoa",
+  "nome_oficial": "República da Serra Leoa",
+  "bandeira": "https://flagcdn.com/w640/sl.png",
+  "capital": "Freetown",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 9077691,
+  "area_km2": 71740,
+  "moeda": "Leone de Serra Leoa (Le · SLE)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+232",
+  "dominio_internet": ".sl",
+  "iso": "SL",
+  "iso3": "SLE",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Guiné",
+    "Libéria"
+  ],
+  "descricao": "País da África Ocidental banhado pelo Atlântico, conhecido por suas praias, florestas tropicais e pela riqueza de seus recursos naturais, como diamantes e minério de ferro."
+}

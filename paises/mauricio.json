@@ -1,0 +1,27 @@
+{
+  "nome": "Maurício",
+  "nome_oficial": "República de Maurício",
+  "bandeira": "https://flagcdn.com/w640/mu.png",
+  "capital": "Porto Luís",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 1243741,
+  "area_km2": 2040,
+  "moeda": "Rupia mauriciana (₨ · MUR)",
+  "idiomas": [
+    "inglês",
+    "francês",
+    "crioulo mauriciano"
+  ],
+  "fuso_horario": [
+    "UTC+04:00"
+  ],
+  "codigo_telefonico": "+230",
+  "dominio_internet": ".mu",
+  "iso": "MU",
+  "iso3": "MUS",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Ilha do oceano Índico conhecida por suas praias tropicais, recifes de coral, pela grande diversidade cultural e pela culinária que mistura influências africanas, indianas, chinesas e europeias."
+}

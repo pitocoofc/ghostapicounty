@@ -1,0 +1,31 @@
+{
+  "nome": "Macedônia do Norte",
+  "nome_oficial": "República da Macedônia do Norte",
+  "bandeira": "https://flagcdn.com/w640/mk.png",
+  "capital": "Escópia",
+  "continente": "Europa",
+  "subregiao": "Sudeste Europeu",
+  "populacao": 1822612,
+  "area_km2": 25713,
+  "moeda": "Dinar macedônio (den · MKD)",
+  "idiomas": [
+    "macedônio"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+389",
+  "dominio_internet": ".mk",
+  "iso": "MK",
+  "iso3": "MKD",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Albânia",
+    "Bulgária",
+    "Grécia",
+    "Kosovo",
+    "Sérvia"
+  ],
+  "descricao": "País sem litoral nos Bálcãs, conhecido por suas montanhas, lagos, mosteiros ortodoxos e pela rica herança histórica que mistura culturas eslavas, otomanas e bizantinas."
+}

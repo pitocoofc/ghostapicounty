@@ -1,0 +1,34 @@
+{
+  "nome": "Zâmbia",
+  "nome_oficial": "República da Zâmbia",
+  "bandeira": "https://flagcdn.com/w640/zm.png",
+  "capital": "Lusaca",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 19693423,
+  "area_km2": 752612,
+  "moeda": "Kwacha zambiano (ZK · ZMW)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+260",
+  "dominio_internet": ".zm",
+  "iso": "ZM",
+  "iso3": "ZMB",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Angola",
+    "Botsuana",
+    "Malawi",
+    "Moçambique",
+    "Namíbia",
+    "República Democrática do Congo",
+    "Tanzânia",
+    "Zimbabwe"
+  ],
+  "descricao": "País sem litoral da África Austral conhecido pelas Cataratas Vitória, por seus parques nacionais e por sua rica vida selvagem."
+}

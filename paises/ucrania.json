@@ -1,0 +1,33 @@
+{
+  "nome": "Ucrânia",
+  "nome_oficial": "Ucrânia",
+  "bandeira": "https://flagcdn.com/w640/ua.png",
+  "capital": "Kiev",
+  "continente": "Europa",
+  "subregiao": "Europa Oriental",
+  "populacao": 32862000,
+  "area_km2": 603550,
+  "moeda": "Hryvnia ucraniano (₴ · UAH)",
+  "idiomas": [
+    "ucraniano"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+380",
+  "dominio_internet": ".ua",
+  "iso": "UA",
+  "iso3": "UKR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Bielorrússia",
+    "Eslováquia",
+    "Hungria",
+    "Moldávia",
+    "Polônia",
+    "Romênia",
+    "Rússia"
+  ],
+  "descricao": "Maior país inteiramente europeu, conhecido por suas terras férteis, por suas cidades históricas, por sua rica cultura e por sua luta pela soberania e independência."
+}

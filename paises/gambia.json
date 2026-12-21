@@ -1,9 +1,27 @@
 {
   "nome": "Gâmbia",
   "nome_oficial": "República da Gâmbia",
+  "bandeira": "https://flagcdn.com/w640/gm.png",
   "capital": "Banjul",
   "continente": "África",
-  "populacao": "2.7 milhões",
-  "descricao": "O menor país da África continental, a Gâmbia é uma nação estreita totalmente cercada pelo Senegal, com exceção de sua costa no Atlântico. Seu território estende-se ao longo das margens do sinuoso e vital Rio Gâmbia.",
-  "bandeira": "https://flagcdn.com/w640/gm.png"
+  "subregiao": "África Ocidental",
+  "populacao": 2422712,
+  "area_km2": 10689,
+  "moeda": "Dalasi gambiano (D · GMD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC+00:00"
+  ],
+  "codigo_telefonico": "+220",
+  "dominio_internet": ".gm",
+  "iso": "GM",
+  "iso3": "GMB",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Senegal"
+  ],
+  "descricao": "O menor país da África continental, a Gâmbia é uma nação estreita totalmente cercada pelo Senegal, com exceção de sua costa no Atlântico. Seu território estende-se ao longo das margens do sinuoso e vital Rio Gâmbia."
 }

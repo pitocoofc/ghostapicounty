@@ -1,0 +1,31 @@
+{
+  "nome": "Noruega",
+  "nome_oficial": "Reino da Noruega",
+  "bandeira": "https://flagcdn.com/w640/no.png",
+  "capital": "Oslo",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 5606944,
+  "area_km2": 386224,
+  "moeda": "Coroa norueguesa (kr · NOK)",
+  "idiomas": [
+    "norueguês (nynorsk)",
+    "norueguês (bokmål)",
+    "sami"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+47",
+  "dominio_internet": ".no",
+  "iso": "NO",
+  "iso3": "NOR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Finlândia",
+    "Rússia",
+    "Suécia"
+  ],
+  "descricao": "País nórdico conhecido por seus fiordes, pelo sol da meia-noite, pelas auroras boreais, por sua forte economia baseada em petróleo e por sua rica tradição viking."
+}

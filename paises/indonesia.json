@@ -1,0 +1,31 @@
+{
+  "nome": "Indonésia",
+  "nome_oficial": "República da Indonésia",
+  "bandeira": "https://flagcdn.com/w640/id.png",
+  "capital": "Jacarta",
+  "continente": "Ásia",
+  "subregiao": "Sudeste Asiático",
+  "populacao": 284438782,
+  "area_km2": 1904569,
+  "moeda": "Rupia indonésia (Rp · IDR)",
+  "idiomas": [
+    "indonésio"
+  ],
+  "fuso_horario": [
+    "UTC+07:00",
+    "UTC+08:00",
+    "UTC+09:00"
+  ],
+  "codigo_telefonico": "+62",
+  "dominio_internet": ".id",
+  "iso": "ID",
+  "iso3": "IDN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Malásia",
+    "Papua Nova Guiné",
+    "Timor-Leste"
+  ],
+  "descricao": "Maior país insular do mundo, formado por mais de 17 mil ilhas entre a Ásia e a Oceania, com enorme diversidade cultural, vulcões ativos, florestas tropicais e praias paradisíacas."
+}

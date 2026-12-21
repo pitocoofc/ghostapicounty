@@ -1,9 +1,31 @@
 {
   "nome": "Dinamarca",
   "nome_oficial": "Reino da Dinamarca",
+  "bandeira": "https://flagcdn.com/w640/dk.png",
   "capital": "Copenhague",
   "continente": "Europa",
-  "populacao": "5.9 milhões",
-  "descricao": "Um país nórdico na Europa Setentrional, conhecido por sua altíssima qualidade de vida, forte cultura de uso de bicicletas e por ser a terra natal dos blocos de montar LEGO e dos antigos vikings.",
-  "bandeira": "https://flagcdn.com/w640/dk.png"
+  "subregiao": "Europa do Norte",
+  "populacao": 6011488,
+  "area_km2": 43094,
+  "moeda": "Coroa dinamarquesa (kr · DKK)",
+  "idiomas": [
+    "dinamarquês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00",
+    "UTC-03:00",
+    "UTC-01:00",
+    "UTC",
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+45",
+  "dominio_internet": ".dk",
+  "iso": "DK",
+  "iso3": "DNK",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha"
+  ],
+  "descricao": "Um país nórdico na Europa Setentrional, conhecido por sua altíssima qualidade de vida, forte cultura de uso de bicicletas e por ser a terra natal dos blocos de montar LEGO e dos antigos vikings."
 }

@@ -1,0 +1,25 @@
+{
+  "nome": "São Cristóvão e Nevis",
+  "nome_oficial": "Federação de São Cristóvão e Nevis",
+  "bandeira": "https://flagcdn.com/w640/kn.png",
+  "capital": "Basseterre",
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 51320,
+  "area_km2": 261,
+  "moeda": "Dólar do Caribe Oriental ($ · XCD)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1869",
+  "dominio_internet": ".kn",
+  "iso": "KN",
+  "iso3": "KNA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Pequeno país insular do Caribe formado por duas ilhas vulcânicas, conhecido por suas praias, florestas tropicais e por seu patrimônio histórico e belezas naturais."
+}

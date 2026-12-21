@@ -1,0 +1,28 @@
+{
+  "nome": "Suécia",
+  "nome_oficial": "Reino da Suécia",
+  "bandeira": "https://flagcdn.com/w640/se.png",
+  "capital": "Estocolmo",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 10605098,
+  "area_km2": 450295,
+  "moeda": "Coroa sueca (kr · SEK)",
+  "idiomas": [
+    "sueco"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+46",
+  "dominio_internet": ".se",
+  "iso": "SE",
+  "iso3": "SWE",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Finlândia",
+    "Noruega"
+  ],
+  "descricao": "País nórdico conhecido por suas florestas, lagos, cidades modernas, design inovador, música pop e por sua forte tradição de igualdade e sustentabilidade."
+}

@@ -1,0 +1,26 @@
+{
+  "nome": "Samoa",
+  "nome_oficial": "Estado Independente de Samoa",
+  "bandeira": "https://flagcdn.com/w640/ws.png",
+  "capital": "Apia",
+  "continente": "Oceania",
+  "subregiao": "Polinésia",
+  "populacao": 205557,
+  "area_km2": 2842,
+  "moeda": "Tala samoano (T · WST)",
+  "idiomas": [
+    "inglês",
+    "samoano"
+  ],
+  "fuso_horario": [
+    "UTC+13:00"
+  ],
+  "codigo_telefonico": "+685",
+  "dominio_internet": ".ws",
+  "iso": "WS",
+  "iso3": "WSM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular da Polinésia formado por duas ilhas principais, conhecido por suas paisagens tropicais, pela cultura tradicional fa'a Samoa e pelas praias."
+}

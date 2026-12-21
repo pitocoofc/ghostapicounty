@@ -1,0 +1,35 @@
+{
+  "nome": "Tanzânia",
+  "nome_oficial": "República Unida da Tanzânia",
+  "bandeira": "https://flagcdn.com/w640/tz.png",
+  "capital": "Dodoma",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 68153004,
+  "area_km2": 947303,
+  "moeda": "Xelim tanzaniano (Sh · TZS)",
+  "idiomas": [
+    "inglês",
+    "suaíli"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+255",
+  "dominio_internet": ".tz",
+  "iso": "TZ",
+  "iso3": "TZA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Burundi",
+    "Malawi",
+    "Moçambique",
+    "Quênia",
+    "República Democrática do Congo",
+    "Ruanda",
+    "Uganda",
+    "Zâmbia"
+  ],
+  "descricao": "País da África Oriental conhecido por seus parques nacionais, pelas montanhas do Kilimanjaro, pelas praias de Zanzibar e por sua rica vida selvagem."
+}

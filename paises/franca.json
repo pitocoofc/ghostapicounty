@@ -1,8 +1,47 @@
 {
   "nome": "França",
   "nome_oficial": "República Francesa",
+  "bandeira": "https://flagcdn.com/w640/fr.png",
   "capital": "Paris",
   "continente": "Europa",
-  "populacao": "68.0 milhões",
+  "subregiao": "Europa Ocidental",
+  "populacao": 66351959,
+  "area_km2": 543908,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC-10:00",
+    "UTC-09:30",
+    "UTC-09:00",
+    "UTC-08:00",
+    "UTC-04:00",
+    "UTC-03:00",
+    "UTC+01:00",
+    "UTC+02:00",
+    "UTC+03:00",
+    "UTC+04:00",
+    "UTC+05:00",
+    "UTC+10:00",
+    "UTC+11:00",
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+33",
+  "dominio_internet": ".fr",
+  "iso": "FR",
+  "iso3": "FRA",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Andorra",
+    "Bélgica",
+    "Espanha",
+    "Itália",
+    "Luxemburgo",
+    "Mônaco",
+    "Suíça"
+  ],
   "descricao": "Localizada na Europa Ocidental, a França é um polo global de arte, alta gastronomia, moda e história. É o país mais visitado do mundo, famoso por monumentos icônicos como a Torre Eiffel, museus como o Louvre e por suas prestigiadas regiões vinícolas."
 }

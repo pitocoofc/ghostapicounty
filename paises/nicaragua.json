@@ -1,0 +1,28 @@
+{
+  "nome": "Nicarágua",
+  "nome_oficial": "República da Nicarágua",
+  "bandeira": "https://flagcdn.com/w640/ni.png",
+  "capital": "Manágua",
+  "continente": "América Central",
+  "subregiao": "América Central",
+  "populacao": 6803886,
+  "area_km2": 130373,
+  "moeda": "Córdoba nicaraguense (C$ · NIO)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00"
+  ],
+  "codigo_telefonico": "+505",
+  "dominio_internet": ".ni",
+  "iso": "NI",
+  "iso3": "NIC",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Costa Rica",
+    "Honduras"
+  ],
+  "descricao": "País da América Central conhecido por seus vulcões, lagos, florestas tropicais, cidades coloniais e praias no Caribe e no Pacífico."
+}

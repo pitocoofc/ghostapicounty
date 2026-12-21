@@ -1,9 +1,30 @@
 {
   "nome": "Guatemala",
   "nome_oficial": "República da Guatemala",
+  "bandeira": "https://flagcdn.com/w640/gt.png",
   "capital": "Cidade da Guatemala",
   "continente": "América Central",
-  "populacao": "17.9 milhões",
-  "descricao": "Situada no coração da antiga civilização Maia, a Guatemala encanta com sua rica herança indígena, imponentes vulcões ativos, plantações de café de alta qualidade e pelo impressionante sítio arqueológico de Tikal, escondido na floresta.",
-  "bandeira": "https://flagcdn.com/w640/gt.png"
+  "subregiao": "América Central",
+  "populacao": 18079810,
+  "area_km2": 108889,
+  "moeda": "Quetzal guatemalteco (Q · GTQ)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00"
+  ],
+  "codigo_telefonico": "+502",
+  "dominio_internet": ".gt",
+  "iso": "GT",
+  "iso3": "GTM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Belize",
+    "El Salvador",
+    "Honduras",
+    "México"
+  ],
+  "descricao": "Situada no coração da antiga civilização Maia, a Guatemala encanta com sua rica herança indígena, imponentes vulcões ativos, plantações de café de alta qualidade e pelo impressionante sítio arqueológico de Tikal, escondido na floresta."
 }

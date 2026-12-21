@@ -1,0 +1,35 @@
+{
+  "nome": "Reino Unido",
+  "nome_oficial": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
+  "bandeira": "https://flagcdn.com/w640/gb.png",
+  "capital": "Londres",
+  "continente": "Europa",
+  "subregiao": "Europa do Norte",
+  "populacao": 69281437,
+  "area_km2": 244376,
+  "moeda": "Libra esterlina (£ · GBP)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC-08:00",
+    "UTC-05:00",
+    "UTC-04:00",
+    "UTC-03:00",
+    "UTC-02:00",
+    "UTC",
+    "UTC+01:00",
+    "UTC+02:00",
+    "UTC+06:00"
+  ],
+  "codigo_telefonico": "+44",
+  "dominio_internet": ".uk",
+  "iso": "GB",
+  "iso3": "GBR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Irlanda"
+  ],
+  "descricao": "Ilha europeia formada por Inglaterra, Escócia, País de Gales e Irlanda do Norte, com forte influência histórica, cultural e econômica, além de Londres, uma das cidades mais importantes do mundo."
+}

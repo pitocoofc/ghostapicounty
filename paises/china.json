@@ -1,9 +1,42 @@
 {
   "nome": "China",
   "nome_oficial": "República Popular da China",
+  "bandeira": "https://flagcdn.com/w640/cn.png",
   "capital": "Pequim",
   "continente": "Ásia",
-  "populacao": "1.41 bilhão",
-  "descricao": "Uma das civilizações mais antigas e contínuas do mundo, a China é hoje uma superpotência econômica e tecnológica global. Seu território diversificado abriga a icônica Grande Muralha, metrópoles ultramodernas e paisagens montanhosas imponentes.",
-  "bandeira": "https://flagcdn.com/w640/cn.png"
+  "subregiao": "Ásia Oriental",
+  "populacao": 1408280000,
+  "area_km2": 9706961,
+  "moeda": "Yuan chinês (¥ · CNY)",
+  "idiomas": [
+    "chinês"
+  ],
+  "fuso_horario": [
+    "UTC+08:00"
+  ],
+  "codigo_telefonico": "+86",
+  "dominio_internet": ".cn",
+  "iso": "CN",
+  "iso3": "CHN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Afeganistão",
+    "Butão",
+    "Cazaquistão",
+    "Coreia do Norte",
+    "Hong Kong",
+    "Índia",
+    "Laos",
+    "Macau",
+    "Mongólia",
+    "Myanmar",
+    "Nepal",
+    "Paquistão",
+    "Quirguistão",
+    "Rússia",
+    "Tajiquistão",
+    "Vietnã"
+  ],
+  "descricao": "Uma das civilizações mais antigas e contínuas do mundo, a China é hoje uma superpotência econômica e tecnológica global. Seu território diversificado abriga a icônica Grande Muralha, metrópoles ultramodernas e paisagens montanhosas imponentes."
 }

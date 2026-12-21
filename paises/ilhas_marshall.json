@@ -1,0 +1,26 @@
+{
+  "nome": "Ilhas Marshall",
+  "nome_oficial": "República das Ilhas Marshall",
+  "bandeira": "https://flagcdn.com/w640/mh.png",
+  "capital": "Majuro",
+  "continente": "Oceania",
+  "subregiao": "Micronésia",
+  "populacao": 42418,
+  "area_km2": 181,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "inglês",
+    "marshalês"
+  ],
+  "fuso_horario": [
+    "UTC+12:00"
+  ],
+  "codigo_telefonico": "+692",
+  "dominio_internet": ".mh",
+  "iso": "MH",
+  "iso3": "MHL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular da Oceania formado por atóis e ilhas coralígenas no Pacífico, conhecido por suas paisagens marinhas e pela cultura micronésia."
+}

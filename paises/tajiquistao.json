@@ -1,0 +1,31 @@
+{
+  "nome": "Tajiquistão",
+  "nome_oficial": "República do Tajiquistão",
+  "bandeira": "https://flagcdn.com/w640/tj.png",
+  "capital": "Duxambé",
+  "continente": "Ásia",
+  "subregiao": "Ásia Central",
+  "populacao": 10499000,
+  "area_km2": 143100,
+  "moeda": "Somoni tadjique (ЅМ · TJS)",
+  "idiomas": [
+    "russo",
+    "tadjique"
+  ],
+  "fuso_horario": [
+    "UTC+05:00"
+  ],
+  "codigo_telefonico": "+992",
+  "dominio_internet": ".tj",
+  "iso": "TJ",
+  "iso3": "TJK",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Afeganistão",
+    "China",
+    "Quirguistão",
+    "Uzbequistão"
+  ],
+  "descricao": "País montanhoso da Ásia Central, conhecido por suas paisagens alpinas, pelas montanhas do Pamir e por sua rica cultura persa."
+}

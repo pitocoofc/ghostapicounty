@@ -1,9 +1,30 @@
 {
   "nome": "Albânia",
   "nome_oficial": "República da Albânia",
+  "bandeira": "https://flagcdn.com/w640/al.png",
   "capital": "Tirana",
   "continente": "Europa",
-  "populacao": "2.7 milhões",
-  "descricao": "Situada na península dos Bálcãs, a Albânia encanta com seus castelos medievais, praias paradisíacas na Riviera Albanesa e uma herança cultural que mistura influências romanas, bizantinas e otomanas.",
-  "bandeira": "https://flagcdn.com/w640/al.png"
-  }
+  "subregiao": "Sudeste Europeu",
+  "populacao": 2363314,
+  "area_km2": 28748,
+  "moeda": "Lek albanês (L · ALL)",
+  "idiomas": [
+    "albanês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+355",
+  "dominio_internet": ".al",
+  "iso": "AL",
+  "iso3": "ALB",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Grécia",
+    "Kosovo",
+    "Macedônia do Norte",
+    "Montenegro"
+  ],
+  "descricao": "Situada na península dos Bálcãs, a Albânia encanta com seus castelos medievais, praias paradisíacas na Riviera Albanesa e uma herança cultural que mistura influências romanas, bizantinas e otomanas."
+}

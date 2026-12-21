@@ -1,0 +1,38 @@
+{
+  "nome": "Namíbia",
+  "nome_oficial": "República da Namíbia",
+  "bandeira": "https://flagcdn.com/w640/na.png",
+  "capital": "Windhoek",
+  "continente": "África",
+  "subregiao": "África Austral",
+  "populacao": 3022401,
+  "area_km2": 825615,
+  "moeda": "Dólar namibiano ($ · NAD) / Rand sul-africano (R · ZAR)",
+  "idiomas": [
+    "africâner",
+    "alemão",
+    "inglês",
+    "herero",
+    "nama (khoekhoe)",
+    "kwangali",
+    "lozi",
+    "dongo",
+    "tswana"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+264",
+  "dominio_internet": ".na",
+  "iso": "NA",
+  "iso3": "NAM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "África do Sul",
+    "Angola",
+    "Botsuana",
+    "Zâmbia"
+  ],
+  "descricao": "País do sudoeste da África conhecido por suas dunas gigantes no deserto do Namibe, pelo parque Etosha, por suas paisagens áridas e pela grande variedade de vida selvagem."
+}

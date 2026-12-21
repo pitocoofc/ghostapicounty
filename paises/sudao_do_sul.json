@@ -1,0 +1,32 @@
+{
+  "nome": "Sudão do Sul",
+  "nome_oficial": "República do Sudão do Sul",
+  "bandeira": "https://flagcdn.com/w640/ss.png",
+  "capital": "Juba",
+  "continente": "África",
+  "subregiao": "África Central",
+  "populacao": 15786898,
+  "area_km2": 619745,
+  "moeda": "Libra sul-sudanesa (£ · SSP)",
+  "idiomas": [
+    "inglês"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+211",
+  "dominio_internet": ".ss",
+  "iso": "SS",
+  "iso3": "SSD",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Etiópia",
+    "Quênia",
+    "República Centro-Africana",
+    "República Democrática do Congo",
+    "Sudão",
+    "Uganda"
+  ],
+  "descricao": "País sem litoral da África Oriental, o mais novo país do mundo, independente em 2011, conhecido por sua diversidade étnica, seus pântanos e riqueza em recursos naturais."
+}

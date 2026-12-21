@@ -1,0 +1,30 @@
+{
+  "nome": "Somália",
+  "nome_oficial": "República Federal da Somália",
+  "bandeira": "https://flagcdn.com/w640/so.png",
+  "capital": "Mogadíscio",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 19655000,
+  "area_km2": 637657,
+  "moeda": "Xelim somali (Sh · SOS)",
+  "idiomas": [
+    "árabe",
+    "somali"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+252",
+  "dominio_internet": ".so",
+  "iso": "SO",
+  "iso3": "SOM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Djibuti",
+    "Etiópia",
+    "Quênia"
+  ],
+  "descricao": "País do Chifre da África, com a maior costa do continente, banhado pelo oceano Índico, conhecido por sua história comercial e por sua cultura nômade e pastoreira."
+}

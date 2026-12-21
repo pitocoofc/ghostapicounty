@@ -1,8 +1,30 @@
 {
   "nome": "Finlândia",
   "nome_oficial": "República da Finlândia",
+  "bandeira": "https://flagcdn.com/w640/fi.png",
   "capital": "Helsinque",
   "continente": "Europa",
-  "populacao": "5.5 milhões",
+  "subregiao": "Europa do Norte",
+  "populacao": 5650325,
+  "area_km2": 338455,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "finlandês",
+    "sueco"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+358",
+  "dominio_internet": ".fi",
+  "iso": "FI",
+  "iso3": "FIN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Noruega",
+    "Rússia",
+    "Suécia"
+  ],
   "descricao": "Um país nórdico conhecido por ter um dos melhores sistemas de educação do mundo, florestas vastas e milhares de lagos cristalinos. É frequentemente eleita a nação mais feliz do planeta e é a terra natal oficial do Papai Noel na Lapônia."
 }

@@ -1,9 +1,32 @@
 {
   "nome": "Guiné",
   "nome_oficial": "República da Guiné",
+  "bandeira": "https://flagcdn.com/w640/gn.png",
   "capital": "Conacri",
   "continente": "África",
-  "populacao": "13.8 milhões",
-  "descricao": "Frequentemente chamada de Guiné-Conacri, esta nação da África Ocidental possui imensas reservas naturais, sendo uma das maiores detentoras de bauxita do mundo. É o local onde nascem grandes rios africanos, como o Rio Níger.",
-  "bandeira": "https://flagcdn.com/w640/gn.png"
+  "subregiao": "África Ocidental",
+  "populacao": 14363931,
+  "area_km2": 245857,
+  "moeda": "Franco guineano (Fr · GNF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+224",
+  "dominio_internet": ".gn",
+  "iso": "GN",
+  "iso3": "GIN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Costa do Marfim",
+    "Guiné-Bissau",
+    "Libéria",
+    "Mali",
+    "Senegal",
+    "Serra Leoa"
+  ],
+  "descricao": "Frequentemente chamada de Guiné-Conacri, esta nação da África Ocidental possui imensas reservas naturais, sendo uma das maiores detentoras de bauxita do mundo. É o local onde nascem grandes rios africanos, como o Rio Níger."
 }

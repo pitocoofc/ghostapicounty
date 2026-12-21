@@ -1,0 +1,27 @@
+{
+  "nome": "Mônaco",
+  "nome_oficial": "Principado do Mónaco",
+  "bandeira": "https://flagcdn.com/w640/mc.png",
+  "capital": "Mônaco",
+  "continente": "Europa",
+  "subregiao": "Europa Ocidental",
+  "populacao": 38423,
+  "area_km2": 2.02,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+377",
+  "dominio_internet": ".mc",
+  "iso": "MC",
+  "iso3": "MCO",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "França"
+  ],
+  "descricao": "Cidade-estado na costa do Mediterrâneo, famosa por seu cassino, pelo Grande Prêmio de Fórmula 1, pelos iates e por ser um dos territórios mais ricos do mundo."
+}

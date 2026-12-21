@@ -1,0 +1,31 @@
+{
+  "nome": "Nova Zelândia",
+  "nome_oficial": "Nova Zelândia",
+  "bandeira": "https://flagcdn.com/w640/nz.png",
+  "capital": "Wellington",
+  "continente": "Oceania",
+  "subregiao": "Austrália e Nova Zelândia",
+  "populacao": 5324700,
+  "area_km2": 268838,
+  "moeda": "Dólar neozelandês ($ · NZD)",
+  "idiomas": [
+    "inglês",
+    "maori",
+    "língua de sinais neozelandesa"
+  ],
+  "fuso_horario": [
+    "UTC-11:00",
+    "UTC-10:00",
+    "UTC+12:00",
+    "UTC+12:45",
+    "UTC+13:00"
+  ],
+  "codigo_telefonico": "+64",
+  "dominio_internet": ".nz",
+  "iso": "NZ",
+  "iso3": "NZL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular do Pacífico conhecido por suas paisagens impressionantes, montanhas, lagos, vulcões e pela cultura Maori, além de sua forte indústria de turismo e cinema."
+}

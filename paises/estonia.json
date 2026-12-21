@@ -1,9 +1,28 @@
 {
   "nome": "Estônia",
   "nome_oficial": "República da Estônia",
-  "capital": " Tallinn",
+  "bandeira": "https://flagcdn.com/w640/ee.png",
+  "capital": "Tallinn",
   "continente": "Europa",
-  "populacao": "1.3 milhão",
-  "descricao": "Banhada pelo Mar Báltico, a Estônia é considerada uma das sociedades digitais mais avançadas do mundo, tendo digitalizado praticamente todos os serviços públicos. Seu visual contrasta metrópoles tecnológicas com uma Cidade Velha medieval impecavelmente preservada.",
-  "bandeira": "https://flagcdn.com/w640/ee.png"
+  "subregiao": "Europa do Norte",
+  "populacao": 1369995,
+  "area_km2": 45227,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "estoniano"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+372",
+  "dominio_internet": ".ee",
+  "iso": "EE",
+  "iso3": "EST",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Letônia",
+    "Rússia"
+  ],
+  "descricao": "Banhada pelo Mar Báltico, a Estônia é considerada uma das sociedades digitais mais avançadas do mundo, tendo digitalizado praticamente todos os serviços públicos. Seu visual contrasta metrópoles tecnológicas com uma Cidade Velha medieval impecavelmente preservada."
 }

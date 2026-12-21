@@ -1,9 +1,32 @@
 {
   "nome": "Etiópia",
   "nome_oficial": "República Federal Democrática da Etiópia",
+  "bandeira": "https://flagcdn.com/w640/et.png",
   "capital": "Adis Abeba",
   "continente": "África",
-  "populacao": "123.4 milhões",
-  "descricao": "Um dos países mais antigos do mundo e uma das poucas nações africanas que nunca foram colonizadas. Localizada no Chifre da África, é historicamente reconhecida como o local de origem do grão de café e possui uma riquíssima herança arqueológica e religiosa.",
-  "bandeira": "https://flagcdn.com/w640/et.png"
+  "subregiao": "África Oriental",
+  "populacao": 111652998,
+  "area_km2": 1104300,
+  "moeda": "Birr etíope (Br · ETB)",
+  "idiomas": [
+    "amárico"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+251",
+  "dominio_internet": ".et",
+  "iso": "ET",
+  "iso3": "ETH",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Djibuti",
+    "Eritreia",
+    "Quênia",
+    "Somália",
+    "Sudão",
+    "Sudão do Sul"
+  ],
+  "descricao": "Um dos países mais antigos do mundo e uma das poucas nações africanas que nunca foram colonizadas. Localizada no Chifre da África, é historicamente reconhecida como o local de origem do grão de café e possui uma riquíssima herança arqueológica e religiosa."
 }

@@ -1,0 +1,32 @@
+{
+  "nome": "Ruanda",
+  "nome_oficial": "República do Ruanda",
+  "bandeira": "https://flagcdn.com/w640/rw.png",
+  "capital": "Kigali",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 14104969,
+  "area_km2": 26338,
+  "moeda": "Franco ruandês (Fr · RWF)",
+  "idiomas": [
+    "inglês",
+    "francês",
+    "quiniaruanda"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+250",
+  "dominio_internet": ".rw",
+  "iso": "RW",
+  "iso3": "RWA",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Burundi",
+    "República Democrática do Congo",
+    "Tanzânia",
+    "Uganda"
+  ],
+  "descricao": "Pequeno país da África Oriental conhecido por suas colinas verdes, pela recuperação após o genocídio de 1994 e por ser um dos países mais limpos e organizados da África."
+}

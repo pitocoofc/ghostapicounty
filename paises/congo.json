@@ -1,9 +1,33 @@
 {
   "nome": "Congo",
   "nome_oficial": "República do Congo",
+  "bandeira": "https://flagcdn.com/w640/cg.png",
   "capital": "Brazzaville",
   "continente": "África",
-  "populacao": "5.9 milhões",
-  "descricao": "Situado na África Central, o país é coberto em grande parte por densas florestas tropicais que integram a Bacia do Congo, a segunda maior floresta tropical do mundo. É margeado pelo imponente e caudaloso Rio Congo.",
-  "bandeira": "https://flagcdn.com/w640/cg.png"
+  "subregiao": "África Central",
+  "populacao": 6142180,
+  "area_km2": 342000,
+  "moeda": "Franco CFA de BEAC (Fr · XAF)",
+  "idiomas": [
+    "francês",
+    "congolês",
+    "lingala"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+242",
+  "dominio_internet": ".cg",
+  "iso": "CG",
+  "iso3": "COG",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Angola",
+    "Camarões",
+    "Gabão",
+    "República Centro-Africana",
+    "República Democrática do Congo"
+  ],
+  "descricao": "Situado na África Central, o país é coberto em grande parte por densas florestas tropicais que integram a Bacia do Congo, a segunda maior floresta tropical do mundo. É margeado pelo imponente e caudaloso Rio Congo."
 }

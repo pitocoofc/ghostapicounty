@@ -1,9 +1,33 @@
 {
   "nome": "Canadá",
   "nome_oficial": "Canadá",
+  "bandeira": "https://flagcdn.com/w640/ca.png",
   "capital": "Ottawa",
   "continente": "América do Norte",
-  "populacao": "38.9 milhões",
-  "descricao": "O segundo maior país do mundo em área territorial. É mundialmente famoso por suas paisagens naturais deslumbrantes que incluem montanhas rochosas, lagos cristalinos, florestas de pinheiros e a icônica folha de bordo.",
-  "bandeira": "https://flagcdn.com/w640/ca.png"
+  "subregiao": "América do Norte",
+  "populacao": 41651653,
+  "area_km2": 9984670,
+  "moeda": "Dólar canadense ($ · CAD)",
+  "idiomas": [
+    "inglês",
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC-08:00",
+    "UTC-07:00",
+    "UTC-06:00",
+    "UTC-05:00",
+    "UTC-04:00",
+    "UTC-03:30"
+  ],
+  "codigo_telefonico": "+1",
+  "dominio_internet": ".ca",
+  "iso": "CA",
+  "iso3": "CAN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Estados Unidos"
+  ],
+  "descricao": "O segundo maior país do mundo em área territorial. É mundialmente famoso por suas paisagens naturais deslumbrantes que incluem montanhas rochosas, lagos cristalinos, florestas de pinheiros e a icônica folha de bordo."
 }

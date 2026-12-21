@@ -1,0 +1,32 @@
+{
+  "nome": "Quênia",
+  "nome_oficial": "República do Quénia",
+  "bandeira": "https://flagcdn.com/w640/ke.png",
+  "capital": "Nairóbi",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 53330978,
+  "area_km2": 580367,
+  "moeda": "Xelim queniano (Sh · KES)",
+  "idiomas": [
+    "inglês",
+    "suaíli"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+254",
+  "dominio_internet": ".ke",
+  "iso": "KE",
+  "iso3": "KEN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Etiópia",
+    "Somália",
+    "Sudão do Sul",
+    "Tanzânia",
+    "Uganda"
+  ],
+  "descricao": "País da África Oriental famoso por suas savanas, pelas grandes migrações de animais e por ser o berço do atletismo de longa distância, além de sua costa no oceano Índico."
+}

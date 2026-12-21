@@ -1,9 +1,31 @@
 {
   "nome": "Eritreia",
   "nome_oficial": "Estado da Eritreia",
+  "bandeira": "https://flagcdn.com/w640/er.png",
   "capital": "Asmara",
   "continente": "África",
-  "populacao": "3.6 milhões",
-  "descricao": "Localizada no Chifre da África, ao longo da costa do Mar Vermelho, possui uma rica história de rotas comerciais antigas. Sua capital é famosa mundialmente por preservar uma das arquiteturas modernistas italianas mais intactas do mundo.",
-  "bandeira": "https://flagcdn.com/w640/er.png"
+  "subregiao": "África Oriental",
+  "populacao": 3607000,
+  "area_km2": 117600,
+  "moeda": "Nakfa da Eritreia (Nfk · ERN)",
+  "idiomas": [
+    "árabe",
+    "inglês",
+    "tigrínia"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+291",
+  "dominio_internet": ".er",
+  "iso": "ER",
+  "iso3": "ERI",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Djibuti",
+    "Etiópia",
+    "Sudão"
+  ],
+  "descricao": "Localizada no Chifre da África, ao longo da costa do Mar Vermelho, possui uma rica história de rotas comerciais antigas. Sua capital é famosa mundialmente por preservar uma das arquiteturas modernistas italianas mais intactas do mundo."
 }

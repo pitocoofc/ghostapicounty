@@ -1,0 +1,29 @@
+{
+  "nome": "Honduras",
+  "nome_oficial": "República de Honduras",
+  "bandeira": "https://flagcdn.com/w640/hn.png",
+  "capital": "Tegucigalpa",
+  "continente": "América Central",
+  "subregiao": "América Central",
+  "populacao": 9892632,
+  "area_km2": 112492,
+  "moeda": "Lempira hondurenha (L · HNL)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00"
+  ],
+  "codigo_telefonico": "+504",
+  "dominio_internet": ".hn",
+  "iso": "HN",
+  "iso3": "HND",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "El Salvador",
+    "Guatemala",
+    "Nicarágua"
+  ],
+  "descricao": "País da América Central conhecido por suas praias no Caribe, pelas ruínas maias de Copán, por sua rica biodiversidade e pela produção de café."
+}

@@ -1,9 +1,33 @@
 {
   "nome": "Cazaquistão",
   "nome_oficial": "República do Cazaquistão",
+  "bandeira": "https://flagcdn.com/w640/kz.png",
   "capital": "Astana",
-  "continente": "Ásia / Europa",
-  "populacao": "19.6 milhões",
-  "descricao": "O maior país sem costa marítima do mundo, estendendo-se da Europa Central à Ásia Oriental. É marcado por suas vastas estepes desérticas, imensa riqueza em recursos naturais e por abrigar a maior base de lançamentos espaciais do planeta, o Cosmódromo de Baikonur.",
-  "bandeira": "https://flagcdn.com/w640/kz.png"
+  "continente": "Ásia",
+  "subregiao": "Ásia Central",
+  "populacao": 20426568,
+  "area_km2": 2724900,
+  "moeda": "Tenge cazaque (₸ · KZT)",
+  "idiomas": [
+    "cazaque",
+    "russo"
+  ],
+  "fuso_horario": [
+    "UTC+05:00",
+    "UTC+06:00"
+  ],
+  "codigo_telefonico": "+7",
+  "dominio_internet": ".kz",
+  "iso": "KZ",
+  "iso3": "KAZ",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "China",
+    "Quirguistão",
+    "Rússia",
+    "Turcomenistão",
+    "Uzbequistão"
+  ],
+  "descricao": "O maior país sem costa marítima do mundo, estendendo-se da Europa Central à Ásia Oriental. É marcado por suas vastas estepes desérticas, imensa riqueza em recursos naturais e por abrigar a maior base de lançamentos espaciais do planeta, o Cosmódromo de Baikonur."
 }

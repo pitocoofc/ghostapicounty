@@ -1,0 +1,26 @@
+{
+  "nome": "Malta",
+  "nome_oficial": "República de Malta",
+  "bandeira": "https://flagcdn.com/w640/mt.png",
+  "capital": "Valeta",
+  "continente": "Europa",
+  "subregiao": "Europa Meridional",
+  "populacao": 574250,
+  "area_km2": 316,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "inglês",
+    "maltês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+356",
+  "dominio_internet": ".mt",
+  "iso": "MT",
+  "iso3": "MLT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "Pequeno arquipélago mediterrâneo entre a Europa e a África, conhecido por suas cidades históricas com fortificações, templos megalíticos e praias."
+}

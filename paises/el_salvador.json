@@ -1,9 +1,28 @@
 {
   "nome": "El Salvador",
   "nome_oficial": "República de El Salvador",
+  "bandeira": "https://flagcdn.com/w640/sv.png",
   "capital": "San Salvador",
   "continente": "América Central",
-  "populacao": "6.3 milhões",
-  "descricao": "O menor país da América Central em extensão territorial, conhecido carinhosamente como a 'Terra dos Vulcões' devido à sua geografia repleta de crateras. Destaca-se por suas praias de surfe e por políticas econômicas pioneiras no cenário digital.",
-  "bandeira": "https://flagcdn.com/w640/sv.png"
+  "subregiao": "América Central",
+  "populacao": 6029976,
+  "area_km2": 21041,
+  "moeda": "Dólar americano ($ · USD)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-06:00"
+  ],
+  "codigo_telefonico": "+503",
+  "dominio_internet": ".sv",
+  "iso": "SV",
+  "iso3": "SLV",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Guatemala",
+    "Honduras"
+  ],
+  "descricao": "O menor país da América Central em extensão territorial, conhecido carinhosamente como a 'Terra dos Vulcões' devido à sua geografia repleta de crateras. Destaca-se por suas praias de surfe e por políticas econômicas pioneiras no cenário digital."
 }

@@ -1,9 +1,27 @@
 {
   "nome": "Catar",
   "nome_oficial": "Estado do Catar",
+  "bandeira": "https://flagcdn.com/w640/qa.png",
   "capital": "Doha",
-  "continente": "Ásia (Oriente Médio)",
-  "populacao": "2.7 milhões",
-  "descricao": "Uma península desértica localizada no Golfo Pérsico, que se transformou em uma das nações mais ricas do mundo devido às imensas reservas de gás natural, combinando arquitetura futurista arrojada com heranças tradicionais árabes.",
-  "bandeira": "https://flagcdn.com/w640/qa.png"
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 3173024,
+  "area_km2": 11586,
+  "moeda": "Rial catariano (ر.ق · QAR)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+03:00"
+  ],
+  "codigo_telefonico": "+974",
+  "dominio_internet": ".qa",
+  "iso": "QA",
+  "iso3": "QAT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Arábia Saudita"
+  ],
+  "descricao": "Uma península desértica localizada no Golfo Pérsico, que se transformou em uma das nações mais ricas do mundo devido às imensas reservas de gás natural, combinando arquitetura futurista arrojada com heranças tradicionais árabes."
 }

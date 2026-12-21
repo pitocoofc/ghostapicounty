@@ -1,9 +1,28 @@
 {
   "nome": "Butão",
   "nome_oficial": "Reino do Butão",
+  "bandeira": "https://flagcdn.com/w640/bt.png",
   "capital": "Thimphu",
   "continente": "Ásia",
-  "populacao": "782 mil",
-  "descricao": "Aninhado na cordilheira do Himalaia, o Butão é um reino budista isolado e famoso por criar o índice de 'Felicidade Interna Bruta' e por suas paisagens com mosteiros sagrados cravados em penhascos.",
-  "bandeira": "https://flagcdn.com/w640/bt.png"
+  "subregiao": "Ásia Meridional",
+  "populacao": 784043,
+  "area_km2": 38394,
+  "moeda": "Ngultrum butanês (Nu. · BTN) / Rupia indiana (₹ · INR)",
+  "idiomas": [
+    "dzonga"
+  ],
+  "fuso_horario": [
+    "UTC+06:00"
+  ],
+  "codigo_telefonico": "+975",
+  "dominio_internet": ".bt",
+  "iso": "BT",
+  "iso3": "BTN",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "China",
+    "Índia"
+  ],
+  "descricao": "Aninhado na cordilheira do Himalaia, o Butão é um reino budista isolado e famoso por criar o índice de 'Felicidade Interna Bruta' e por suas paisagens com mosteiros sagrados cravados em penhascos."
 }

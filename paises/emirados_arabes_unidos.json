@@ -1,9 +1,28 @@
 {
   "nome": "Emirados Árabes Unidos",
   "nome_oficial": "Emirados Árabes Unidos",
+  "bandeira": "https://flagcdn.com/w640/ae.png",
   "capital": "Abu Dhabi",
-  "continente": "Ásia (Oriente Médio)",
-  "populacao": "9.4 milhões",
-  "descricao": "Uma federação de sete emirados localizada na península arábica. O país transformou sua economia desértica em um polo global de luxo, inovação e turismo, abrigando o Burj Khalifa (o prédio mais alto do mundo) em Dubai.",
-  "bandeira": "https://flagcdn.com/w640/ae.png"
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 11294243,
+  "area_km2": 83600,
+  "moeda": "Dirham dos Emirados Árabes Unidos (د.إ · AED)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+04:00"
+  ],
+  "codigo_telefonico": "+971",
+  "dominio_internet": ".ae",
+  "iso": "AE",
+  "iso3": "ARE",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Arábia Saudita",
+    "Omã"
+  ],
+  "descricao": "Uma federação de sete emirados localizada na península arábica. O país transformou sua economia desértica em um polo global de luxo, inovação e turismo, abrigando o Burj Khalifa (o prédio mais alto do mundo) em Dubai."
 }

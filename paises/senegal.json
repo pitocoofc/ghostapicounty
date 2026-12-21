@@ -1,0 +1,31 @@
+{
+  "nome": "Senegal",
+  "nome_oficial": "República do Senegal",
+  "bandeira": "https://flagcdn.com/w640/sn.png",
+  "capital": "Dacar",
+  "continente": "África",
+  "subregiao": "África Ocidental",
+  "populacao": 18593258,
+  "area_km2": 196722,
+  "moeda": "Franco CFA de BCEAO (Fr · XOF)",
+  "idiomas": [
+    "francês"
+  ],
+  "fuso_horario": [
+    "UTC"
+  ],
+  "codigo_telefonico": "+221",
+  "dominio_internet": ".sn",
+  "iso": "SN",
+  "iso3": "SEN",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Gâmbia",
+    "Guiné",
+    "Guiné-Bissau",
+    "Mali",
+    "Mauritânia"
+  ],
+  "descricao": "País da África Ocidental conhecido por sua história, pela ilha de Gorée, por sua música e cultura vibrante, pelas paisagens do Sahel e por sua hospitalidade."
+}

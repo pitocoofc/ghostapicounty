@@ -1,0 +1,28 @@
+{
+  "nome": "Vaticano",
+  "nome_oficial": "Estado da Cidade do Vaticano",
+  "bandeira": "https://flagcdn.com/w640/va.png",
+  "capital": "Cidade do Vaticano",
+  "continente": "Europa",
+  "subregiao": "Europa Meridional",
+  "populacao": 882,
+  "area_km2": 0.49,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "italiano",
+    "latim"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+379",
+  "dominio_internet": ".va",
+  "iso": "VA",
+  "iso3": "VAT",
+  "sem_litoral": true,
+  "membro_onu": false,
+  "paises_vizinhos": [
+    "Itália"
+  ],
+  "descricao": "Menor estado soberano do mundo, sede da Igreja Católica e residência do Papa, conhecido pela Basílica de São Pedro, pelos Museus Vaticanos e por seu enorme valor histórico e artístico."
+}

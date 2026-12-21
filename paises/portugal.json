@@ -1,0 +1,28 @@
+{
+  "nome": "Portugal",
+  "nome_oficial": "República Portuguesa",
+  "bandeira": "https://flagcdn.com/w640/pt.png",
+  "capital": "Lisboa",
+  "continente": "Europa",
+  "subregiao": "Europa Meridional",
+  "populacao": 10749635,
+  "area_km2": 92090,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "português"
+  ],
+  "fuso_horario": [
+    "UTC-01:00",
+    "UTC"
+  ],
+  "codigo_telefonico": "+351",
+  "dominio_internet": ".pt",
+  "iso": "PT",
+  "iso3": "PRT",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Espanha"
+  ],
+  "descricao": "País do sudoeste da Europa, berço dos navegadores que expandiram o mundo conhecido, conhecido por suas cidades históricas, pelo fado, pela culinária e por suas belas praias e vinhos."
+}

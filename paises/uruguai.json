@@ -1,0 +1,28 @@
+{
+  "nome": "Uruguai",
+  "nome_oficial": "República Oriental do Uruguai",
+  "bandeira": "https://flagcdn.com/w640/uy.png",
+  "capital": "Montevidéu",
+  "continente": "América do Sul",
+  "subregiao": "América do Sul",
+  "populacao": 3499451,
+  "area_km2": 181034,
+  "moeda": "Peso uruguaio ($ · UYU)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-03:00"
+  ],
+  "codigo_telefonico": "+598",
+  "dominio_internet": ".uy",
+  "iso": "UY",
+  "iso3": "URY",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Argentina",
+    "Brasil"
+  ],
+  "descricao": "País da América do Sul conhecido por suas praias no Atlântico, por sua forte tradição democrática, pela pecuária, pelo futebol e por sua qualidade de vida."
+}

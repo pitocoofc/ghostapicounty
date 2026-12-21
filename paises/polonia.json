@@ -1,0 +1,33 @@
+{
+  "nome": "Polônia",
+  "nome_oficial": "República da Polónia",
+  "bandeira": "https://flagcdn.com/w640/pl.png",
+  "capital": "Varsóvia",
+  "continente": "Europa",
+  "subregiao": "Europa Central",
+  "populacao": 37392000,
+  "area_km2": 312679,
+  "moeda": "Zloty polonês (zł · PLN)",
+  "idiomas": [
+    "polonês"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+48",
+  "dominio_internet": ".pl",
+  "iso": "PL",
+  "iso3": "POL",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Bielorrússia",
+    "Eslováquia",
+    "Lituânia",
+    "Rússia",
+    "Tchéquia",
+    "Ucrânia"
+  ],
+  "descricao": "País da Europa Central conhecido por suas cidades históricas, como Cracóvia e Varsóvia, por sua rica cultura, pelo compositor Chopin e por sua culinária e tradições medievais."
+}

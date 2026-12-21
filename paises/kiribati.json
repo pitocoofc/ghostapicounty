@@ -1,0 +1,28 @@
+{
+  "nome": "Kiribati",
+  "nome_oficial": "República do Kiribati",
+  "bandeira": "https://flagcdn.com/w640/ki.png",
+  "capital": "Tarawa do Sul",
+  "continente": "Oceania",
+  "subregiao": "Micronésia",
+  "populacao": 120740,
+  "area_km2": 811,
+  "moeda": "Dólar australiano ($ · AUD) / Dólar de Kiribati ($ · KID)",
+  "idiomas": [
+    "inglês",
+    "gilbertês"
+  ],
+  "fuso_horario": [
+    "UTC+12:00",
+    "UTC+13:00",
+    "UTC+14:00"
+  ],
+  "codigo_telefonico": "+686",
+  "dominio_internet": ".ki",
+  "iso": "KI",
+  "iso3": "KIR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [],
+  "descricao": "País insular do Pacífico formado por 33 atóis e uma ilha vulcânica, com cultura polinésia e micronésia e paisagens de águas cristalinas; é especialmente vulnerável à elevação do nível do mar."
+}

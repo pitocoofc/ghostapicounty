@@ -1,0 +1,29 @@
+{
+  "nome": "Palestina",
+  "nome_oficial": "Estado da Palestina",
+  "bandeira": "https://flagcdn.com/w640/ps.png",
+  "capital": "Ramalá",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 5483450,
+  "area_km2": 6220,
+  "moeda": "Libra egípcia (E£ · EGP) / Novo shekel israelense (₪ · ILS) / Dinar jordaniano (JD · JOD)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+970",
+  "dominio_internet": ".ps",
+  "iso": "PS",
+  "iso3": "PSE",
+  "sem_litoral": false,
+  "membro_onu": false,
+  "paises_vizinhos": [
+    "Egito",
+    "Israel",
+    "Jordânia"
+  ],
+  "descricao": "Território do Oriente Médio formado pela Cisjordânia e pela Faixa de Gaza, com forte significado histórico e religioso e uma população marcada por uma longa história de conflitos e resistência."
+}

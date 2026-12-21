@@ -1,9 +1,34 @@
 {
   "nome": "Áustria",
   "nome_oficial": "República da Áustria",
+  "bandeira": "https://flagcdn.com/w640/at.png",
   "capital": "Viena",
   "continente": "Europa",
-  "populacao": "9.0 milhões",
-  "descricao": "Situada no coração dos Alpes europeus, a Áustria é famosa por sua riquíssima herança de música clássica (terra de Mozart), castelos imperiais e vilas montanhosas saídas de contos de fadas.",
-  "bandeira": "https://flagcdn.com/w640/at.png"
+  "subregiao": "Europa Central",
+  "populacao": 9200931,
+  "area_km2": 83871,
+  "moeda": "Euro (€ · EUR)",
+  "idiomas": [
+    "alemão"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+43",
+  "dominio_internet": ".at",
+  "iso": "AT",
+  "iso3": "AUT",
+  "sem_litoral": true,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Alemanha",
+    "Eslováquia",
+    "Eslovênia",
+    "Hungria",
+    "Itália",
+    "Liechtenstein",
+    "Suíça",
+    "Tchéquia"
+  ],
+  "descricao": "Situada no coração dos Alpes europeus, a Áustria é famosa por sua riquíssima herança de música clássica (terra de Mozart), castelos imperiais e vilas montanhosas saídas de contos de fadas."
 }

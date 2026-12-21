@@ -1,0 +1,32 @@
+{
+  "nome": "Moçambique",
+  "nome_oficial": "República de Moçambique",
+  "bandeira": "https://flagcdn.com/w640/mz.png",
+  "capital": "Maputo",
+  "continente": "África",
+  "subregiao": "África Oriental",
+  "populacao": 34090466,
+  "area_km2": 801590,
+  "moeda": "Metical moçambicano (MT · MZN)",
+  "idiomas": [
+    "português"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+258",
+  "dominio_internet": ".mz",
+  "iso": "MZ",
+  "iso3": "MOZ",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "África do Sul",
+    "Essuatíni",
+    "Malawi",
+    "Tanzânia",
+    "Zâmbia",
+    "Zimbabwe"
+  ],
+  "descricao": "País da África Oriental banhado pelo oceano Índico, conhecido por suas praias, florestas, vida selvagem e pela influência cultural portuguesa e africana."
+}

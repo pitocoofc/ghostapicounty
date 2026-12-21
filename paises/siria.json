@@ -1,0 +1,31 @@
+{
+  "nome": "Síria",
+  "nome_oficial": "República Árabe Síria",
+  "bandeira": "https://flagcdn.com/w640/sy.png",
+  "capital": "Damasco",
+  "continente": "Ásia",
+  "subregiao": "Ásia Ocidental",
+  "populacao": 25620000,
+  "area_km2": 185180,
+  "moeda": "Libra síria (£ · SYP)",
+  "idiomas": [
+    "árabe"
+  ],
+  "fuso_horario": [
+    "UTC+02:00"
+  ],
+  "codigo_telefonico": "+963",
+  "dominio_internet": ".sy",
+  "iso": "SY",
+  "iso3": "SYR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Iraque",
+    "Israel",
+    "Jordânia",
+    "Líbano",
+    "Turquia"
+  ],
+  "descricao": "País do Oriente Médio conhecido por suas cidades históricas como Damasco e Alepo, por sua rica herança cultural e por sua localização estratégica na região."
+}

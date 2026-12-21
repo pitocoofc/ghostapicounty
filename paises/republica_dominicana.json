@@ -1,9 +1,27 @@
 {
   "nome": "República Dominicana",
   "nome_oficial": "República Dominicana",
+  "bandeira": "https://flagcdn.com/w640/do.png",
   "capital": "Santo Domingo",
-  "continente": "América Central (Caribe)",
-  "populacao": "11.3 milhões",
-  "descricao": "Compartilhando a ilha de Hispaniola com o Haiti, é um dos destinos mais visitados do Caribe devido às suas praias paradisíacas de Punta Cana, resorts de luxo e por ser o berço do ritmo musical merengue.",
-  "bandeira": "https://flagcdn.com/w640/do.png"
+  "continente": "Caribe",
+  "subregiao": "Caribe",
+  "populacao": 10771504,
+  "area_km2": 48671,
+  "moeda": "Peso dominicano ($ · DOP)",
+  "idiomas": [
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC-04:00"
+  ],
+  "codigo_telefonico": "+1",
+  "dominio_internet": ".do",
+  "iso": "DO",
+  "iso3": "DOM",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Haiti"
+  ],
+  "descricao": "Compartilhando a ilha de Hispaniola com o Haiti, é um dos destinos mais visitados do Caribe devido às suas praias paradisíacas de Punta Cana, resorts de luxo e por ser o berço do ritmo musical merengue."
 }

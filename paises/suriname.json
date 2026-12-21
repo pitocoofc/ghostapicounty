@@ -1,0 +1,29 @@
+{
+  "nome": "Suriname",
+  "nome_oficial": "República do Suriname",
+  "bandeira": "https://flagcdn.com/w640/sr.png",
+  "capital": "Paramaribo",
+  "continente": "América do Sul",
+  "subregiao": "América do Sul",
+  "populacao": 616500,
+  "area_km2": 163820,
+  "moeda": "Dólar surinamês ($ · SRD)",
+  "idiomas": [
+    "holandês"
+  ],
+  "fuso_horario": [
+    "UTC-03:00"
+  ],
+  "codigo_telefonico": "+597",
+  "dominio_internet": ".sr",
+  "iso": "SR",
+  "iso3": "SUR",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Brasil",
+    "Guiana",
+    "Guiana Francesa"
+  ],
+  "descricao": "País da América do Sul conhecido por suas florestas tropicais preservadas, por sua diversidade cultural e por sua herança holandesa."
+}

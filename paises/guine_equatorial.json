@@ -1,0 +1,30 @@
+{
+  "nome": "Guiné Equatorial",
+  "nome_oficial": "República da Guiné Equatorial",
+  "bandeira": "https://flagcdn.com/w640/gq.png",
+  "capital": "Cidade da Paz",
+  "continente": "África",
+  "subregiao": "África Central",
+  "populacao": 1668768,
+  "area_km2": 28051,
+  "moeda": "Franco CFA de BEAC (Fr · XAF)",
+  "idiomas": [
+    "francês",
+    "português",
+    "espanhol"
+  ],
+  "fuso_horario": [
+    "UTC+01:00"
+  ],
+  "codigo_telefonico": "+240",
+  "dominio_internet": ".gq",
+  "iso": "GQ",
+  "iso3": "GNQ",
+  "sem_litoral": false,
+  "membro_onu": true,
+  "paises_vizinhos": [
+    "Camarões",
+    "Gabão"
+  ],
+  "descricao": "Pequeno país da África Ocidental dividido entre o continente e ilhas vulcânicas, conhecido por suas florestas tropicais, praias e pela indústria de petróleo e gás."
+}
