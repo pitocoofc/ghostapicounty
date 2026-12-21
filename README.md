@@ -9,8 +9,11 @@ O site mostra informações de **195 países**: os 193 membros da ONU, mais o Va
 - Sugestões com navegação pelo teclado (setas, Enter e Esc).
 - Filtro por continente e grade com todos os países em ordem alfabética.
 - Tela de **Estados**: 3.750 estados, províncias e outras divisões de primeiro nível de 194 países,
-  com busca por estado, tipo, código ou país, filtro por continente, seletor de país e população
-  (quando disponível). O Vaticano não tem divisões cadastradas.
+  com busca por estado, tipo, código, capital ou país, filtro por continente, seletor de país,
+  população e área nos cards. O Vaticano não tem divisões cadastradas.
+- Card de detalhes do estado com: país, tipo de divisão, capital, população (com ano), área,
+  fuso horário, coordenadas, códigos, nome nativo, descrição e links para a Wikipédia e o Wikidata,
+  além do atalho para abrir o país.
 - Botão "País aleatório".
 - Card de detalhes com: nome oficial, capital, continente, sub-região, população, área,
   moeda, idiomas, fuso horário, código telefônico, domínio de internet, códigos ISO,
@@ -107,6 +110,8 @@ O script baixa o arquivo `states.json` do projeto
 [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database),
 separa as divisões de primeiro nível de cada um dos 195 países, traduz os nomes e tipos
 para pt-BR quando há tradução disponível e grava `estados/estados.json` em ordem alfabética.
+Em seguida, completa área, população (com ano), capital e descrição com dados do
+[Wikidata](https://www.wikidata.org) e da Wikipédia em português.
 
 ## Formato de `estados/estados.json`
 
@@ -116,8 +121,22 @@ para pt-BR quando há tradução disponível e grava `estados/estados.json` em o
     "iso": "BR",
     "nome": "Brasil",
     "estados": [
-      { "nome": "Acre", "tipo": "estado", "codigo": "AC" },
-      { "nome": "Alagoas", "tipo": "estado", "codigo": "AL", "populacao": 3127683 }
+      {
+        "nome": "Acre",
+        "tipo": "estado",
+        "codigo": "AC",
+        "iso3166_2": "BR-AC",
+        "populacao": 830018,
+        "populacao_ano": 2022,
+        "area_km2": 164124,
+        "capital": "Rio Branco",
+        "fuso_horario": "America/Rio_Branco",
+        "latitude": -9.0479,
+        "longitude": -70.5265,
+        "descricao": "...",
+        "wikipedia": "https://pt.wikipedia.org/wiki/Acre",
+        "wikidata": "Q40780"
+      }
     ]
   }
 ]
@@ -126,7 +145,7 @@ para pt-BR quando há tradução disponível e grava `estados/estados.json` em o
 ## Créditos
 
 - Bandeiras: [FlagCDN](https://flagcdn.com)
-- Dados base: [REST Countries](https://github.com/restcountries/restcountries) e [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database)
+- Dados base: [REST Countries](https://github.com/restcountries/restcountries), [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database), [Wikidata](https://www.wikidata.org) e [Wikipédia em português](https://pt.wikipedia.org)
 - Projeto original: [pitocoofc/ghostapicounty](https://github.com/pitocoofc/ghostapicounty)
 
 ## Licença

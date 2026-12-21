@@ -725,6 +725,20 @@
             border-radius: 8px;
         }
 
+        .modal-acoes {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .modal-acoes .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+        }
+
         /* ---------- Rodapé ---------- */
         footer {
             margin-top: auto;
@@ -1197,6 +1211,93 @@
             abrirPais(escolhido.arquivo);
         }
 
+        function capitalizar(texto) {
+            const s = String(texto || '');
+            return s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
+        }
+
+        function formatarCoordenada(valor, positivo, negativo) {
+            const graus = Math.abs(valor).toFixed(3).replace('.', ',');
+            return `${graus}° ${valor >= 0 ? positivo : negativo}`;
+        }
+
+        function formatarFuso(fuso) {
+            if (!fuso) return 'N/A';
+            try {
+                const partes = new Intl.DateTimeFormat('pt-BR', {
+                    timeZone: fuso,
+                    timeZoneName: 'shortOffset'
+                }).formatToParts(new Date());
+                const offset = partes.find((p) => p.type === 'timeZoneName')?.value;
+                if (offset) return `${fuso} (${offset.replace('GMT', 'UTC')})`;
+            } catch (e) { /* fuso inválido: mostra só o nome */ }
+            return fuso;
+        }
+
+        function renderizarDetalhesEstado(estado, pais) {
+            const cor = corDoContinente(pais.continente);
+            const populacao = typeof estado.populacao === 'number'
+                ? `${formatarNumero(estado.populacao)} habitantes${estado.populacao_ano ? ` (${estado.populacao_ano})` : ''}`
+                : 'N/A';
+            const area = typeof estado.area_km2 === 'number'
+                ? `${formatarNumero(estado.area_km2)} km²`
+                : 'N/A';
+            let coordenadas = 'N/A';
+            if (typeof estado.latitude === 'number' && typeof estado.longitude === 'number') {
+                coordenadas = `${formatarCoordenada(estado.latitude, 'N', 'S')} · ${formatarCoordenada(estado.longitude, 'L', 'O')}`;
+            }
+            const codigos = [...new Set([estado.codigo, estado.iso3166_2].filter(Boolean))];
+            const codigoTexto = codigos.length ? codigos.join(' · ') : 'N/A';
+
+            modalConteudo.innerHTML = `
+                <div class="detalhe-topo">
+                    <img class="detalhe-bandeira" src="${escaparHtml(pais.bandeira)}" alt="Bandeira de ${escaparHtml(pais.nome)}">
+                    <div class="detalhe-titulos">
+                        <h2 id="modalNome">${escaparHtml(estado.nome)}</h2>
+                        <p class="detalhe-oficial">${escaparHtml(capitalizar(estado.tipo))} · ${escaparHtml(pais.nome)}</p>
+                        <div class="badges">
+                            <span class="badge cont" style="--cor:${cor}">${escaparHtml(pais.continente || 'N/A')}</span>
+                            <span class="badge">${escaparHtml(pais.nome)}</span>
+                            ${estado.iso3166_2 ? `<span class="badge">${escaparHtml(estado.iso3166_2)}</span>` : ''}
+                        </div>
+                    </div>
+                </div>
+
+                ${estado.descricao ? `<p class="detalhe-descricao">${escaparHtml(estado.descricao)}</p>` : ''}
+
+                <div class="info-grid">
+                    ${itemInfo('🌍', 'País', pais.nome)}
+                    ${itemInfo('🗂️', 'Tipo de divisão', capitalizar(estado.tipo))}
+                    ${itemInfo('🏙️', 'Capital', estado.capital || 'N/A')}
+                    ${itemInfo('👥', 'População', populacao)}
+                    ${itemInfo('📐', 'Área', area)}
+                    ${itemInfo('🕒', 'Fuso horário', formatarFuso(estado.fuso_horario), true)}
+                    ${itemInfo('📍', 'Coordenadas', coordenadas, true)}
+                    ${itemInfo('🏷️', 'Código', codigoTexto)}
+                    ${estado.nome_nativo ? itemInfo('🗣️', 'Nome nativo', estado.nome_nativo) : ''}
+                </div>
+
+                <div class="modal-acoes">
+                    <button class="btn btn-mini" type="button" id="btnVerPais">🌍 Ver país: ${escaparHtml(pais.nome)}</button>
+                    ${estado.wikipedia ? `<a class="btn btn-mini" href="${escaparHtml(estado.wikipedia)}" target="_blank" rel="noopener noreferrer">📖 Ver na Wikipédia</a>` : ''}
+                    ${estado.wikidata ? `<a class="btn btn-mini" href="https://www.wikidata.org/wiki/${escaparHtml(estado.wikidata)}" target="_blank" rel="noopener noreferrer">🔗 Wikidata</a>` : ''}
+                </div>
+            `;
+
+            const imagem = modalConteudo.querySelector('.detalhe-bandeira');
+            if (imagem) imagem.addEventListener('error', () => { imagem.style.visibility = 'hidden'; });
+            const btnVerPais = modalConteudo.querySelector('#btnVerPais');
+            if (btnVerPais && pais.arquivo) btnVerPais.addEventListener('click', () => abrirPais(pais.arquivo));
+        }
+
+        function abrirEstado(estado, pais) {
+            ultimoFoco = document.activeElement;
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+            btnFechar.focus();
+            renderizarDetalhesEstado(estado, pais);
+        }
+
         btnFechar.addEventListener('click', fecharModal);
         modal.addEventListener('click', (e) => {
             if (e.target === modal) fecharModal();
@@ -1265,7 +1366,9 @@
                     if (!termo || paisCombina ||
                         tratarTexto(estado.nome).includes(termo) ||
                         tratarTexto(estado.tipo).includes(termo) ||
-                        tratarTexto(estado.codigo || '').includes(termo)) {
+                        tratarTexto(estado.codigo || '').includes(termo) ||
+                        tratarTexto(estado.iso3166_2 || '').includes(termo) ||
+                        tratarTexto(estado.capital || '').includes(termo)) {
                         resultado.push({ estado, pais });
                     }
                 }
@@ -1294,10 +1397,13 @@
                     card.type = 'button';
                     card.className = 'estado-card';
                     card.style.setProperty('--cor', corDoContinente(pais.continente));
-                    card.setAttribute('aria-label', `Ver detalhes de ${pais.nome}`);
+                    card.setAttribute('aria-label', `Ver detalhes de ${estado.nome}`);
                     const codigo = estado.codigo ? ` · ${escaparHtml(estado.codigo)}` : '';
-                    const pop = typeof estado.populacao === 'number'
-                        ? `<span class="estado-pop">${formatarNumero(estado.populacao)} habitantes</span>`
+                    const detalhes = [];
+                    if (typeof estado.populacao === 'number') detalhes.push(`${formatarNumero(estado.populacao)} habitantes`);
+                    if (typeof estado.area_km2 === 'number') detalhes.push(`${formatarNumero(estado.area_km2)} km²`);
+                    const pop = detalhes.length
+                        ? `<span class="estado-pop">${escaparHtml(detalhes.join(' · '))}</span>`
                         : '';
                     card.innerHTML = `
                         <img class="estado-bandeira" src="${escaparHtml(pais.bandeira)}" alt="" loading="lazy">
@@ -1308,7 +1414,7 @@
                         </span>
                     `;
                     card.querySelector('img').addEventListener('error', (e) => { e.target.style.visibility = 'hidden'; });
-                    if (pais.arquivo) card.addEventListener('click', () => abrirPais(pais.arquivo));
+                    card.addEventListener('click', () => abrirEstado(estado, pais));
                     fragmento.appendChild(card);
                 }
                 listaEstados.appendChild(fragmento);
